@@ -49,10 +49,10 @@
 
   function renderJoin(code, name) {
     root.innerHTML = '<div class="pl-shell"><div class="pl-brand"><img src="/static/img/logo-light.svg" alt="" class="pl-logo"><span>CHRISTMAS JEOPARDY</span></div>' +
-      '<form id="pl-join" class="pl-card" autocomplete="off"><h1>Join a game</h1>' +
-      '<label for="pl-code">Game code</label><input id="pl-code" class="pl-input pl-code" maxlength="4" value="' + esc(code) + '" placeholder="ABCD" autocapitalize="characters" spellcheck="false">' +
-      '<label for="pl-name">Your name</label><input id="pl-name" class="pl-input" maxlength="20" value="' + esc(name) + '" placeholder="Name on your podium">' +
-      '<label>Write your name on your podium <span class="pl-opt">(optional, like on the show)</span></label>' + padHtml() +
+      '<form id="pl-join" class="pl-card" autocomplete="off"><h1>Join a Game</h1>' +
+      '<label for="pl-code">Game Code</label><input id="pl-code" class="pl-input pl-code" maxlength="4" value="' + esc(code) + '" placeholder="ABCD" autocapitalize="characters" spellcheck="false">' +
+      '<label for="pl-name">Your Name</label><input id="pl-name" class="pl-input" maxlength="20" value="' + esc(name) + '" placeholder="Name on your podium">' +
+      '<label>Write Your Name on Your Podium <span class="pl-opt">(optional, like on the show)</span></label>' + padHtml() +
       '<button class="pl-btn" type="submit">Join</button>' +
       '<p class="pl-err" id="pl-err">' + esc(error) + '</p>' +
       '<p class="pl-note">The game code is shown on the host&rsquo;s screen.</p></form></div>';
@@ -131,10 +131,10 @@
   function openPad() {
     padOpen = true;
     root.innerHTML = '<div class="pl-shell"><div class="pl-brand"><img src="/static/img/logo-light.svg" alt="" class="pl-logo"><span>CHRISTMAS JEOPARDY</span></div>' +
-      '<div class="pl-card"><h1>Write your name</h1><p class="pl-note pl-left">This is what appears on your podium on the big screen.</p>' + padHtml() +
+      '<div class="pl-card"><h1>Write Your Name</h1><p class="pl-note pl-left">This is what appears on your podium on the big screen.</p>' + padHtml() +
       '<button class="pl-btn" type="button" data-pl="pad-save">Save</button>' +
       '<div class="pl-padrow"><button type="button" class="pl-link" data-pl="pad-cancel">Cancel</button>' +
-      (me.sig ? '<button type="button" class="pl-link" data-pl="pad-remove">Use my typed name instead</button>' : '') + '</div>' +
+      (me.sig ? '<button type="button" class="pl-link" data-pl="pad-remove">Use My Typed Name Instead</button>' : '') + '</div>' +
       '<p class="pl-err" id="pl-err"></p></div></div>';
     pad = makePad($('pl-pad'));
   }
@@ -225,10 +225,10 @@
       }
       if (k.step === 'reading') {
         if (k.early.indexOf(slot) >= 0 || flash === 'early') return { cls: 'early', big: 'Too early!', small: 'Wait until the host opens the buzzers.', press: true, head: head };
-        return { cls: 'armed', big: 'Get ready', small: 'Buzz when the host opens the buzzers.', press: true, head: head };
+        return { cls: 'armed', big: 'Get Ready', small: 'Buzz when the host opens the buzzers.', press: true, head: head };
       }
       if (k.step === 'open') {
-        if (k.locked.indexOf(slot) >= 0) return { cls: 'locked', big: 'Locked out', small: 'You already answered this clue.', head: head };
+        if (k.locked.indexOf(slot) >= 0) return { cls: 'locked', big: 'Locked Out', small: 'You already answered this clue.', head: head };
         if (buzzedAt && Date.now() - buzzedAt < 1500) return { cls: 'sent', big: 'Buzzed!', small: 'Waiting for the host\u2026', head: head };
         return { cls: 'live', big: 'BUZZ!', small: 'Tap the button or press Space', press: true, head: head };
       }
@@ -239,16 +239,16 @@
       if (k.step === 'reveal') {
         if (k.winner === slot) return { cls: 'you', big: 'Correct!', small: '+' + money(k.value), head: head };
         if (k.winner) return { cls: 'other', big: nameOf(k.winner), small: 'got it', head: head };
-        return { cls: 'wait', big: 'Nobody got it', small: head };
+        return { cls: 'wait', big: 'Nobody Got It', small: head };
       }
     }
     if (v.phase === 'board' || v.phase === 'intro') {
       return v.control === slot ? { cls: 'you', big: 'Your pick!', small: 'Tell the host a category and value.' } : { cls: 'wait', big: nameOf(v.control), small: 'picks the next clue' };
     }
-    if (v.phase === 'round_end') return { cls: 'wait', big: 'Round over', small: 'Next round coming up.' };
+    if (v.phase === 'round_end') return { cls: 'wait', big: 'Round Over', small: 'Next round coming up.' };
     if (v.phase === 'over') {
       var won = (v.winners || []).indexOf(slot) >= 0;
-      return { cls: won ? 'you' : 'wait', big: won ? 'You win!' : 'Game over', small: won ? 'Congratulations!' : (v.winners || []).map(nameOf).join(' & ') + ' won.' };
+      return { cls: won ? 'you' : 'wait', big: won ? 'You Win!' : 'Game Over', small: won ? 'Congratulations!' : (v.winners || []).map(nameOf).join(' & ') + ' won.' };
     }
     return { cls: 'wait', big: v.round || '', small: '' };
   }
@@ -262,7 +262,7 @@
       if (f.wagered.indexOf(slot) >= 0 && !view.errors[slot]) return h + '<p class="pl-ok">Wager locked in. Wait for the clue.</p></div>';
       return h + '<form id="pl-wager" class="pl-wager"><label for="pl-wager-n">Your secret wager ($0 &ndash; ' + money(p.score) + ')</label>' +
         '<input id="pl-wager-n" class="pl-input" type="number" inputmode="numeric" min="0" max="' + p.score + '" step="1">' +
-        '<button class="pl-btn" type="submit">Lock in wager</button>' +
+        '<button class="pl-btn" type="submit">Lock In Wager</button>' +
         '<p class="pl-err">' + esc(view.errors[slot] || '') + '</p></form></div>';
     }
     if (f.step === 'ready') return h + '<p class="pl-ok">All wagers are in. The clue is next.</p></div>';
@@ -284,13 +284,13 @@
   function responseForm() {
     var write = fr.mode === 'write';
     return '<form id="pl-fresp" class="pl-wager pl-fresp" autocomplete="off">' +
-      '<div class="pl-tabs" role="tablist"><button type="button" class="pl-tab' + (write ? '' : ' on') + '" data-pl="fr-type" role="tab">Type it</button>' +
-      '<button type="button" class="pl-tab' + (write ? ' on' : '') + '" data-pl="fr-write" role="tab">Write it</button></div>' +
-      '<div id="pl-fr-typebox"' + (write ? ' hidden' : '') + '><label for="pl-fr-text">Your response</label>' +
+      '<div class="pl-tabs" role="tablist"><button type="button" class="pl-tab' + (write ? '' : ' on') + '" data-pl="fr-type" role="tab">Type It</button>' +
+      '<button type="button" class="pl-tab' + (write ? ' on' : '') + '" data-pl="fr-write" role="tab">Write It</button></div>' +
+      '<div id="pl-fr-typebox"' + (write ? ' hidden' : '') + '><label for="pl-fr-text">Your Response</label>' +
       '<input id="pl-fr-text" class="pl-input" maxlength="200" placeholder="What is&hellip;" value="' + esc(fr.text) + '" spellcheck="false"></div>' +
       '<div id="pl-fr-writebox"' + (write ? '' : ' hidden') + '><div class="pl-padwrap"><canvas id="pl-fr-pad" class="pl-pad pl-pad-lg" aria-label="Write your response with your finger or mouse"></canvas>' +
       '<span class="pl-padhint">Write your response here</span><button type="button" class="pl-link pl-padclear" data-pl="fr-clear">Clear</button></div></div>' +
-      '<button class="pl-btn" type="submit" id="pl-fr-send">' + (fr.sent ? 'Update my response' : 'Lock in response') + '</button>' +
+      '<button class="pl-btn" type="submit" id="pl-fr-send">' + (fr.sent ? 'Update My Response' : 'Lock In Response') + '</button>' +
       '<p class="pl-note pl-left" id="pl-fr-status">' + responseStatus() + '</p></form>';
   }
 
@@ -330,7 +330,7 @@
   function responseRefresh() {
     var st = $('pl-fr-status'), btn = $('pl-fr-send');
     if (st) st.innerHTML = responseStatus();
-    if (btn) btn.textContent = fr.sent ? 'Update my response' : 'Lock in response';
+    if (btn) btn.textContent = fr.sent ? 'Update My Response' : 'Lock In Response';
   }
 
   function setResponseMode(mode) {
@@ -384,11 +384,11 @@
       return '<li class="' + (mine ? 'mine' : '') + '"><span>' + esc(q.name) + '</span>' + (started && v ? '<b>' + money(q.score) + '</b>' : '') + '</li>';
     }).join('');
     var lobby = !started ? '<p class="pl-note">You&rsquo;re in! Waiting for the host to start the game&hellip;</p>' +
-      '<button type="button" class="pl-btn pl-btn-ghost" data-pl="pad-open">' + (me.sig ? 'Rewrite my podium name' : 'Write my name on my podium') + '</button>' : '';
+      '<button type="button" class="pl-btn pl-btn-ghost" data-pl="pad-open">' + (me.sig ? 'Rewrite My Podium Name' : 'Write My Name on My Podium') + '</button>' : '';
     var typing = $('pl-wager-n'), typed = typing && !typing.disabled ? typing.value : null, focused = typing && document.activeElement === typing;
     root.innerHTML = '<div class="pl-shell pl-live">' + top + '<main class="pl-main">' + lobby + main + '</main>' +
       '<ul class="pl-scores">' + list + '</ul>' +
-      '<footer class="pl-foot">Game ' + esc(me.code) + ' &middot; ' + (started ? '<button type="button" class="pl-link" data-pl="pad-open">Podium name</button> &middot; ' : '') + '<button type="button" class="pl-link" data-pl="leave">Leave</button></footer></div>';
+      '<footer class="pl-foot">Game ' + esc(me.code) + ' &middot; ' + (started ? '<button type="button" class="pl-link" data-pl="pad-open">Podium Name</button> &middot; ' : '') + '<button type="button" class="pl-link" data-pl="leave">Leave</button></footer></div>';
     var again = $('pl-wager-n');
     if (again && typed !== null) { again.value = typed; if (focused) again.focus(); }
     if ($('pl-fresp')) {

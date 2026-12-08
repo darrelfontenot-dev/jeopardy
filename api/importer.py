@@ -212,8 +212,14 @@ TEMPLATE_CATEGORIES = 6
 TEMPLATE_ROUNDS = (("Jeopardy", (200, 400, 600, 800, 1000)), ("Double Jeopardy", (400, 800, 1200, 1600, 2000)))
 
 
-def build_template() -> bytes:
-    """A ready-to-fill board: 6 categories x 5 clues for each round, plus Final Jeopardy."""
+def _round_name(number: int) -> str:
+    return TEMPLATE_ROUNDS[number - 1][0] if number <= len(TEMPLATE_ROUNDS) else f"Round {number}"
+
+
+def build_template(game: dict[str, Any] | None = None) -> bytes:
+    """A ready-to-fill board: 6 categories x 5 clues for each round, plus Final Jeopardy.
+
+    With a game (the shape store.get_game returns) the same workbook comes back filled in with its questions."""
     from openpyxl import Workbook
     from openpyxl.comments import Comment
     from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
@@ -262,17 +268,37 @@ def build_template() -> bytes:
         else:
             ws.cell(row=row, column=2).font = Font(color="7A8794")
 
+    def put(values: list[Any]) -> None:
+        ws.append(values)
+        for cell in ws[ws.max_row]:
+            if isinstance(cell.value, str) and cell.value.startswith("="):
+                cell.data_type = "s"  # typed text, never a formula
+
+    rounds = list(game["rounds"]) if game else []
+    final = game.get("final") if game else None
     row = 2
-    for (round_name, values), fill in zip(TEMPLATE_ROUNDS, (light, round2)):
-        for _ in range(TEMPLATE_CATEGORIES):
-            first = row
-            for k, value in enumerate(values):
-                category = None if k == 0 else f'=IF(B{first}="","",B{first})'
-                ws.append([round_name, category, value, None, None, None, None, None])
+    for number in range(1, max(len(TEMPLATE_ROUNDS), len(rounds)) + 1):
+        template_values = TEMPLATE_ROUNDS[number - 1][1] if number <= len(TEMPLATE_ROUNDS) else ()
+        fill = (light, round2)[(number - 1) % 2]
+        round_name = _round_name(number)
+        categories = rounds[number - 1]["categories"] if number <= len(rounds) else []
+        for cat in categories:
+            for k, clue in enumerate(cat["clues"]):
+                put([round_name, cat["name"], clue["value"], clue["clue"], clue["answer"], "Y" if clue.get("dd") else None,
+                     clue.get("media"), clue.get("answerMedia")])
                 ws.cell(row=row, column=3).number_format = '"$"#,##0'
                 style_row(row, fill, k == 0)
                 row += 1
-    ws.append(["Final Jeopardy", None, None, None, None, None, None, None])
+        for _ in range(max(0, TEMPLATE_CATEGORIES - len(categories)) if template_values else 0):
+            first = row
+            for k, value in enumerate(template_values):
+                category = None if k == 0 else f'=IF(B{first}="","",B{first})'
+                put([round_name, category, value, None, None, None, None, None])
+                ws.cell(row=row, column=3).number_format = '"$"#,##0'
+                style_row(row, fill, k == 0)
+                row += 1
+    put(["Final Jeopardy", final["category"], None, final["clue"], final["answer"], None, final.get("media"), final.get("answerMedia")]
+        if final else ["Final Jeopardy", None, None, None, None, None, None, None])
     style_row(row, final_fill, True)
     ws.cell(row=row, column=3).fill = PatternFill("solid", fgColor="D9DEE4")
     ws.cell(row=row, column=6).fill = PatternFill("solid", fgColor="D9DEE4")

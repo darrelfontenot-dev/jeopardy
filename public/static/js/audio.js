@@ -147,8 +147,65 @@
     }
   }
 
+  /* Recorded sounds that replace a synthesised cue; the synthesised cue plays until the file has loaded. */
+  var FILES = {
+    correct: '/static/sounds/correct-jeopardy.mp3',
+    ddcorrect: '/static/sounds/correct-jeopardy.mp3',
+    wrong: '/static/sounds/incorrect-jeopardy.mp3',
+    boardfill: '/static/sounds/jeopardy-board-fill.mp3',
+    dailydouble: '/static/sounds/daily-double.mp3'
+  };
+  var FILE_LEVEL = { '/static/sounds/daily-double.mp3': 0.25, '/static/sounds/jeopardy-board-fill.mp3': 1.8, '/static/sounds/incorrect-jeopardy.mp3': 0.5 };
+  var buffers = {}, loading = {}, boardSrc = null;
+
+  function loadFile(url) {
+    if (buffers[url] || loading[url] || !ctx) return;
+    loading[url] = true;
+    fetch(url)
+      .then(function (r) { if (!r.ok) throw new Error('missing'); return r.arrayBuffer(); })
+      .then(function (data) {
+        return new Promise(function (ok, fail) { ctx.decodeAudioData(data, ok, fail); });
+      })
+      .then(function (buf) { buffers[url] = buf; })
+      .catch(function () { /* keep using the synthesised cue */ });
+  }
+
+  function playFile(url) {
+    var buf = buffers[url];
+    if (!buf) return false;
+    var src = ctx.createBufferSource();
+    src.buffer = buf;
+    var level = FILE_LEVEL[url];
+    if (level != null) {
+      var g = ctx.createGain();
+      g.gain.value = level;
+      src.connect(g); g.connect(master);
+    } else src.connect(master);
+    src.start(ctx.currentTime + 0.01);
+    return true;
+  }
+
   var Sound = {
-    unlock: function () { return ensure(); },
+    unlock: function () {
+      var ok = ensure();
+      if (ok) Object.keys(FILES).forEach(function (k) { loadFile(FILES[k]); });
+      return ok;
+    },
+    /* Board-fill music during the intro; false when unavailable so the caller keeps its tick sounds. */
+    boardFillStart: function () {
+      Sound.boardFillStop();
+      if (!enabled || !Sound.unlock() || !buffers[FILES.boardfill]) return false;
+      boardSrc = ctx.createBufferSource();
+      boardSrc.buffer = buffers[FILES.boardfill];
+      var bg = ctx.createGain();
+      bg.gain.value = FILE_LEVEL[FILES.boardfill] || 1;
+      boardSrc.connect(bg); bg.connect(master);
+      boardSrc.start(ctx.currentTime + 0.01);
+      return true;
+    },
+    boardFillStop: function () {
+      if (boardSrc) { try { boardSrc.stop(); } catch (e) { /* already finished */ } boardSrc = null; }
+    },
     setEnabled: function (on) { enabled = !!on; if (!enabled) Sound.thinkStop(); },
     isEnabled: function () { return enabled; },
     setVolume: function (v) {
@@ -157,7 +214,8 @@
       if (track && !track.paused && !trackFade) track.volume = volume;
     },
     play: function (name, data) {
-      if (!enabled || !CUES[name] || !ensure()) return;
+      if (!enabled || !CUES[name] || !Sound.unlock()) return;
+      if (FILES[name] && playFile(FILES[name])) return;
       CUES[name](ctx.currentTime + 0.01, data);
     },
     /* Use a sound file (the host's own, e.g. uploaded in Media files) as the Final think music; '' = built-in loop. */

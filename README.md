@@ -23,8 +23,8 @@ A host-run Jeopardy-style game. Static front end in `public/`, FastAPI backend i
 
 ## 3. Use it
 
-- Open the site, click **Manage questions**, enter the admin password, download the Excel template, fill it in and upload it. Without an upload the built-in Christmas sample board is used.
-- Players join from their phones with **Join as a player** and the 4-letter game code.
+- Open the site, click **Manage Questions**, enter the admin password, download the Excel template (or **Download** any existing set to get the template already filled in with it), fill it in and upload it. Without an upload the built-in Christmas sample board is used.
+- Players join from their phones with the player link (or the 4-letter game code) shown under **Contestants** when **Their Own Devices** is selected. The moderator link is shown right below it.
 
 ## Run locally
 

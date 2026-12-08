@@ -107,6 +107,24 @@ def template() -> Response:
     )
 
 
+@app.get("/api/games/{game_id}/download")
+def download_game(game_id: str) -> Response:
+    """The Excel template filled in with one question set, ready to edit and upload again."""
+    try:
+        found = store.get_game(game_id)
+    except Exception as exc:  # noqa: BLE001
+        log.exception("loading game %s failed", game_id)
+        raise HTTPException(status_code=502, detail="The question table could not be read.") from exc
+    if found is None:
+        raise HTTPException(status_code=404, detail="That question set does not exist.")
+    safe = re.sub(r"[^\w .\-]", "", game_id).strip() or "questions"
+    return Response(
+        importer.build_template(found),
+        media_type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        headers={"Content-Disposition": f'attachment; filename="{safe}.xlsx"', "Cache-Control": "no-store"},
+    )
+
+
 @app.post("/api/admin/import")
 async def import_questions(
     request: Request,
@@ -251,7 +269,14 @@ NO_STORE = {"Cache-Control": "no-store"}
 
 @app.post("/api/rooms")
 async def room_create() -> dict:
-    return await _call(rooms.create)
+    try:
+        return await _call(rooms.create)
+    except Exception as exc:  # noqa: BLE001
+        log.exception("creating a game code failed")
+        raise HTTPException(
+            status_code=503,
+            detail="The game database is not reachable, so no game code could be made. Check DATABASE_URL in the Vercel project settings.",
+        ) from exc
 
 
 @app.post("/api/rooms/{code}/restore")
@@ -358,7 +383,16 @@ async def feed_problem(_: Request, exc: modfeed.FeedProblem) -> JSONResponse:
 @app.post("/api/mod")
 async def mod_open(request: Request) -> dict:
     body = await _json(request)
-    return await _call(modfeed.open_feed, str(body.get("id") or ""), str(body.get("hostKey") or ""), str(body.get("viewKey") or ""))
+    try:
+        return await _call(modfeed.open_feed, str(body.get("id") or ""), str(body.get("hostKey") or ""), str(body.get("viewKey") or ""))
+    except modfeed.FeedProblem:
+        raise
+    except Exception as exc:  # noqa: BLE001
+        log.exception("opening the moderator feed failed")
+        raise HTTPException(
+            status_code=503,
+            detail="The game database is not reachable. Check DATABASE_URL in the Vercel project settings.",
+        ) from exc
 
 
 @app.post("/api/mod/{fid}/state")

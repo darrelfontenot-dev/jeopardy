@@ -151,13 +151,13 @@
   function nowCard(s) {
     var h = '<section class="card host-card"><div class="card-body">';
     if (s.phase === 'intro') {
-      h += '<p class="host-line">The board is being revealed on the main screen.</p><div class="host-actions">' + b('advance', 'Skip intro (Space)', 'btn-primary') + '</div>';
+      h += '<p class="host-line">The board is being revealed on the main screen.</p><div class="host-actions">' + b('advance', 'Skip Intro (Space)', 'btn-primary') + '</div>';
     } else if (s.phase === 'board') {
       h += boardHtml(s);
     } else if (s.phase === 'clue') {
       h += clueHtml(s);
     } else if (s.phase === 'round_end') {
-      h += '<p class="host-line"><b>Round complete.</b></p><div class="host-actions">' + b('advance', 'Start next part (Space)', 'btn-primary') + '</div>';
+      h += '<p class="host-line"><b>Round complete.</b></p><div class="host-actions">' + b('advance', 'Start Next Part (Space)', 'btn-primary') + '</div>';
     } else if (s.phase === 'final') {
       h += finalHtml(s);
     } else {
@@ -177,7 +177,7 @@
       h += (!cell || cell.done) ? '<div class="mb-tile off"></div>' :
         '<button type="button" class="mb-tile" data-h="tile" data-c="' + c + '" data-r="' + r + '" title="' + esc(cell.clue) + '">' + (cell.dd ? '<i title="Daily Double">DD</i>' : '') + money(cell.value) + '</button>';
     }
-    h += '</div><div class="host-actions">' + b('end', 'End round') + '</div>';
+    h += '</div><div class="host-actions">' + b('end', 'End Round') + '</div>';
     return h;
   }
 
@@ -193,16 +193,16 @@
     else if (k.step === 'dd_wager') {
       var p = eng.player(s.control), max = eng.ddMax();
       h += '<p class="host-line">' + nameOf(s.control) + ' has ' + money(p.score) + '. Wager ' + money(E.DD_MIN) + ' to ' + money(max) + '.</p>' +
-        '<div class="host-actions"><input id="h-wager" class="num-input" type="number" min="' + E.DD_MIN + '" max="' + max + '" placeholder="Wager">' + b('wager', 'Lock in', 'btn-primary') + b('wager-max', 'True Daily Double') + '</div>';
-    } else if (k.step === 'reading') actions = b('open', (k.dd ? 'Start answer clock' : 'Open buzzers') + ' (Space)', 'btn-primary');
+        '<div class="host-actions"><input id="h-wager" class="num-input" type="number" min="' + E.DD_MIN + '" max="' + max + '" placeholder="Wager">' + b('wager', 'Lock In', 'btn-primary') + b('wager-max', 'True Daily Double') + '</div>';
+    } else if (k.step === 'reading') actions = b('open', (k.dd ? 'Start Answer Clock' : 'Open Buzzers') + ' (Space)', 'btn-primary');
     else if (k.step === 'open') {
       h += '<p class="host-line">Buzzers open <span id="h-timer" class="host-timer"></span>. Ring in for a player:</p><div class="host-actions">' + ringButtons(s) + '</div>';
     } else if (k.step === 'answering') {
       h += '<p class="host-line"><b>' + nameOf(k.answerer) + '</b> is answering <span id="h-timer" class="host-timer"></span>' + (k.timedOut ? ' <span class="pill-down">Time&rsquo;s up</span>' : '') + '</p>';
       actions = b('judge', '&#10003; Correct (Y)', 'btn-primary', ' data-v="1"') + b('judge', '&#10007; Incorrect (N)', 'bad', ' data-v="0"');
     } else if (k.step === 'reveal') actions = b('advance', 'Continue (Space)', 'btn-primary');
-    if (k.reading && (k.step === 'open' || k.step === 'answering')) actions = b('advance', 'Done reading &mdash; start clock (Space)', 'btn-primary') + actions;
-    if (k.step !== 'reveal' && k.step !== 'dd_wager') actions += b('skip', 'Skip clue (R)');
+    if (k.reading && (k.step === 'open' || k.step === 'answering')) actions = b('advance', 'Done Reading &mdash; Start Clock (Space)', 'btn-primary') + actions;
+    if (k.step !== 'reveal' && k.step !== 'dd_wager') actions += b('skip', 'Skip Clue (R)');
     return h + (actions ? '<div class="host-actions">' + actions + '</div>' : '');
   }
 
@@ -213,7 +213,7 @@
     if (info.kind === 'image') return '<div class="host-media">' + tag + '<img src="' + esc(info.src) + '" alt=""></div>';
     var label = { video: '&#127916; Video', audio: '&#127925; Sound', embed: '&#127916; Web video' }[info.kind] + (answer ? ' with the answer' : info.kind === 'embed' ? '' : ' clue');
     return '<div class="host-media"><span>' + label + ': ' + esc(info.name) + '</span>' +
-      (info.kind === 'embed' ? '' : b('media', 'Play / pause on the board (P)')) + '</div>';
+      (info.kind === 'embed' ? '' : b('media', 'Play / Pause on the Board (P)')) + '</div>';
   }
 
   function ringButtons(s) {
@@ -237,23 +237,23 @@
     h += '<div class="host-clue">' + esc(fc.clue) + '</div>' + mediaHtml(fc.media) + '<div class="host-answer"><span>ANSWER</span>' + esc(fc.answer) + '</div>' + mediaHtml(fc.answerMedia, true);
     var wagers = f.eligible.map(function (id) { return nameOf(id) + ': ' + (f.wagers[id] != null ? money(f.wagers[id]) : '&hellip;'); }).join(' &nbsp;&middot;&nbsp; ');
     h += '<p class="host-line"><b>Wagers:</b> ' + wagers + '</p>';
-    if (f.step === 'category') h += '<div class="host-actions">' + b('advance', 'Collect wagers (Space)', 'btn-primary') + '</div>';
+    if (f.step === 'category') h += '<div class="host-actions">' + b('advance', 'Collect Wagers (Space)', 'btn-primary') + '</div>';
     else if (f.step === 'wager') {
       var pid = f.eligible[f.wi], p = eng.player(pid);
       h += '<p class="host-line">' + nameOf(pid) + ' (' + money(p.score) + ') is wagering on the main screen, or enter it here:</p>' +
-        '<div class="host-actions"><input id="h-fwager" class="num-input" type="number" min="0" max="' + p.score + '" data-pid="' + pid + '" placeholder="Wager">' + b('fwager', 'Lock in', 'btn-primary') + '</div>';
-    } else if (f.step === 'ready') h += '<div class="host-actions">' + b('advance', 'Reveal the clue (Space)', 'btn-primary') + '</div>';
+        '<div class="host-actions"><input id="h-fwager" class="num-input" type="number" min="0" max="' + p.score + '" data-pid="' + pid + '" placeholder="Wager">' + b('fwager', 'Lock In', 'btn-primary') + '</div>';
+    } else if (f.step === 'ready') h += '<div class="host-actions">' + b('advance', 'Reveal the Clue (Space)', 'btn-primary') + '</div>';
     else if (f.step === 'clue') {
       h += '<p class="host-line">Think time <span id="h-timer" class="host-timer"></span></p>';
       if (s.room) h += '<p class="host-line"><b>Responses in:</b> ' + f.eligible.map(function (id) { return (s.fresp && s.fresp[id] ? '&#10003; ' : '&hellip; ') + nameOf(id); }).join(' &nbsp;&middot;&nbsp; ') + '</p>';
-      h += '<div class="host-actions">' + b('advance', 'Reveal answers (Space)', 'btn-primary') + '</div>';
+      h += '<div class="host-actions">' + b('advance', 'Reveal Answers (Space)', 'btn-primary') + '</div>';
     }
     else if (f.step === 'reveal') {
       var cur = eng.player(f.order[f.ri]);
       h += '<p class="host-line">Now judging <b>' + esc(cur.name) + '</b> (wager ' + money(f.wagers[cur.id] || 0) + ')</p>' + (s.room ? hostResponse(s, cur.id) : '') + '<div class="host-actions">' +
-        (f.shown ? b('judge', '&#10003; Correct (Y)', 'btn-primary', ' data-v="1"') + b('judge', '&#10007; Incorrect (N)', 'bad', ' data-v="0"') : b('advance', 'Reveal response &amp; wager (Space)', 'btn-primary')) +
-        (f.answerShown ? '' : b('fanswer', 'Show correct response (A)')) + '</div>';
-    } else if (f.step === 'done') h += '<div class="host-actions">' + b('advance', 'See final results (Space)', 'btn-primary') + '</div>';
+        (f.shown ? b('judge', '&#10003; Correct (Y)', 'btn-primary', ' data-v="1"') + b('judge', '&#10007; Incorrect (N)', 'bad', ' data-v="0"') : b('advance', 'Reveal Response &amp; Wager (Space)', 'btn-primary')) +
+        (f.answerShown ? '' : b('fanswer', 'Show Correct Response (A)')) + '</div>';
+    } else if (f.step === 'done') h += '<div class="host-actions">' + b('advance', 'See Final Results (Space)', 'btn-primary') + '</div>';
     return h;
   }
 

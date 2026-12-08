@@ -211,7 +211,7 @@
   function openModDialog() {
     var dlg = $('dlg-mod');
     var paint = function (inner) {
-      dlg.innerHTML = '<div class="dlg-h"><h2>Moderator answers</h2><button class="dlg-x" type="button" data-close>&times;</button></div><div class="dlg-b">' + inner + '</div>';
+      dlg.innerHTML = '<div class="dlg-h"><h2>Moderator Answers</h2><button class="dlg-x" type="button" data-close>&times;</button></div><div class="dlg-b">' + inner + '</div>';
     };
     paint('<p>Connecting&hellip;</p>');
     if (!dlg.open) dlg.showModal();
@@ -220,9 +220,9 @@
       paint('<p>Open this link on the moderator&rsquo;s phone. It shows the clue and its correct response and lets the moderator run the whole game: pick clues, open buzzers, mark answers, wagers, scores and Final Jeopardy. Keep it away from the players.</p>' +
         '<p>Tip: cast this board to the TV and turn on &ldquo;Hide host buttons on this screen&rdquo; in the game menu.</p>' +
         '<div class="wager-row"><input id="mod-link" class="text-input mod-link" readonly value="' + esc(url) + '"></div>' +
-        '<div class="dlg-actions"><button type="button" class="btn btn-primary" data-mod="copy">Copy link</button>' +
-        '<button type="button" class="btn" data-mod="open">Open in a new window</button>' +
-        '<button type="button" class="btn" data-mod="reset">Make a new link</button></div>' +
+        '<div class="dlg-actions"><button type="button" class="btn btn-primary" data-mod="copy">Copy Link</button>' +
+        '<button type="button" class="btn" data-mod="open">Open in a New Window</button>' +
+        '<button type="button" class="btn" data-mod="reset">Make a New Link</button></div>' +
         '<p class="mod-note">The link stays the same for every game you run in this browser. &ldquo;Make a new link&rdquo; stops the old one from updating.</p>');
     }, function (err) { paint('<p>Could not create the moderator link: ' + esc(err.message) + '</p>'); });
   }
@@ -233,7 +233,7 @@
     var inp = $('mod-link'), what = b.dataset.mod;
     if (what === 'copy' && inp) {
       inp.select();
-      var copied = function () { b.textContent = 'Copied!'; setTimeout(function () { b.textContent = 'Copy link'; }, 1800); };
+      var copied = function () { b.textContent = 'Copied!'; setTimeout(function () { b.textContent = 'Copy Link'; }, 1800); };
       (navigator.clipboard ? navigator.clipboard.writeText(inp.value) : Promise.reject()).then(copied,
         function () { document.execCommand('copy'); copied(); });
     } else if (what === 'open' && inp) {
@@ -429,15 +429,16 @@
       '<div class="title-sub">' + esc(nameOf(s.control)) + ' has control of the board</div>' +
       '<div class="title-hint">Press Space to skip the intro</div></div>';
     S.play('roundend');
+    S.boardFillStop();
     wait(s.round === 0 ? 1900 : 1700).then(function () {
       if (!alive()) return;
       ov.hidden = true;
-      var i = 0;
+      var i = 0, music = S.boardFillStart();
       return (function revealCats() {
-        if (!alive()) return;
+        if (!alive()) { S.boardFillStop(); return; }
         if (i < cats.length) {
           cats[i++].classList.remove('is-hidden');
-          S.play('category');
+          if (!music) S.play('category');
           return wait(520).then(revealCats);
         }
         var order = tiles.map(function (_, k) { return k; });
@@ -445,10 +446,10 @@
         var n = 0;
         var per = Math.max(18, Math.min(60, 2200 / Math.max(1, order.length)));
         return (function fill() {
-          if (!alive()) return;
+          if (!alive()) { S.boardFillStop(); return; }
           if (n < order.length) {
             tiles[order[n]].classList.remove('is-hidden');
-            if (n % 2 === 0) S.play('fill', { i: n % 12 });
+            if (!music && n % 2 === 0) S.play('fill', { i: n % 12 });
             n++;
             return wait(per).then(fill);
           }
@@ -637,8 +638,8 @@
       return head + '<div class="ov-wager"><div class="wager-h">' + esc(who) + ', make your wager</div>' +
         '<div class="wager-sub">Your score is <b>' + money(p.score) + '</b>. Wager from <b>' + money(E.DD_MIN) + '</b> up to <b>' + money(max) + '</b>.</div>' +
         '<div class="wager-row"><input id="wager-input" class="wager-input" type="number" inputmode="numeric" min="' + E.DD_MIN + '" max="' + max + '" step="5" placeholder="$"> ' +
-        btn('wager', 'Lock in wager', 'Enter', 'primary') + btn('wager-max', 'True Daily Double (' + money(max) + ')', '', '') + '</div></div>' +
-        controls(s, btn('skip', 'Skip clue', 'R', 'ghost'));
+        btn('wager', 'Lock In Wager', 'Enter', 'primary') + btn('wager-max', 'True Daily Double (' + money(max) + ')', '', '') + '</div></div>' +
+        controls(s, btn('skip', 'Skip Clue', 'R', 'ghost'));
     }
 
     var showSlot = cell.media || (k.step === 'reveal' && cell.answerMedia);
@@ -646,13 +647,13 @@
     var status = '', ctl = '';
     if (k.step === 'reading') {
       status = k.dd ? esc(who) + ', listen to the clue' : 'Listen to the clue&hellip;';
-      ctl = btn('open', k.dd ? 'Start answer clock' : 'Open buzzers', 'Space', 'primary') + btn('skip', 'Skip clue', 'R', 'ghost');
+      ctl = btn('open', k.dd ? 'Start Answer Clock' : 'Open Buzzers', 'Space', 'primary') + btn('skip', 'Skip Clue', 'R', 'ghost');
     } else if (k.step === 'open') {
       status = '<span class="live">RING IN!</span> <span id="timer-text" class="timer-text"></span>';
-      ctl = (k.reading ? btn('advance', 'Done reading', 'Space', 'primary') : '') + btn('skip', 'Skip clue', 'R', 'ghost');
+      ctl = (k.reading ? btn('advance', 'Done Reading', 'Space', 'primary') : '') + btn('skip', 'Skip Clue', 'R', 'ghost');
     } else if (k.step === 'answering') {
       status = '<span class="live">' + esc(nameOf(k.answerer)) + '</span>, your response? <span id="timer-text" class="timer-text"></span>' + (k.timedOut ? ' <span class="timesup">TIME&rsquo;S UP</span>' : '');
-      ctl = (k.reading ? btn('advance', 'Done reading', 'Space', 'primary') : '') + btn('judge', '&#10003; Correct', 'Y', 'good', ' data-v="1"') + btn('judge', '&#10007; Incorrect', 'N', 'bad', ' data-v="0"') + btn('skip', 'Reveal answer', 'R', 'ghost');
+      ctl = (k.reading ? btn('advance', 'Done Reading', 'Space', 'primary') : '') + btn('judge', '&#10003; Correct', 'Y', 'good', ' data-v="1"') + btn('judge', '&#10007; Incorrect', 'N', 'bad', ' data-v="0"') + btn('skip', 'Reveal Answer', 'R', 'ghost');
     } else if (k.step === 'reveal') {
       body += '<div class="ov-answer"><span class="ov-answer-l">CORRECT RESPONSE</span>' + esc(cell.answer) + '</div>';
       status = outcomeText(s);
@@ -706,7 +707,7 @@
     switch (f.step) {
       case 'category':
         return '<div class="card-big final"><div class="cb-kicker">FINAL JEOPARDY</div><div class="fin-cat">' + esc(fc.category) + '</div>' +
-          '<div class="cb-note">Playing: <b>' + names + '</b></div>' + controls(s, btn('advance', 'Collect wagers', 'Space', 'primary')) + '</div>';
+          '<div class="cb-note">Playing: <b>' + names + '</b></div>' + controls(s, btn('advance', 'Collect Wagers', 'Space', 'primary')) + '</div>';
       case 'wager': {
         var pid = f.eligible[f.wi]; p = engine.player(pid);
         if (link && wagerCover !== pid) {
@@ -716,21 +717,21 @@
           }).join('');
           return '<div class="card-big final"><div class="cb-kicker">FINAL JEOPARDY &middot; ' + esc(fc.category) + '</div>' +
             '<div class="cb-note">Players: enter your secret wager on your device.</div><ul class="remote-wagers">' + got + '</ul>' +
-            '<div class="ov-controls">' + btn('cover-off', 'Enter ' + esc(p.name) + '&rsquo;s wager here', '', 'ghost', ' data-pid="' + pid + '"') + '</div></div>';
+            '<div class="ov-controls">' + btn('cover-off', 'Enter ' + esc(p.name) + '&rsquo;s Wager Here', '', 'ghost', ' data-pid="' + pid + '"') + '</div></div>';
         }
         if (wagerCover !== pid) {
           return '<div class="card-big final"><div class="cb-kicker">FINAL JEOPARDY &middot; ' + esc(fc.category) + '</div><div class="fin-who">' + esc(p.name) + '</div>' +
             '<div class="cb-note">Wager in private. Everyone else, look away.<br>(' + (f.wi + 1) + ' of ' + f.eligible.length + ')</div>' +
-            '<div class="ov-controls">' + btn('cover-off', 'I&rsquo;m ' + esc(p.name) + ' &mdash; show my wager box', '', 'primary', ' data-pid="' + pid + '"') + '</div></div>';
+            '<div class="ov-controls">' + btn('cover-off', 'I&rsquo;m ' + esc(p.name) + ' &mdash; Show My Wager Box', '', 'primary', ' data-pid="' + pid + '"') + '</div></div>';
         }
         return '<div class="card-big final"><div class="cb-kicker">FINAL JEOPARDY &middot; ' + esc(fc.category) + '</div><div class="fin-who">' + esc(p.name) + '</div>' +
           '<div class="cb-note">You have <b>' + money(p.score) + '</b>. Wager $0 to ' + money(p.score) + '.</div>' +
           '<div class="wager-row"><input id="fwager-input" class="wager-input" type="password" inputmode="numeric" autocomplete="off" placeholder="Wager" data-pid="' + pid + '"> ' +
-          btn('fwager', 'Lock in', 'Enter', 'primary', ' data-pid="' + pid + '"') + '</div></div>';
+          btn('fwager', 'Lock In', 'Enter', 'primary', ' data-pid="' + pid + '"') + '</div></div>';
       }
       case 'ready':
         return '<div class="card-big final"><div class="cb-kicker">FINAL JEOPARDY</div><div class="fin-cat">' + esc(fc.category) + '</div>' +
-          '<div class="cb-note">All wagers are locked in.</div>' + controls(s, btn('advance', 'Reveal the clue', 'Space', 'primary')) + '</div>';
+          '<div class="cb-note">All wagers are locked in.</div>' + controls(s, btn('advance', 'Reveal the Clue', 'Space', 'primary')) + '</div>';
       case 'clue':
         return '<div class="ov-meta"><span class="ov-cat">' + esc(fc.category) + '</span><span class="ov-val">FINAL JEOPARDY</span></div>' +
           (fc.media ? '<div class="ov-media-slot"></div>' : '') +
@@ -741,7 +742,7 @@
             var done = !!(s.fresp && s.fresp[id]);
             return '<li class="' + (done ? 'done' : '') + '">' + (done ? '&#10003; ' : '&hellip; ') + esc(nameOf(id)) + '</li>';
           }).join('') + '</ul>' : '') +
-          controls(s, btn('advance', f.timeUp ? 'Reveal answers' : 'End timer &amp; reveal', 'Space', 'primary'));
+          controls(s, btn('advance', f.timeUp ? 'Reveal Answers' : 'End Timer &amp; Reveal', 'Space', 'primary'));
       case 'reveal':
       case 'done': {
         var done = f.step === 'done';
@@ -753,13 +754,13 @@
           h += '<div class="fin-who">' + esc(cur.name) + '</div>';
           if (!f.shown) {
             h += '<div class="cb-note">Ready to reveal ' + esc(cur.name) + '&rsquo;s response and wager?</div>' +
-              controls(s, btn('advance', 'Reveal response &amp; wager', 'Space', 'primary') + (f.answerShown ? '' : btn('final-answer', 'Show correct response', 'A', 'ghost')));
+              controls(s, btn('advance', 'Reveal Response &amp; Wager', 'Space', 'primary') + (f.answerShown ? '' : btn('final-answer', 'Show Correct Response', 'A', 'ghost')));
           } else {
             h += (s.room ? responseHtml(s, cur.id) : '') + '<div class="cb-note">Wagered <b>' + money(f.wagers[cur.id] || 0) + '</b></div>' +
-              controls(s, btn('judge', '&#10003; Correct', 'Y', 'good', ' data-v="1"') + btn('judge', '&#10007; Incorrect', 'N', 'bad', ' data-v="0"') + (f.answerShown ? '' : btn('final-answer', 'Show correct response', 'A', 'ghost')));
+              controls(s, btn('judge', '&#10003; Correct', 'Y', 'good', ' data-v="1"') + btn('judge', '&#10007; Incorrect', 'N', 'bad', ' data-v="0"') + (f.answerShown ? '' : btn('final-answer', 'Show Correct Response', 'A', 'ghost')));
           }
         } else {
-          h += controls(s, btn('advance', 'See final results', 'Space', 'primary'));
+          h += controls(s, btn('advance', 'See Final Results', 'Space', 'primary'));
         }
         h += '<div class="fin-mini">' + standingsHtml(s, false) + '</div></div>';
         return h;
@@ -774,7 +775,7 @@
     return '<div class="card-big champion"><img src="/static/img/logo-light.svg" alt="" class="title-logo"><div class="cb-kicker">' + title + '</div>' +
       '<div class="champ-name">' + w.map(function (p) { return esc(p.name); }).join(' &amp; ') + '</div>' +
       '<div class="champ-score">' + money(w[0].score) + '</div>' + standingsHtml(s, true) +
-      '<div class="ov-controls">' + btn('exit', 'Back to lobby', '', 'primary') + btn('undo', 'Undo last judgment', 'U', 'ghost') + '</div></div>';
+      '<div class="ov-controls">' + btn('exit', 'Back to Lobby', '', 'primary') + btn('undo', 'Undo Last Judgment', 'U', 'ghost') + '</div></div>';
   }
 
   /* ---- reading: read aloud / auto-open ---- */
@@ -974,28 +975,28 @@
     var num = function (key, label, min, max) {
       return '<div class="opt-row"><label>' + label + '</label><input type="number" class="num-input" data-num="' + key + '" min="' + min + '" max="' + max + '" value="' + o[key] + '"></div>';
     };
-    dlg.innerHTML = '<div class="dlg-h"><h2>Game menu</h2><button class="dlg-x" type="button" data-close>&times;</button></div><div class="dlg-b">' +
+    dlg.innerHTML = '<div class="dlg-h"><h2>Game Menu</h2><button class="dlg-x" type="button" data-close>&times;</button></div><div class="dlg-b">' +
       '<div class="dlg-actions">' +
-      '<button type="button" class="btn" data-m="host">Open host console (H)</button>' +
-      '<button type="button" class="btn" data-m="mod">Moderator answers link</button>' +
-      '<button type="button" class="btn" data-m="full">Full screen (F)</button>' +
-      '<button type="button" class="btn" data-m="help">Keys &amp; rules (?)</button>' +
-      '<button type="button" class="btn" data-m="scores">Adjust scores</button>' +
-      (s.phase === 'board' ? '<button type="button" class="btn" data-m="endround">End this round now</button>' : '') +
-      '<button type="button" class="btn" data-m="quit">Leave game</button></div>' +
-      '<h3>Settings</h3>' + tog('sound', 'Sound effects') +
+      '<button type="button" class="btn" data-m="host">Open Host Console (H)</button>' +
+      '<button type="button" class="btn" data-m="mod">Moderator Answers Link</button>' +
+      '<button type="button" class="btn" data-m="full">Full Screen (F)</button>' +
+      '<button type="button" class="btn" data-m="help">Keys &amp; Rules (?)</button>' +
+      '<button type="button" class="btn" data-m="scores">Adjust Scores</button>' +
+      (s.phase === 'board' ? '<button type="button" class="btn" data-m="endround">End This Round Now</button>' : '') +
+      '<button type="button" class="btn" data-m="quit">Leave Game</button></div>' +
+      '<h3>Settings</h3>' + tog('sound', 'Sound Effects') +
       '<div class="opt-row"><label>Volume</label><input type="range" min="0" max="100" value="' + Math.round(o.volume * 100) + '" data-vol></div>' +
-      tog('readAloud', 'Read clues aloud') + tog('autoOpen', 'Open buzzers automatically') +
-      (o.autoOpen ? tog('openImmediately', '&nbsp;&nbsp;&#8627; Open immediately (as reading starts)') : '') +
-      tog('hideHostControls', 'Hide host buttons on this screen') +
-      num('buzzSeconds', 'Ring-in window (s)', 2, 30) + num('answerSeconds', 'Time to answer (s)', 2, 60) +
-      num('ddSeconds', 'Daily Double answer time (s)', 5, 60) + num('finalSeconds', 'Final think time (s)', 10, 120) + '</div>';
+      tog('readAloud', 'Read Clues Aloud') + tog('autoOpen', 'Open Buzzers Automatically') +
+      (o.autoOpen ? tog('openImmediately', '&nbsp;&nbsp;&#8627; Open Immediately (As Reading Starts)') : '') +
+      tog('hideHostControls', 'Hide Host Buttons on This Screen') +
+      num('buzzSeconds', 'Ring-In Window (S)', 2, 30) + num('answerSeconds', 'Time to Answer (S)', 2, 60) +
+      num('ddSeconds', 'Daily Double Answer Time (S)', 5, 60) + num('finalSeconds', 'Final Think Time (S)', 10, 120) + '</div>';
     if (!dlg.open) dlg.showModal();
   }
 
   function openHelp() {
     var dlg = $('dlg-help');
-    dlg.innerHTML = '<div class="dlg-h"><h2>Keys &amp; rules</h2><button class="dlg-x" type="button" data-close>&times;</button></div><div class="dlg-b">' +
+    dlg.innerHTML = '<div class="dlg-h"><h2>Keys &amp; Rules</h2><button class="dlg-x" type="button" data-close>&times;</button></div><div class="dlg-b">' +
       '<table class="keys"><tbody>' +
       '<tr><td><kbd>Space</kbd></td><td>Next step: open buzzers, continue, reveal</td></tr>' +
       '<tr><td><kbd>1</kbd>&ndash;<kbd>6</kbd></td><td>Ring in as that player (on the board: give that player control)</td></tr>' +
@@ -1020,7 +1021,7 @@
 
   function openScoreDialog(pid) {
     var dlg = $('dlg-score'), s = engine.s;
-    dlg.innerHTML = '<div class="dlg-h"><h2>Adjust scores</h2><button class="dlg-x" type="button" data-close>&times;</button></div><div class="dlg-b">' +
+    dlg.innerHTML = '<div class="dlg-h"><h2>Adjust Scores</h2><button class="dlg-x" type="button" data-close>&times;</button></div><div class="dlg-b">' +
       '<p class="field-note">Fix a mistake or award a bonus. Every change can be undone.</p>' +
       s.players.map(function (p) {
         return '<div class="score-row" data-pid="' + p.id + '"><span class="sr-name">' + esc(p.name) + '</span>' +
@@ -1153,5 +1154,5 @@
     });
   }
 
-  global.FJGame = { init: init, start: start, resume: resume, stop: stop, openModDialog: openModDialog };
+  global.FJGame = { init: init, start: start, resume: resume, stop: stop, openModDialog: openModDialog, modLinkUrl: function () { return modOpen().then(modLink); } };
 })(window);

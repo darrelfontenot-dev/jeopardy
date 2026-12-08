@@ -30,7 +30,7 @@
 
   function thinkMusicFor(choice) {
     if (isBuiltIn(choice)) return '';
-    return choice || me.thinkMusic || '';
+    return choice || me.thinkMusic || '/static/sounds/final-jeopardy.mp3';
   }
 
   function showScreen(name) {
@@ -46,6 +46,7 @@
       renderOpts();
       refreshResume();
       if (remoteMode) lobby.open();
+      if (!$('mod-link-input').value) loadModLink();
     } else lobby.pause();
     if (name === 'admin') { loadAdmin(); loadMedia(); }
   }
@@ -81,12 +82,25 @@
     $('local-players').hidden = remoteMode;
     $('local-player-btns').hidden = remoteMode;
     $('room-panel').hidden = !remoteMode;
+    $('room-joined').hidden = !remoteMode;
     $('players-note').textContent = remoteMode
-      ? 'Players tap Join as a player (or open the link), type the code and their name, and get a buzzer. The host can still ring anyone in with the number keys.'
+      ? 'Players open the player link, type the code and their name, and get a buzzer. The host can still ring anyone in with the number keys.'
       : 'Ring in with the number key shown next to each name, or by clicking the podium.';
     if (remoteMode && !$('screen-setup').hidden) lobby.open();
     renderRoom();
     renderPlayers();
+  }
+
+  /* The moderator link belongs to this browser, not to a game, so it is fetched once and kept. */
+  function loadModLink() {
+    var input = $('mod-link-input'), err = $('mod-error');
+    global.FJGame.modLinkUrl().then(function (url) {
+      input.value = url;
+      err.hidden = true;
+    }, function (e) {
+      err.hidden = false;
+      err.textContent = 'Could not make the moderator link: ' + e.message;
+    });
   }
 
   function renderRoom() {
@@ -125,7 +139,7 @@
     var list = speechSynthesis.getVoices().filter(function (v) { return /^en/i.test(v.lang); });
     list.sort(function (a, b) { return FJ.voiceScore(b) - FJ.voiceScore(a) || a.name.localeCompare(b.name); });
     var cur = FJ.loadPrefs().voice || '';
-    sel.innerHTML = '<option value="">Automatic (most natural)</option>' + list.map(function (v) {
+    sel.innerHTML = '<option value="">Automatic (Most Natural)</option>' + list.map(function (v) {
       return '<option value="' + esc(v.name) + '">' + esc(v.name.replace(/^Microsoft /, '')) + '</option>';
     }).join('');
     sel.value = list.some(function (v) { return v.name === cur; }) ? cur : '';
@@ -288,14 +302,19 @@
       FJ.savePrefs(p);
       renderRingMode();
     });
-    $('btn-copy-link').onclick = function () {
-      var inp = $('room-link');
-      inp.select();
-      if (navigator.clipboard) navigator.clipboard.writeText(inp.value).catch(function () { document.execCommand('copy'); });
-      else document.execCommand('copy');
-      $('btn-copy-link').textContent = 'Copied';
-      setTimeout(function () { $('btn-copy-link').textContent = 'Copy'; }, 1500);
-    };
+    function wireCopy(btnId, inputId) {
+      $(btnId).onclick = function () {
+        var inp = $(inputId), btn = $(btnId);
+        if (!inp.value) return;
+        inp.select();
+        if (navigator.clipboard) navigator.clipboard.writeText(inp.value).catch(function () { document.execCommand('copy'); });
+        else document.execCommand('copy');
+        btn.textContent = 'Copied';
+        setTimeout(function () { btn.textContent = 'Copy'; }, 1500);
+      };
+    }
+    wireCopy('btn-copy-link', 'room-link');
+    wireCopy('btn-copy-mod', 'mod-link-input');
     $('room-players').addEventListener('click', function (e) {
       var k = e.target.closest('[data-kick]');
       if (k && confirm('Remove this player from the game?')) lobby.kick(k.dataset.kick).catch(function (err) { alert(err.message); });
@@ -317,12 +336,12 @@
   function loadMe() {
     return api('/api/me').then(function (m) {
       me = m;
-      $('opt-think').placeholder = m.thinkMusic ? 'Default: ' + m.thinkMusic : 'Built-in music';
+      $('opt-think').placeholder = m.thinkMusic ? 'Default: ' + m.thinkMusic : 'Default: Final Jeopardy theme (or type "built-in")';
     }).catch(function () { /* the lobby still works without this call */ });
   }
 
   function unlockAdmin() {
-    if (!me.adminConfigured) { alert('Manage questions is off until an ADMIN_PASSWORD is set in the Vercel project settings.'); return; }
+    if (!me.adminConfigured) { alert('Manage Questions is off until an ADMIN_PASSWORD is set in the Vercel project settings.'); return; }
     var pw = prompt('Admin password:');
     if (!pw) return;
     try { localStorage.setItem(FJ.ADMIN_KEY, pw); } catch (e) { /* storage blocked */ }
@@ -340,18 +359,41 @@
       listInfo = r;
       var real = r.source === 'supabase';
       var rows = r.games.map(function (g) {
-        return '<tr><td>' + esc(g.title) + (g.source === 'sample' ? ' <span class="badge-review">built-in</span>' : '') + '</td><td>' + g.rounds + '</td><td>' + g.categories + '</td><td>' + g.clues + '</td><td>' + (g.hasFinal ? 'Yes' : 'No') + '</td>' +
+        return '<tr><td>' + esc(g.title) + (g.source === 'sample' ? ' <span class="badge-review">Built-In</span>' : '') + '</td><td>' + g.rounds + '</td><td>' + g.categories + '</td><td>' + g.clues + '</td><td>' + (g.hasFinal ? 'Yes' : 'No') + '</td>' +
           '<td>' + (g.updated ? esc(g.updated.replace('T', ' ').slice(0, 16)) : '') + '</td><td class="row-actions">' +
           '<button class="btn" data-preview="' + esc(g.id) + '" type="button">Preview</button>' +
+          '<button class="btn" data-download="' + esc(g.id) + '" type="button">Download</button>' +
           (real ? '<button class="btn" data-delete="' + esc(g.id) + '" type="button">Delete</button>' : '') + '</td></tr>';
       }).join('');
       $('sets-table').innerHTML = '<table class="ui-table"><thead><tr><th>Set</th><th>Rounds</th><th>Categories</th><th>Clues</th><th>Final</th><th>Updated</th><th></th></tr></thead><tbody>' + rows + '</tbody></table>' +
         (r.warning ? '<p class="notice">' + esc(r.warning) + '</p>' : '');
+      renderSetPicker();
     }).catch(function (e) { $('sets-table').innerHTML = '<p class="notice">' + esc(e.message) + '</p>'; });
   }
 
+  /* Uploading to an existing set replaces it; "New Question Set" reveals a name box. Built-in sets cannot be replaced. */
+  var NEW_SET = '__new__';
+
+  function renderSetPicker() {
+    var sel = $('up-set'), cur = sel.value;
+    var saved = games.filter(function (g) { return g.source !== 'sample'; });
+    sel.innerHTML = saved.map(function (g) { return '<option value="' + esc(g.id) + '">' + esc(g.title) + '</option>'; }).join('') +
+      '<option value="' + NEW_SET + '">+ New Question Set&hellip;</option>';
+    sel.value = saved.some(function (g) { return g.id === cur; }) || cur === NEW_SET ? cur : (saved.length ? saved[0].id : NEW_SET);
+    $('up-name').hidden = sel.value !== NEW_SET;
+  }
+
+  function download(id) {
+    var a = document.createElement('a');
+    a.href = '/api/games/' + encodeURIComponent(id) + '/download';
+    a.download = '';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+  }
+
   function upload() {
-    var f = $('up-file').files[0], name = $('up-name').value.trim();
+    var f = $('up-file').files[0], name = $('up-set').value === NEW_SET ? $('up-name').value.trim() : $('up-set').value;
     var out = $('upload-result');
     out.hidden = false;
     if (!name) { out.className = 'upload-result bad'; out.textContent = 'Give the question set a name.'; return; }
@@ -410,7 +452,7 @@
     $('btn-media-upload').disabled = false;
     return api('/api/admin/media').then(function (r) {
       if (!r.files.length) { table.innerHTML = '<p class="field-note">No media files uploaded yet.</p>'; return; }
-      table.innerHTML = '<table class="ui-table"><thead><tr><th></th><th>File name (use this in the Media column)</th><th>Type</th><th>Size</th><th></th></tr></thead><tbody>' +
+      table.innerHTML = '<table class="ui-table"><thead><tr><th></th><th>File Name (Use This in the Media Column)</th><th>Type</th><th>Size</th><th></th></tr></thead><tbody>' +
         r.files.map(function (f) {
           var src = '/api/media/' + encodeURIComponent(f.name);
           var thumb = f.kind === 'image' ? '<img class="media-thumb" src="' + esc(src) + '" alt="" loading="lazy">' : '';
@@ -458,6 +500,10 @@
 
   function wireAdmin() {
     $('btn-upload').onclick = upload;
+    $('up-set').onchange = function () {
+      $('up-name').hidden = $('up-set').value !== NEW_SET;
+      if (!$('up-name').hidden) $('up-name').focus();
+    };
     $('btn-media-upload').onclick = uploadMedia;
     $('media-table').addEventListener('click', function (e) {
       var d = e.target.closest('[data-media-delete]');
@@ -468,8 +514,9 @@
     });
     $('btn-close-preview').onclick = function () { $('preview-card').hidden = true; };
     $('sets-table').addEventListener('click', function (e) {
-      var p = e.target.closest('[data-preview]'), d = e.target.closest('[data-delete]');
+      var p = e.target.closest('[data-preview]'), d = e.target.closest('[data-delete]'), dl = e.target.closest('[data-download]');
       if (p) preview(p.dataset.preview);
+      if (dl) download(dl.dataset.download);
       if (d && confirm('Delete the question set "' + d.dataset.delete + '"? This cannot be undone.')) {
         fetch('/api/admin/games/' + encodeURIComponent(d.dataset.delete), { method: 'DELETE' })
           .then(function (r) { return r.json().then(function (b) { if (!r.ok) throw new Error(b.detail || 'Delete failed'); }); })
@@ -486,7 +533,6 @@
     if (q.has('mod')) { global.FJMod.mount(q.get('mod'), q.get('k') || ''); return; }
     if (q.has('join') || q.get('play') === '1') { global.FJPlayer.mount(q.get('join') || ''); return; }
     global.FJGame.init();
-    $('btn-mod-link').onclick = function () { global.FJGame.openModDialog(); };
     wireSetup();
     wireAdmin();
     renderPlayers();

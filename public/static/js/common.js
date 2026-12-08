@@ -53,6 +53,7 @@
   FJ.mediaInfo = function (ref) {
     ref = String(ref || '').trim();
     if (!ref) return null;
+    if (ref.indexOf('/static/sounds/') === 0) return { kind: 'audio', src: ref, name: ref };
     var m;
     if (/^https?:\/\//i.test(ref)) {
       if ((m = ref.match(/(?:youtube\.com\/(?:watch\?(?:.*&)?v=|embed\/|shorts\/)|youtu\.be\/)([\w-]{6,})/i))) {
