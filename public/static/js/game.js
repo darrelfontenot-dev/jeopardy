@@ -987,7 +987,7 @@
       '<button type="button" class="btn" data-m="full">Full Screen (F)</button>' +
       '<button type="button" class="btn" data-m="help">Keys &amp; Rules (?)</button>' +
       '<button type="button" class="btn" data-m="scores">Adjust Scores</button>' +
-      (s.phase === 'board' ? '<button type="button" class="btn" data-m="endround">End Round</button>' : '') +
+      ((s.phase === 'board' || s.phase === 'intro') ? '<button type="button" class="btn" data-m="endround">End Round</button>' : '') +
       '<button type="button" class="btn" data-m="quit">Leave Game</button></div>' +
       '<h3>Settings</h3>' + tog('sound', 'Sound Effects') +
       '<div class="opt-row"><label>Volume</label><input type="range" min="0" max="100" value="' + Math.round(o.volume * 100) + '" data-vol></div>' +

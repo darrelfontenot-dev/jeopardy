@@ -473,7 +473,7 @@
 
   /* Host ends the round before every clue has been played: straight on to the next round or Final Jeopardy. */
   Engine.prototype.endRound = function () {
-    if (this.s.phase !== 'board') return false;
+    if (this.s.phase !== 'board' && this.s.phase !== 'intro') return false;
     this._snapshot();
     this.s.phase = 'round_end';
     return this._advanceRound();
