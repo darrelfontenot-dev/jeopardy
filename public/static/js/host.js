@@ -199,7 +199,7 @@
       h += '<p class="host-line">Buzzers open <span id="h-timer" class="host-timer"></span>. Ring in for a player:</p><div class="host-actions">' + ringButtons(s) + '</div>';
     } else if (k.step === 'answering') {
       h += '<p class="host-line"><b>' + nameOf(k.answerer) + '</b> is answering <span id="h-timer" class="host-timer"></span>' + (k.timedOut ? ' <span class="pill-down">Time&rsquo;s up</span>' : '') + '</p>';
-      actions = b('judge', '&#10003; Correct (Y)', 'btn-primary', ' data-v="1"') + b('judge', '&#10007; Incorrect (N)', 'bad', ' data-v="0"');
+      actions = b('judge', '&#10003; Correct (Y)', 'good', ' data-v="1"') + b('judge', '&#10007; Incorrect (N)', 'bad', ' data-v="0"');
     } else if (k.step === 'reveal') actions = b('advance', 'Continue (Space)', 'btn-primary');
     if (k.reading && (k.step === 'open' || k.step === 'answering')) actions = b('advance', 'Done Reading &mdash; Start Clock (Space)', 'btn-primary') + actions;
     if (k.step !== 'reveal' && k.step !== 'dd_wager') actions += b('skip', 'Skip Clue (R)');
@@ -252,7 +252,7 @@
     else if (f.step === 'reveal') {
       var cur = eng.player(f.order[f.ri]);
       h += '<p class="host-line">Now judging <b>' + esc(cur.name) + '</b> (wager ' + money(f.wagers[cur.id] || 0) + ')</p>' + (s.room ? hostResponse(s, cur.id) : '') + '<div class="host-actions">' +
-        (f.shown ? b('judge', '&#10003; Correct (Y)', 'btn-primary', ' data-v="1"') + b('judge', '&#10007; Incorrect (N)', 'bad', ' data-v="0"') : b('advance', 'Reveal Response &amp; Wager (Space)', 'btn-primary')) +
+        (f.shown ? b('judge', '&#10003; Correct (Y)', 'good', ' data-v="1"') + b('judge', '&#10007; Incorrect (N)', 'bad', ' data-v="0"') : b('advance', 'Reveal Response &amp; Wager (Space)', 'btn-primary')) +
         (f.answerShown ? '' : b('fanswer', 'Show Correct Response (A)')) + '</div>';
     } else if (f.step === 'done') h += '<div class="host-actions">' + b('advance', 'See Final Results (Space)', 'btn-primary') + '</div>';
     return h;

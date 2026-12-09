@@ -280,6 +280,7 @@ html:has(body.in-game) { background: var(--g-night); }
 .host .btn:hover { border-color: var(--text-light); }
 .host .btn:disabled { opacity: .4; cursor: default; }
 .host .btn-primary { background: var(--blue-brand); border-color: var(--blue-brand); color: #fff; }
+.host .btn.good, .btn.good { background: #1f9d55; border-color: #1f9d55; color: #fff; }
 .host .btn.bad { background: var(--red); border-color: var(--red); color: #fff; }
 .host .num-input { width: 110px; border: 1px solid var(--border); border-radius: var(--radius-md); padding: 7px 10px; font-family: inherit; }
 .host .mini-board { display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); gap: 4px; margin-top: 8px; }
