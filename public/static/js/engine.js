@@ -579,12 +579,13 @@
     var f = this.s.final;
     if (!f) return false;
     var t = this.now();
-    var movable = f.step === 'category' || f.step === 'ready' || f.step === 'clue' || f.step === 'done' || (f.step === 'reveal' && !f.shown);
+    var movable = f.step === 'category' || f.step === 'ready' || f.step === 'reading' || f.step === 'clue' || f.step === 'done' || (f.step === 'reveal' && !f.shown);
     if (!movable) return false;
     this._snapshot();
     switch (f.step) {
       case 'category': f.step = 'wager'; break;
-      case 'ready': f.step = 'clue'; f.deadline = t + this.s.opts.finalSeconds * 1000; f.timeUp = false; this._cue('thinkstart'); break;
+      case 'ready': f.step = 'reading'; break;
+      case 'reading': f.step = 'clue'; f.deadline = t + this.s.opts.finalSeconds * 1000; f.timeUp = false; this._cue('thinkstart'); break;
       case 'clue': f.step = 'reveal'; f.deadline = null; f.ri = 0; f.shown = false; f.closedAt = f.closedAt || t; this._cue('thinkstop'); break;
       case 'reveal': f.shown = true; this._cue('select'); break;
       case 'done': this.s.phase = 'over'; this._cue('gameover'); break;

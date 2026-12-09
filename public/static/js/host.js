@@ -243,6 +243,7 @@
       h += '<p class="host-line">' + nameOf(pid) + ' (' + money(p.score) + ') is wagering on the main screen, or enter it here:</p>' +
         '<div class="host-actions"><input id="h-fwager" class="num-input" type="number" min="0" max="' + p.score + '" data-pid="' + pid + '" placeholder="Wager">' + b('fwager', 'Lock In', 'btn-primary') + '</div>';
     } else if (f.step === 'ready') h += '<div class="host-actions">' + b('advance', 'Reveal the Clue (Space)', 'btn-primary') + '</div>';
+    else if (f.step === 'reading') h += '<p class="host-line">Read the clue aloud, then start the clock.</p><div class="host-actions">' + b('advance', 'Start the Clock (Space)', 'btn-primary') + '</div>';
     else if (f.step === 'clue') {
       h += '<p class="host-line">Think time <span id="h-timer" class="host-timer"></span></p>';
       if (s.room) h += '<p class="host-line"><b>Responses in:</b> ' + f.eligible.map(function (id) { return (s.fresp && s.fresp[id] ? '&#10003; ' : '&hellip; ') + nameOf(id); }).join(' &nbsp;&middot;&nbsp; ') + '</p>';

@@ -20,9 +20,7 @@
   function resume(json, exitFn) {
     onExit = exitFn;
     attach(E.restore(json));
-    if (engine.s.phase === 'final' && engine.s.final.step === 'clue') {
-      if (hasSoundMedia(engine.s)) pendingThink = true; else S.thinkStart();
-    }
+    if (engine.s.phase === 'final' && engine.s.final.step === 'clue') S.thinkStart();
   }
 
   function attach(e) {
@@ -317,11 +315,7 @@
   /* ------------------------------------------------------------------ rendering */
 
   function onCue(name, d) {
-    if (name === 'thinkstart') {
-      // A video or sound Final clue plays first; the think music starts when it ends.
-      if (hasSoundMedia(engine.s)) pendingThink = true; else S.thinkStart();
-      return;
-    }
+    if (name === 'thinkstart') { S.thinkStart(); return; }
     if (name === 'thinkstop') { pendingThink = false; S.thinkStop(); return; }
     if (name === 'undo' && !(engine.s.phase === 'final' && engine.s.final.step === 'clue')) { pendingThink = false; S.thinkStop(); }
     if (name === 'timeup' && engine.s.phase === 'final') S.thinkStop();
@@ -530,7 +524,7 @@
       }
       return cell && cell.media ? { key: s.clue.id + '|' + cell.media, ref: cell.media, autoplay: s.clue.step === 'reading' || !!s.clue.reading } : null;
     }
-    if (s.phase === 'final' && s.final && s.final.step === 'clue' && s.finalClue && s.finalClue.media) {
+    if (s.phase === 'final' && s.final && (s.final.step === 'reading' || s.final.step === 'clue') && s.finalClue && s.finalClue.media) {
       return { key: 'final|' + s.finalClue.media, ref: s.finalClue.media, autoplay: true };
     }
     if (s.phase === 'final' && s.final && s.final.answerShown && s.finalClue && s.finalClue.answerMedia) {
@@ -625,7 +619,9 @@
     } else if (s.phase === 'clue' && s.clue && s.clue.step === 'reading' && s.opts.autoOpen) {
       autoTimer = setTimeout(function () { if (engine && engine.s.clue && engine.s.clue.step === 'reading') engine.openBuzzers(); }, 350);
     }
-    if (pendingThink && s.phase === 'final' && s.final.step === 'clue') { pendingThink = false; S.thinkStart(); }
+    if (s.phase === 'final' && s.final && s.final.step === 'reading') {
+      autoTimer = setTimeout(function () { if (engine && engine.s.final && engine.s.final.step === 'reading') engine.finalAdvance(); }, 350);
+    }
   }
 
   function clueHtml(s) {
@@ -738,17 +734,18 @@
       case 'ready':
         return '<div class="card-big final"><div class="cb-kicker">FINAL JEOPARDY</div><div class="fin-cat">' + esc(fc.category) + '</div>' +
           '<div class="cb-note">All wagers are locked in.</div>' + controls(s, btn('advance', 'Reveal the Clue', 'Space', 'primary')) + '</div>';
+      case 'reading':
       case 'clue':
         return '<div class="ov-meta"><span class="ov-cat">' + esc(fc.category) + '</span><span class="ov-val">FINAL JEOPARDY</span></div>' +
           (fc.media ? '<div class="ov-media-slot"></div>' : '') +
           '<div class="ov-text" id="ov-text">' + esc(fc.clue) + '</div>' +
-          '<div class="ov-status" id="ov-status"><span id="timer-text" class="timer-text big"></span>' + (f.timeUp ? ' <span class="timesup">TIME&rsquo;S UP &mdash; pens down</span>' : '') + '</div>' +
+          (f.step === 'reading' ? '<div class="ov-status"><span class="cb-note">Reading the clue&hellip;</span></div>' : '<div class="ov-status" id="ov-status"><span id="timer-text" class="timer-text big"></span>' + (f.timeUp ? ' <span class="timesup">TIME&rsquo;S UP &mdash; pens down</span>' : '') + '</div>') +
           '<div class="final-bar"><i id="final-bar"></i></div>' +
           (link ? '<ul class="remote-wagers fin-answered">' + f.eligible.map(function (id) {
             var done = !!(s.fresp && s.fresp[id]);
             return '<li class="' + (done ? 'done' : '') + '">' + (done ? '&#10003; ' : '&hellip; ') + esc(nameOf(id)) + '</li>';
           }).join('') + '</ul>' : '') +
-          controls(s, btn('advance', f.timeUp ? 'Reveal Answers' : 'End Timer &amp; Reveal', 'Space', 'primary'));
+          controls(s, f.step === 'reading' ? btn('advance', 'Start the Clock', 'Space', 'primary') : btn('advance', f.timeUp ? 'Reveal Answers' : 'End Timer &amp; Reveal', 'Space', 'primary'));
       case 'reveal':
       case 'done': {
         var done = f.step === 'done';
@@ -801,6 +798,26 @@
   if (global.speechSynthesis) speechSynthesis.getVoices();
 
   function afterRender(s) {
+    if (s.phase === 'final' && s.final && s.final.step === 'reading') {
+      var fsig = 'final:' + s.final.step;
+      if (fsig === readSig) return;
+      clearTimeout(autoTimer);
+      if (global.speechSynthesis) speechSynthesis.cancel();
+      readSig = fsig;
+      var ftext = s.finalClue.clue;
+      var startClock = function () { autoTimer = setTimeout(function () { if (engine && engine.s.final && engine.s.final.step === 'reading') engine.finalAdvance(); }, 350); };
+      if (hasSoundMedia(s)) return;
+      if (s.opts.readAloud && s.opts.sound && global.speechSynthesis) {
+        var fu = new SpeechSynthesisUtterance(ftext);
+        var fv = pickVoice();
+        if (fv) { fu.voice = fv; fu.lang = fv.lang; } else fu.lang = 'en-US';
+        fu.rate = 1.12;
+        fu.volume = s.opts.volume;
+        fu.onend = startClock; fu.onerror = startClock;
+        speechSynthesis.speak(fu);
+      }
+      return;
+    }
     var k = s.clue;
     var reading = s.phase === 'clue' && k && (k.step === 'reading' || (k.reading && (k.step === 'open' || k.step === 'answering')));
     var sig = reading ? k.id + ':' + (k.wager || 0) : '';

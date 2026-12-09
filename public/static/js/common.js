@@ -106,7 +106,7 @@
     if (s.phase === 'round_end') return 'Round complete';
     if (s.phase === 'over') return 'Game over';
     if (s.phase === 'final') {
-      return { category: 'Reveal the category', wager: 'Collecting secret wagers', ready: 'Wagers are in', clue: 'Players are writing their answers', reveal: 'Revealing answers', done: 'All answers judged' }[s.final.step] || '';
+      return { category: 'Reveal the category', wager: 'Collecting secret wagers', ready: 'Wagers are in', reading: 'Read the clue, then start the clock', clue: 'Players are writing their answers', reveal: 'Revealing answers', done: 'All answers judged' }[s.final.step] || '';
     }
     if (!k) return '';
     return {

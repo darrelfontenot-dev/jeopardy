@@ -265,7 +265,7 @@
         '<button class="pl-btn" type="submit">Lock In Wager</button>' +
         '<p class="pl-err">' + esc(view.errors[slot] || '') + '</p></form></div>';
     }
-    if (f.step === 'ready') return h + '<p class="pl-ok">All wagers are in. The clue is next.</p></div>';
+    if (f.step === 'ready' || f.step === 'reading') return h + '<p class="pl-ok">' + (f.step === 'ready' ? 'All wagers are in. The clue is next.' : 'The clue is being read. Get ready to write your response.') + '</p></div>';
     if (f.step === 'clue' && !f.timeUp) return h + responseForm() + '</div>';
     if (f.step === 'clue') return h + '<p class="pl-bad">Time&rsquo;s up &mdash; pens down!</p>' + sentHtml() + '</div>';
     var res = f.results[slot];
@@ -351,7 +351,7 @@
    * draft the moment time runs out (or the host ends the clock early). */
   function responseLive(v) {
     var f = v && v.phase === 'final' && v.final, eligible = f && f.eligible.indexOf(me.slot) >= 0;
-    if (!f || f.step === 'category' || f.step === 'wager' || f.step === 'ready') { if (fr.sent || fr.text || fr.active) resetResponse(); return false; }
+    if (!f || f.step === 'category' || f.step === 'wager' || f.step === 'ready' || f.step === 'reading') { if (fr.sent || fr.text || fr.active) resetResponse(); return false; }
     var open = eligible && f.step === 'clue' && !f.timeUp;
     if (open) {
       if (!fr.active) return false;          // first render of the form
