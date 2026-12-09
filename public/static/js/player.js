@@ -277,9 +277,9 @@
 
   // The response being written. The form is built once per clue and left alone by later renders,
   // so typing and handwriting survive the live updates.
-  var fr = { mode: 'type', text: '', pad: null, sent: null, dirty: false, err: '', active: false };
+  var fr = { mode: 'write', text: '', pad: null, sent: null, dirty: false, err: '', active: false };
 
-  function resetResponse() { fr = { mode: 'type', text: '', pad: null, sent: null, dirty: false, err: '', active: false }; }
+  function resetResponse() { fr = { mode: 'write', text: '', pad: null, sent: null, dirty: false, err: '', active: false }; }
 
   function responseForm() {
     var write = fr.mode === 'write';
