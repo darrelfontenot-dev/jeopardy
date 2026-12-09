@@ -471,20 +471,22 @@
     return true;
   };
 
-  /* Host ends the round before every clue has been played (as when time runs out on TV). */
+  /* Host ends the round before every clue has been played: straight on to the next round or Final Jeopardy. */
   Engine.prototype.endRound = function () {
     if (this.s.phase !== 'board') return false;
     this._snapshot();
     this.s.phase = 'round_end';
-    this._cue('roundend');
-    this._emit();
-    return true;
+    return this._advanceRound();
   };
 
   Engine.prototype.nextRound = function () {
-    var s = this.s;
-    if (s.phase !== 'round_end') return false;
+    if (this.s.phase !== 'round_end') return false;
     this._snapshot();
+    return this._advanceRound();
+  };
+
+  Engine.prototype._advanceRound = function () {
+    var s = this.s;
     if (s.round + 1 < s.boards.length) {
       s.round += 1;
       s.phase = 'intro';

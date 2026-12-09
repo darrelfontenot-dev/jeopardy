@@ -984,11 +984,10 @@
     dlg.innerHTML = '<div class="dlg-h"><h2>Game Menu</h2><button class="dlg-x" type="button" data-close>&times;</button></div><div class="dlg-b">' +
       '<div class="dlg-actions">' +
       '<button type="button" class="btn" data-m="host">Open Host Console (H)</button>' +
-      '<button type="button" class="btn" data-m="mod">Moderator Answers Link</button>' +
       '<button type="button" class="btn" data-m="full">Full Screen (F)</button>' +
       '<button type="button" class="btn" data-m="help">Keys &amp; Rules (?)</button>' +
       '<button type="button" class="btn" data-m="scores">Adjust Scores</button>' +
-      (s.phase === 'board' ? '<button type="button" class="btn" data-m="endround">End This Round Now</button>' : '') +
+      (s.phase === 'board' ? '<button type="button" class="btn" data-m="endround">End Round</button>' : '') +
       '<button type="button" class="btn" data-m="quit">Leave Game</button></div>' +
       '<h3>Settings</h3>' + tog('sound', 'Sound Effects') +
       '<div class="opt-row"><label>Volume</label><input type="range" min="0" max="100" value="' + Math.round(o.volume * 100) + '" data-vol></div>' +
@@ -1063,7 +1062,7 @@
       else if (what === 'full') toggleFullscreen();
       else if (what === 'help') openHelp();
       else if (what === 'scores') openScoreDialog();
-      else if (what === 'endround') { if (confirm('End this round now? Unplayed clues are skipped.')) engine.endRound(); }
+      else if (what === 'endround') { if (confirm('End this round now? Unplayed clues are skipped and the game moves on to the next round.')) engine.endRound(); }
       else if (what === 'quit') leave();
     });
     $('dlg-menu').addEventListener('input', function (e) {
