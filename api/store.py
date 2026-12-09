@@ -137,20 +137,24 @@ def list_games() -> dict[str, Any]:
 
 
 def get_game(game_id: str) -> dict[str, Any] | None:
-    if game_id in BUILTINS:
-        return builtin_game(game_id)
-    if not database_configured():
-        return None
-    rows = db.fetch_all(
-        """
-        SELECT round, category, value, clue, answer, daily_double, sort_order, media, answer_media
-        FROM fj_questions WHERE game_id = %s ORDER BY sort_order
-        """,
-        (game_id,),
-    )
-    if not rows:
-        return None
-    return build_game(game_id, rows, SOURCE)
+    """A saved copy (an upload) wins over the built-in set of the same name."""
+    rows = []
+    if database_configured():
+        try:
+            rows = db.fetch_all(
+                """
+                SELECT round, category, value, clue, answer, daily_double, sort_order, media, answer_media
+                FROM fj_questions WHERE game_id = %s ORDER BY sort_order
+                """,
+                (game_id,),
+            )
+        except Exception:  # noqa: BLE001
+            if game_id not in BUILTINS:
+                raise
+            log.warning("could not read saved copy of %s; using the built-in set", game_id)
+    if rows:
+        return build_game(game_id, rows, SOURCE)
+    return builtin_game(game_id) if game_id in BUILTINS else None
 
 
 def replace_game(game_id: str, rows: list[dict[str, Any]], user: str) -> list[str]:

@@ -380,7 +380,7 @@
           '<td>' + (g.updated ? esc(g.updated.replace('T', ' ').slice(0, 16)) : '') + '</td><td class="row-actions">' +
           '<button class="btn" data-preview="' + esc(g.id) + '" type="button">Preview</button>' +
           '<button class="btn" data-download="' + esc(g.id) + '" type="button">Download</button>' +
-          (real ? '<button class="btn" data-delete="' + esc(g.id) + '" type="button">Delete</button>' : '') + '</td></tr>';
+          (real && g.source !== 'sample' ? '<button class="btn" data-delete="' + esc(g.id) + '" type="button">' + (BUILTIN_IDS.indexOf(g.id) >= 0 ? 'Reset' : 'Delete') + '</button>' : '') + '</td></tr>';
       }).join('');
       $('sets-table').innerHTML = '<table class="ui-table"><thead><tr><th>Set</th><th>Rounds</th><th>Categories</th><th>Clues</th><th>Final</th><th>Updated</th><th></th></tr></thead><tbody>' + rows + '</tbody></table>' +
         (r.warning ? '<p class="notice">' + esc(r.warning) + '</p>' : '');
@@ -388,12 +388,13 @@
     }).catch(function (e) { $('sets-table').innerHTML = '<p class="notice">' + esc(e.message) + '</p>'; });
   }
 
-  /* Uploading to an existing set replaces it; "New Question Set" reveals a name box. Built-in sets cannot be replaced. */
+  /* Uploading to an existing set replaces it (built-in sets too: the upload then takes over until it is reset); "New Question Set" reveals a name box. */
   var NEW_SET = '__new__';
+  var BUILTIN_IDS = ['christmas-kids', 'christmas-1', 'christmas-2', 'general-knowledge-kids', 'general-knowledge-1', 'general-knowledge-2'];
 
   function renderSetPicker() {
     var sel = $('up-set'), cur = sel.value;
-    var saved = games.filter(function (g) { return g.source !== 'sample'; });
+    var saved = games;
     sel.innerHTML = saved.map(function (g) { return '<option value="' + esc(g.id) + '">' + esc(g.title) + '</option>'; }).join('') +
       '<option value="' + NEW_SET + '">+ New Question Set&hellip;</option>';
     sel.value = saved.some(function (g) { return g.id === cur; }) || cur === NEW_SET ? cur : (saved.length ? saved[0].id : NEW_SET);
@@ -534,7 +535,7 @@
       var p = e.target.closest('[data-preview]'), d = e.target.closest('[data-delete]'), dl = e.target.closest('[data-download]');
       if (p) preview(p.dataset.preview);
       if (dl) download(dl.dataset.download);
-      if (d && confirm('Delete the question set "' + d.dataset.delete + '"? This cannot be undone.')) {
+      if (d && confirm(BUILTIN_IDS.indexOf(d.dataset.delete) >= 0 ? 'Reset "' + d.dataset.delete + '" to the built-in version? Your uploaded changes will be lost.' : 'Delete the question set "' + d.dataset.delete + '"? This cannot be undone.')) {
         fetch('/api/admin/games/' + encodeURIComponent(d.dataset.delete), { method: 'DELETE' })
           .then(function (r) { return r.json().then(function (b) { if (!r.ok) throw new Error(b.detail || 'Delete failed'); }); })
           .then(loadAdmin).catch(function (err) { alert(err.message); });
