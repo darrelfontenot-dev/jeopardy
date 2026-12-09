@@ -1,0 +1,443 @@
+{
+  "id": "christmas-2",
+  "title": "Christmas 2",
+  "final": {
+    "category": "MOVIE QUOTES",
+    "clue": "\"Every time a bell rings, an angel gets his\" these, according to Zuzu in \"It's a Wonderful Life\".",
+    "answer": "What are wings?"
+  },
+  "rounds": [
+    {
+      "key": "1",
+      "name": "Jeopardy",
+      "categories": [
+        {
+          "name": "MOVIES & TV",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "This actor played the villain Hans Gruber in \"Die Hard\".",
+              "answer": "Who is Alan Rickman?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "This actor played Ebenezer Scrooge opposite Kermit and Miss Piggy in \"The Muppet Christmas Carol\".",
+              "answer": "Who is Michael Caine?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "Hugh Grant plays the British prime minister who dances through 10 Downing Street in this 2003 film.",
+              "answer": "What is \"Love Actually\"?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "Billy Bob Thornton plays a drunken department store Santa in this 2003 dark comedy.",
+              "answer": "What is \"Bad Santa\"?",
+              "dd": false
+            },
+            {
+              "value": 1000,
+              "clue": "Bing Crosby, Rosemary Clooney and this comedic actor star in 1954's \"White Christmas\".",
+              "answer": "Who is Danny Kaye?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "MUSIC",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "Wham! released this 1984 holiday song about a former love.",
+              "answer": "What is \"Last Christmas\"?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "\"Chestnuts roasting on an open fire\" begins this song that Nat King Cole made famous.",
+              "answer": "What is \"The Christmas Song\"?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "The melody of \"Carol of the Bells\" comes from a folk chant from this country.",
+              "answer": "What is Ukraine?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "Handel's \"Messiah,\" with its \"Hallelujah\" chorus, premiered in 1742 in this Irish city.",
+              "answer": "What is Dublin?",
+              "dd": false
+            },
+            {
+              "value": 1000,
+              "clue": "This American composer of \"Sleigh Ride\" also wrote \"The Typewriter\".",
+              "answer": "Who is Leroy Anderson?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "SANTA LORE",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "Rudolph was created in 1939 for a booklet given away by this department store chain.",
+              "answer": "What is Montgomery Ward?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "The Dutch name for Saint Nicholas is this, the root of \"Santa Claus\".",
+              "answer": "Who is Sinterklaas?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "In 1955 a misprinted phone number in an ad for this department store started the Santa-tracking tradition.",
+              "answer": "What is Sears?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "This illustrator's Coca-Cola ads from 1931 helped define Santa's modern look.",
+              "answer": "Who is Haddon Sundblom?",
+              "dd": true
+            },
+            {
+              "value": 1000,
+              "clue": "In German, the reindeer name \"Blitzen\" means this weather event.",
+              "answer": "What is lightning?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "FOOD & DRINK",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "\"Oh, bring us some\" this pudding, \"and bring some out here\".",
+              "answer": "What is figgy pudding?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "This German fruit bread, dusted with powdered sugar, is traditionally baked in Dresden.",
+              "answer": "What is stollen?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "Wassail is a hot spiced drink traditionally made with ale or this apple beverage.",
+              "answer": "What is cider?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "Traditional mince pies originally contained chopped fruit, suet, spices and this.",
+              "answer": "What is meat?",
+              "dd": false
+            },
+            {
+              "value": 1000,
+              "clue": "The traditional Polish Christmas Eve supper, Wigilia, includes this many meatless dishes.",
+              "answer": "What is twelve?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "LITERATURE",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "This author published \"A Christmas Carol\" in 1843.",
+              "answer": "Who is Charles Dickens?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "A young couple sacrifice their prized possessions to buy gifts in this O. Henry story.",
+              "answer": "What is \"The Gift of the Magi\"?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "Dr. Seuss published \"How the Grinch Stole Christmas!\" in this year.",
+              "answer": "What is 1957?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "\"The Nutcracker and the Mouse King\" was written by this German Romantic author.",
+              "answer": "Who is E.T.A. Hoffmann?",
+              "dd": false
+            },
+            {
+              "value": 1000,
+              "clue": "Chris Van Allsburg wrote and illustrated this book about a boy who rides a magic train, first published in 1985.",
+              "answer": "What is \"The Polar Express\"?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "TRADITIONS",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "An Advent wreath holds this many candles.",
+              "answer": "What is four?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "The Twelve Days of Christmas conclude with this feast on January 6.",
+              "answer": "What is Epiphany?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "This nine-branched candelabrum is lit during Hanukkah.",
+              "answer": "What is a hanukkiah (menorah)?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "Christmas crackers were invented in the 1840s by a confectioner named Tom Smith in this country.",
+              "answer": "What is England (the United Kingdom)?",
+              "dd": false
+            },
+            {
+              "value": 1000,
+              "clue": "In Italy, a kindly witch named this brings gifts to children on Epiphany.",
+              "answer": "Who is La Befana?",
+              "dd": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "2",
+      "name": "Double Jeopardy",
+      "categories": [
+        {
+          "name": "WORLD CHRISTMAS",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "Nuremberg's famous Christkindlesmarkt is in this country.",
+              "answer": "What is Germany?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "This Southeast Asian country is known for the world's longest Christmas season, starting in September.",
+              "answer": "What is the Philippines?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "In this Venezuelan capital, many residents roller-skate to early morning Christmas Mass.",
+              "answer": "What is Caracas?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "Spiders and webs are lucky tree ornaments in this Eastern European country.",
+              "answer": "What is Ukraine?",
+              "dd": true
+            },
+            {
+              "value": 2000,
+              "clue": "Each Advent, a giant straw Yule Goat is built in the town of Gävle in this Scandinavian country.",
+              "answer": "What is Sweden?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "CHRISTMAS HISTORY",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "The Roman winter festival of Saturnalia was held in this month.",
+              "answer": "What is December?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "The earliest known record of a December 25 Christmas celebration, in 336 A.D., is from this city.",
+              "answer": "What is Rome?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "Charlemagne was crowned emperor on Christmas Day in the year 800 by this pope.",
+              "answer": "Who is Leo III?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "William the Conqueror was crowned king of England on Christmas Day 1066 at this London abbey.",
+              "answer": "What is Westminster Abbey?",
+              "dd": false
+            },
+            {
+              "value": 2000,
+              "clue": "George Washington crossed the Delaware on Christmas night 1776 to attack Hessian troops in this New Jersey city.",
+              "answer": "What is Trenton?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "SCIENCE & NATURE",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "North American reindeer are known by this name.",
+              "answer": "What is caribou?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "The colorful \"petals\" of a poinsettia are actually these modified leaves.",
+              "answer": "What are bracts?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "Reindeer are the only deer in which both males and females grow these.",
+              "answer": "What are antlers?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "Frankincense and myrrh are both this plant product.",
+              "answer": "What is resin (tree resin or sap)?",
+              "dd": false
+            },
+            {
+              "value": 2000,
+              "clue": "In December 2020, Jupiter and this planet appeared closest in nearly 400 years, nicknamed the \"Christmas Star\".",
+              "answer": "What is Saturn?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "NUMBERS GAME",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "In the poem \"A Visit from St. Nicholas,\" Santa's sleigh is pulled by this many reindeer.",
+              "answer": "What is eight?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "In \"A Christmas Carol,\" Scrooge is visited by this many ghosts of Christmas.",
+              "answer": "What is three?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "Over all twelve days, \"my true love\" gives this total number of gifts.",
+              "answer": "What is 364?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "The first Rockefeller Center Christmas tree went up in this year during the Great Depression.",
+              "answer": "What is 1931?",
+              "dd": false
+            },
+            {
+              "value": 2000,
+              "clue": "\"A Charlie Brown Christmas\" premiered on TV in this year.",
+              "answer": "What is 1965?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "WHO SANG IT?",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "She purred \"Santa Baby\" in 1953.",
+              "answer": "Who is Eartha Kitt?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "This band sang \"Fairytale of New York\" with Kirsty MacColl.",
+              "answer": "Who are The Pogues?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "He sang \"It's the Most Wonderful Time of the Year\" on his 1963 holiday album.",
+              "answer": "Who is Andy Williams?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "Bob Geldof organized this 1984 charity supergroup that recorded \"Do They Know It's Christmas?\"",
+              "answer": "What is Band Aid?",
+              "dd": false
+            },
+            {
+              "value": 2000,
+              "clue": "This former Beatle wrote and recorded \"Wonderful Christmastime\" in 1979.",
+              "answer": "Who is Paul McCartney?",
+              "dd": true
+            }
+          ]
+        },
+        {
+          "name": "SAINTS & SCRIPTURE",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "The visitors who followed the star are known by this Latin-derived name, also meaning \"wise men\".",
+              "answer": "Who are the Magi?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "The feast day of Saint Nicholas falls on this December date.",
+              "answer": "What is December 6?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "Only two Gospels contain nativity accounts: Matthew and this one.",
+              "answer": "What is Luke?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "In 1223 this saint of Assisi created the first live nativity scene.",
+              "answer": "Who is Saint Francis?",
+              "dd": false
+            },
+            {
+              "value": 2000,
+              "clue": "Orthodox churches that still follow this old calendar celebrate Christmas in January.",
+              "answer": "What is the Julian calendar?",
+              "dd": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

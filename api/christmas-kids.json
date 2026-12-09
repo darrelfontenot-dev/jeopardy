@@ -1,0 +1,443 @@
+{
+  "id": "christmas-kids",
+  "title": "Christmas Kids",
+  "final": {
+    "category": "THE SEASON",
+    "clue": "Christmas Day is celebrated in this last month of the year.",
+    "answer": "What is December?"
+  },
+  "rounds": [
+    {
+      "key": "1",
+      "name": "Jeopardy",
+      "categories": [
+        {
+          "name": "SANTA CLAUS",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "Santa Claus wears a suit that is this color.",
+              "answer": "What is red?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "Santa slides down this part of a house to deliver presents.",
+              "answer": "What is the chimney?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "Santa's home and workshop are at this very cold place.",
+              "answer": "What is the North Pole?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "Santa's small helpers who make the toys are called these.",
+              "answer": "What are elves?",
+              "dd": false
+            },
+            {
+              "value": 1000,
+              "clue": "Santa laughs with this three-word jolly sound.",
+              "answer": "What is \"Ho, ho, ho\"?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "REINDEER",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "Santa's sleigh is pulled by these animals.",
+              "answer": "What are reindeer?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "Rudolph's nose is this color.",
+              "answer": "What is red?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "Rudolph's special nose is helpful because it does this in the dark.",
+              "answer": "What is glow (light up)?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "Dasher, Dancer, Prancer, Vixen and this reindeer named for a space object with a tail.",
+              "answer": "Who is Comet?",
+              "dd": false
+            },
+            {
+              "value": 1000,
+              "clue": "This reindeer shares its name with the little winged symbol of Valentine's Day.",
+              "answer": "Who is Cupid?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "CHRISTMAS FOODS",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "These red-and-white striped sweets are shaped like a hook.",
+              "answer": "What are candy canes?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "This spicy cookie is shaped like a little person and decorated with icing.",
+              "answer": "What is a gingerbread man (or cookie)?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "Children often leave Santa cookies and a glass of this white drink.",
+              "answer": "What is milk?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "This warm chocolatey drink is topped with marshmallows on a cold day.",
+              "answer": "What is hot chocolate?",
+              "dd": true
+            },
+            {
+              "value": 1000,
+              "clue": "This thick, creamy holiday drink has the word \"egg\" in its name.",
+              "answer": "What is eggnog?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "CHRISTMAS SONGS",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "\"Jingle bells, jingle bells, jingle all the\" this.",
+              "answer": "What is way?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "\"Rudolph the Red-Nosed\" this animal.",
+              "answer": "What is a reindeer?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "\"Deck the halls with boughs of\" this prickly green plant.",
+              "answer": "What is holly?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "\"Frosty the\" this, \"was a jolly happy soul\".",
+              "answer": "What is a snowman?",
+              "dd": false
+            },
+            {
+              "value": 1000,
+              "clue": "On the first day of Christmas, my true love gave to me a partridge in this kind of tree.",
+              "answer": "What is a pear tree?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "DECORATIONS",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "We hang lights and ornaments on this big green tree.",
+              "answer": "What is a Christmas tree?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "This shiny shape often sits at the very top of a Christmas tree.",
+              "answer": "What is a star?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "These sock-shaped bags are hung by the fireplace to hold small gifts.",
+              "answer": "What are stockings?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "A Christmas wreath is shaped like this.",
+              "answer": "What is a circle (ring)?",
+              "dd": false
+            },
+            {
+              "value": 1000,
+              "clue": "It is tradition to kiss under this plant with white berries.",
+              "answer": "What is mistletoe?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "CHRISTMAS MOVIES",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "This green grump tried to steal Christmas from the Whos.",
+              "answer": "Who is the Grinch?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "In \"Home Alone,\" this boy has to protect his house from two burglars.",
+              "answer": "Who is Kevin?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "In the movie \"Elf,\" Buddy was raised at the North Pole as one of these.",
+              "answer": "What is an elf?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "In \"The Polar Express,\" children ride a magic one of these to the North Pole.",
+              "answer": "What is a train?",
+              "dd": false
+            },
+            {
+              "value": 1000,
+              "clue": "In \"A Charlie Brown Christmas,\" this beagle decorates his doghouse.",
+              "answer": "Who is Snoopy?",
+              "dd": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "2",
+      "name": "Double Jeopardy",
+      "categories": [
+        {
+          "name": "WINTER FUN",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "You roll big balls of snow and stack them to make this.",
+              "answer": "What is a snowman?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "White flakes of frozen water fall from the sky as this.",
+              "answer": "What is snow?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "You ride this down a snowy hill.",
+              "answer": "What is a sled?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "You glide across ice wearing these.",
+              "answer": "What are ice skates?",
+              "dd": true
+            },
+            {
+              "value": 2000,
+              "clue": "This pointy, frozen spike of water hangs from a roof.",
+              "answer": "What is an icicle?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "WINTER ANIMALS",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "This black-and-white bird cannot fly but loves the icy cold of Antarctica.",
+              "answer": "What is a penguin?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "This big white bear lives near the North Pole.",
+              "answer": "What is a polar bear?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "This bright red bird is often pictured on Christmas cards.",
+              "answer": "What is a cardinal?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "In the Christmas story, the three wise men rode these humped animals.",
+              "answer": "What are camels?",
+              "dd": false
+            },
+            {
+              "value": 2000,
+              "clue": "The Grinch has this loyal dog.",
+              "answer": "Who is Max?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "AROUND THE WORLD",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "\"Feliz Navidad\" means \"Merry Christmas\" in this language.",
+              "answer": "What is Spanish?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "In England, Santa Claus is also called Father this.",
+              "answer": "What is Christmas?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "When it is Christmas in Australia, it is this warm season.",
+              "answer": "What is summer?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "People in this country, home of the Eiffel Tower, say \"Joyeux Noël\".",
+              "answer": "What is France?",
+              "dd": false
+            },
+            {
+              "value": 2000,
+              "clue": "Families celebrating Hanukkah light the candles on this special candleholder.",
+              "answer": "What is a menorah?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "GIFTS",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "You cover a present with this colorful paper.",
+              "answer": "What is wrapping paper?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "You tie this ribbon decoration on top of a present.",
+              "answer": "What is a bow?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "Presents are usually put under this.",
+              "answer": "What is the Christmas tree?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "The date of Christmas is December this.",
+              "answer": "What is 25th (twenty-fifth)?",
+              "dd": false
+            },
+            {
+              "value": 2000,
+              "clue": "Santa checks his list to see who is naughty or this.",
+              "answer": "What is nice?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "CHRISTMAS STORIES",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "Baby Jesus was born in this small town.",
+              "answer": "What is Bethlehem?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "In \"A Christmas Carol,\" this grumpy old man says \"Bah, humbug!\"",
+              "answer": "Who is Scrooge?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "In \"The Nutcracker,\" the toy soldier is made to crack these.",
+              "answer": "What are nuts?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "\"Not a creature was stirring, not even a\" this.",
+              "answer": "What is a mouse?",
+              "dd": false
+            },
+            {
+              "value": 2000,
+              "clue": "The Grinch lives on a mountain above this town of Dr. Seuss characters.",
+              "answer": "What is Whoville?",
+              "dd": true
+            }
+          ]
+        },
+        {
+          "name": "FINISH THE SONG",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "\"Silent night, ___ night\"",
+              "answer": "What is holy?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "\"Santa Claus is comin' to\" this.",
+              "answer": "What is town?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "\"Oh what fun it is to ride in a one-horse open\" this.",
+              "answer": "What is a sleigh?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "\"I'm dreaming of a ___ Christmas\"",
+              "answer": "What is white?",
+              "dd": false
+            },
+            {
+              "value": 2000,
+              "clue": "\"Away in a ___, no crib for a bed\"",
+              "answer": "What is a manger?",
+              "dd": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

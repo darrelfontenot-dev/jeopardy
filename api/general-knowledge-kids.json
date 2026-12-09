@@ -1,0 +1,443 @@
+{
+  "id": "general-knowledge-kids",
+  "title": "General Knowledge Kids",
+  "final": {
+    "category": "ANIMALS",
+    "clue": "This African animal is the tallest in the world, thanks to its very long neck.",
+    "answer": "What is a giraffe?"
+  },
+  "rounds": [
+    {
+      "key": "1",
+      "name": "Jeopardy",
+      "categories": [
+        {
+          "name": "ANIMALS",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "This pet says \"woof\" and loves to fetch.",
+              "answer": "What is a dog?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "This pet says \"meow\" and purrs.",
+              "answer": "What is a cat?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "This is the largest animal that lives on land, with a long trunk.",
+              "answer": "What is an elephant?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "A baby kangaroo is called this.",
+              "answer": "What is a joey?",
+              "dd": false
+            },
+            {
+              "value": 1000,
+              "clue": "This spotted big cat is the fastest land animal.",
+              "answer": "What is a cheetah?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "COLORS & SHAPES",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "Mixing red and yellow makes this color.",
+              "answer": "What is orange?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "Mixing blue and yellow makes this color.",
+              "answer": "What is green?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "A triangle has this many sides.",
+              "answer": "What is three?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "A stop sign has this eight-sided shape.",
+              "answer": "What is an octagon?",
+              "dd": false
+            },
+            {
+              "value": 1000,
+              "clue": "A rainbow has this many colors.",
+              "answer": "What is seven?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "GEOGRAPHY",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "The Statue of Liberty is in this country.",
+              "answer": "What is the United States?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "The president lives in the White House in this city, the U.S. capital.",
+              "answer": "What is Washington, D.C.?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "Egypt and its pyramids are on this continent.",
+              "answer": "What is Africa?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "Penguins live on this icy continent at the South Pole.",
+              "answer": "What is Antarctica?",
+              "dd": true
+            },
+            {
+              "value": 1000,
+              "clue": "This is the biggest ocean on Earth.",
+              "answer": "What is the Pacific Ocean?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "FOOD",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "\"An ___ a day keeps the doctor away,\" says this fruit saying.",
+              "answer": "What is an apple?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "Monkeys love to eat this long, yellow fruit.",
+              "answer": "What is a banana?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "Bees make this sweet, sticky food.",
+              "answer": "What is honey?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "Milk comes from this farm animal.",
+              "answer": "What is a cow?",
+              "dd": false
+            },
+            {
+              "value": 1000,
+              "clue": "Bunnies love to munch this long orange vegetable.",
+              "answer": "What is a carrot?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "SPACE",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "This star gives us light and heat during the day.",
+              "answer": "What is the Sun?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "This round object circles the Earth and shines at night.",
+              "answer": "What is the Moon?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "This reddish planet is nicknamed the Red Planet.",
+              "answer": "What is Mars?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "This planet is famous for its beautiful rings.",
+              "answer": "What is Saturn?",
+              "dd": false
+            },
+            {
+              "value": 1000,
+              "clue": "In 1969 this astronaut became the first person to walk on the Moon.",
+              "answer": "Who is Neil Armstrong?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "CARTOONS & MOVIES",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "This cartoon mouse is Mickey's girlfriend.",
+              "answer": "Who is Minnie Mouse?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "This snowman who loves warm hugs is in \"Frozen\".",
+              "answer": "Who is Olaf?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "This pull-string cowboy is a star of \"Toy Story\".",
+              "answer": "Who is Woody?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "In \"Finding Nemo,\" Nemo is this kind of fish, orange with white stripes.",
+              "answer": "What is a clownfish?",
+              "dd": false
+            },
+            {
+              "value": 1000,
+              "clue": "In \"The Lion King,\" this lion cub grows up to be king.",
+              "answer": "Who is Simba?",
+              "dd": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "2",
+      "name": "Double Jeopardy",
+      "categories": [
+        {
+          "name": "SCIENCE",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "Water turns into this solid when it freezes.",
+              "answer": "What is ice?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "We need to breathe this gas to stay alive.",
+              "answer": "What is oxygen?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "A caterpillar changes into this flying insect with colorful wings.",
+              "answer": "What is a butterfly?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "This force pulls things down toward the ground.",
+              "answer": "What is gravity?",
+              "dd": true
+            },
+            {
+              "value": 2000,
+              "clue": "Plants use sunlight to make food in this process.",
+              "answer": "What is photosynthesis?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "SPORTS",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "You shoot the ball through a hoop in this sport.",
+              "answer": "What is basketball?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "In baseball, you are out after this many strikes.",
+              "answer": "What is three?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "This sport uses a racket and a fuzzy yellow ball.",
+              "answer": "What is tennis?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "The Summer Olympics are held every this many years.",
+              "answer": "What is four?",
+              "dd": false
+            },
+            {
+              "value": 2000,
+              "clue": "Players use sticks to hit a puck on ice in this sport.",
+              "answer": "What is hockey?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "YOUR BODY",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "You see with these.",
+              "answer": "What are eyes?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "Your heart pumps this red liquid around your body.",
+              "answer": "What is blood?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "You have this many fingers on two hands.",
+              "answer": "What is ten?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "These hard parts make up your skeleton.",
+              "answer": "What are bones?",
+              "dd": false
+            },
+            {
+              "value": 2000,
+              "clue": "This organ inside your head helps you think.",
+              "answer": "What is the brain?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "WEATHER",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "Water falling from clouds is called this.",
+              "answer": "What is rain?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "A colorful arch can appear in the sky after rain and sun.",
+              "answer": "What is a rainbow?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "This loud boom follows a flash of lightning.",
+              "answer": "What is thunder?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "This fast spinning funnel of wind is also called a twister.",
+              "answer": "What is a tornado?",
+              "dd": false
+            },
+            {
+              "value": 2000,
+              "clue": "This huge storm with strong winds and an \"eye\" forms over warm oceans.",
+              "answer": "What is a hurricane?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "NUMBERS",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "There are this many days in a week.",
+              "answer": "What is seven?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "A dozen is this many.",
+              "answer": "What is twelve?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "This is half of 100.",
+              "answer": "What is 50?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "A hexagon has this many sides.",
+              "answer": "What is six?",
+              "dd": false
+            },
+            {
+              "value": 2000,
+              "clue": "5 times 5 equals this.",
+              "answer": "What is 25?",
+              "dd": true
+            }
+          ]
+        },
+        {
+          "name": "FAIRY TALES",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "In \"The Three Little Pigs,\" this animal huffs and puffs and blows houses down.",
+              "answer": "What is the wolf?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "Little Red Riding Hood goes to visit this relative.",
+              "answer": "Who is her grandmother?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "Cinderella loses one of these glass shoes at the ball.",
+              "answer": "What is a slipper?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "Goldilocks eats a bowl of this hot breakfast food that belongs to the three bears.",
+              "answer": "What is porridge?",
+              "dd": false
+            },
+            {
+              "value": 2000,
+              "clue": "This boy climbs a giant beanstalk.",
+              "answer": "Who is Jack?",
+              "dd": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

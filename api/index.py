@@ -62,8 +62,8 @@ def _game_id(raw: str) -> str:
     game_id = raw.strip()
     if not GAME_ID_RE.match(game_id):
         raise HTTPException(status_code=400, detail="Question set names can use letters, numbers, spaces and . & ' ( ) -")
-    if game_id.lower() == store.SAMPLE_ID:
-        raise HTTPException(status_code=400, detail='"sample" is reserved for the built-in board.')
+    if game_id in store.BUILTINS:
+        raise HTTPException(status_code=400, detail='That name is used by a built-in question set.')
     return game_id
 
 

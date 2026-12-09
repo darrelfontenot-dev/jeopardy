@@ -1,0 +1,443 @@
+{
+  "id": "general-knowledge-1",
+  "title": "General Knowledge 1",
+  "final": {
+    "category": "AMERICAN HISTORY",
+    "clue": "In 1974 he became the only U.S. president to resign from office.",
+    "answer": "Who is Richard Nixon?"
+  },
+  "rounds": [
+    {
+      "key": "1",
+      "name": "Jeopardy",
+      "categories": [
+        {
+          "name": "GEOGRAPHY",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "This is the capital of Japan.",
+              "answer": "What is Tokyo?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "This is the longest river in Africa.",
+              "answer": "What is the Nile?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "This city, not Sydney, is the capital of Australia.",
+              "answer": "What is Canberra?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "This is the world's largest hot desert, in northern Africa.",
+              "answer": "What is the Sahara?",
+              "dd": false
+            },
+            {
+              "value": 1000,
+              "clue": "Along with Paraguay, this South American country is landlocked.",
+              "answer": "What is Bolivia?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "U.S. HISTORY",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "He was the first president of the United States.",
+              "answer": "Who is George Washington?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "The Declaration of Independence was adopted in this year.",
+              "answer": "What is 1776?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "This president made the Louisiana Purchase in 1803.",
+              "answer": "Who is Thomas Jefferson?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "Lincoln delivered the Gettysburg Address in this state.",
+              "answer": "What is Pennsylvania?",
+              "dd": false
+            },
+            {
+              "value": 1000,
+              "clue": "The 19th Amendment, ratified in 1920, gave this group the right to vote.",
+              "answer": "Who are women?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "SCIENCE",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "H2O is the chemical formula for this.",
+              "answer": "What is water?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "The chemical symbol for gold is these two letters.",
+              "answer": "What is Au?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "This is the hardest natural substance.",
+              "answer": "What is diamond?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "This planet is closest to the Sun.",
+              "answer": "What is Mercury?",
+              "dd": true
+            },
+            {
+              "value": 1000,
+              "clue": "This organelle is called the \"powerhouse of the cell\".",
+              "answer": "What is the mitochondria?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "MOVIES",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "Leonardo DiCaprio and Kate Winslet sailed on this doomed ship in a 1997 film.",
+              "answer": "What is \"Titanic\"?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "\"May the Force be with you\" is a famous line from this film series.",
+              "answer": "What is \"Star Wars\"?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "Tom Hanks says \"Life is like a box of chocolates\" in this 1994 film.",
+              "answer": "What is \"Forrest Gump\"?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "This director made \"Jaws,\" \"E.T.\" and \"Jurassic Park\".",
+              "answer": "Who is Steven Spielberg?",
+              "dd": false
+            },
+            {
+              "value": 1000,
+              "clue": "Heath Ledger won a posthumous Oscar for playing this villain in \"The Dark Knight\".",
+              "answer": "Who is the Joker?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "MUSIC",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "The Beatles came from this English port city.",
+              "answer": "What is Liverpool?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "Michael Jackson is known by this nickname.",
+              "answer": "Who is the King of Pop?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "A standard piano has this many keys.",
+              "answer": "What is 88?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "Freddie Mercury was the lead singer of this band that recorded \"Bohemian Rhapsody\".",
+              "answer": "Who is Queen?",
+              "dd": false
+            },
+            {
+              "value": 1000,
+              "clue": "Wolfgang Amadeus Mozart was born in this country.",
+              "answer": "What is Austria?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "FOOD & DRINK",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "Sushi is a traditional dish of this country.",
+              "answer": "What is Japan?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "Guacamole is made mostly from this fruit.",
+              "answer": "What is an avocado?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "This Italian dessert's name means \"pick me up\".",
+              "answer": "What is tiramisu?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "This spice, from crocus flowers, is among the most expensive in the world.",
+              "answer": "What is saffron?",
+              "dd": false
+            },
+            {
+              "value": 1000,
+              "clue": "Tequila is made from this plant.",
+              "answer": "What is agave?",
+              "dd": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "2",
+      "name": "Double Jeopardy",
+      "categories": [
+        {
+          "name": "LITERATURE",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "She wrote \"Pride and Prejudice\".",
+              "answer": "Who is Jane Austen?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "He wrote \"1984\" and \"Animal Farm\".",
+              "answer": "Who is George Orwell?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "In \"Moby-Dick,\" this man is the captain of the Pequod.",
+              "answer": "Who is Captain Ahab?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "He wrote \"The Great Gatsby\".",
+              "answer": "Who is F. Scott Fitzgerald?",
+              "dd": true
+            },
+            {
+              "value": 2000,
+              "clue": "The first part of Dante's \"Divine Comedy\" is this.",
+              "answer": "What is \"Inferno\"?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "SPORTS",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "The Olympic flag has this many rings.",
+              "answer": "What is five?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "A soccer team has this many players on the field.",
+              "answer": "What is eleven?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "Wimbledon is played on this surface.",
+              "answer": "What is grass?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "Michael Phelps won 23 Olympic gold medals in this sport.",
+              "answer": "What is swimming?",
+              "dd": false
+            },
+            {
+              "value": 2000,
+              "clue": "In golf, one stroke under par on a hole is called this.",
+              "answer": "What is a birdie?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "ANIMALS",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "A group of lions is called this.",
+              "answer": "What is a pride?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "This Australian marsupial eats eucalyptus leaves.",
+              "answer": "What is a koala?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "This is the largest animal on Earth.",
+              "answer": "What is the blue whale?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "This is the only mammal capable of true flight.",
+              "answer": "What is a bat?",
+              "dd": false
+            },
+            {
+              "value": 2000,
+              "clue": "An octopus has this many hearts.",
+              "answer": "What is three?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "FAMOUS PEOPLE",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "He painted the \"Mona Lisa\".",
+              "answer": "Who is Leonardo da Vinci?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "He developed the theory of relativity.",
+              "answer": "Who is Albert Einstein?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "In 1932 she became the first woman to fly solo across the Atlantic.",
+              "answer": "Who is Amelia Earhart?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "This Apple co-founder introduced the iPhone in 2007.",
+              "answer": "Who is Steve Jobs?",
+              "dd": false
+            },
+            {
+              "value": 2000,
+              "clue": "He was freed in 1990 after 27 years in prison and later became South Africa's president.",
+              "answer": "Who is Nelson Mandela?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "WORDS & LANGUAGE",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "\"Bonjour\" is a greeting in this language.",
+              "answer": "What is French?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "A word with the same meaning as another is called this.",
+              "answer": "What is a synonym?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "\"Gracias\" means this in English.",
+              "answer": "What is \"thank you\"?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "The study of the origins of words is called this.",
+              "answer": "What is etymology?",
+              "dd": false
+            },
+            {
+              "value": 2000,
+              "clue": "Arachnophobia is the fear of these creatures.",
+              "answer": "What are spiders?",
+              "dd": true
+            }
+          ]
+        },
+        {
+          "name": "TECHNOLOGY",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "The \"B\" in USB stands for this.",
+              "answer": "What is bus?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "He co-founded Microsoft with Paul Allen.",
+              "answer": "Who is Bill Gates?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "Alexa is the voice assistant made by this company.",
+              "answer": "What is Amazon?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "This programming language is named after a snake.",
+              "answer": "What is Python?",
+              "dd": false
+            },
+            {
+              "value": 2000,
+              "clue": "This British scientist invented the World Wide Web in 1989.",
+              "answer": "Who is Tim Berners-Lee?",
+              "dd": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

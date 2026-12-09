@@ -1,4 +1,4 @@
-"""Question storage in Supabase Postgres, with a built-in sample set.
+"""Question storage in Supabase Postgres, with built-in sets.
 
 If no database is configured (or it cannot be read) the sample set is served and the response says so,
 so the UI never pretends the sample is real data.
@@ -16,7 +16,6 @@ import db
 log = logging.getLogger("christmas-jeopardy")
 
 BASE_DIR = Path(__file__).resolve().parent
-SAMPLE_ID = "sample"
 SOURCE = "supabase"
 
 
@@ -69,38 +68,33 @@ def build_game(game_id: str, rows: list[dict[str, Any]], source: str) -> dict[st
     return {"id": game_id, "title": game_id, "source": source, "rounds": out_rounds, "final": final}
 
 
-_sample: dict[str, Any] | None = None
+BUILTINS = {
+    "christmas-kids": "christmas-kids.json",
+    "christmas-1": "christmas-1.json",
+    "christmas-2": "christmas-2.json",
+    "general-knowledge-kids": "general-knowledge-kids.json",
+    "general-knowledge-1": "general-knowledge-1.json",
+    "general-knowledge-2": "general-knowledge-2.json",
+}
+_builtin: dict[str, dict[str, Any]] = {}
 
 
-def sample_game() -> dict[str, Any]:
-    global _sample
-    if _sample is None:
-        _sample = json.loads((BASE_DIR / "sample_game.json").read_text(encoding="utf-8"))
-        _sample["source"] = "sample"
-    return _sample
-
-
-EXTRA_BUILTINS = {"christmas-everyday": "christmas_everyday.json"}
-_extra: dict[str, dict[str, Any]] = {}
-
-
-def extra_game(game_id: str) -> dict[str, Any]:
-    if game_id not in _extra:
-        game = json.loads((BASE_DIR / EXTRA_BUILTINS[game_id]).read_text(encoding="utf-8"))
+def builtin_game(game_id: str) -> dict[str, Any]:
+    if game_id not in _builtin:
+        game = json.loads((BASE_DIR / BUILTINS[game_id]).read_text(encoding="utf-8"))
         game["source"] = "sample"
-        _extra[game_id] = game
-    return _extra[game_id]
+        _builtin[game_id] = game
+    return _builtin[game_id]
 
 
-def _extra_summaries() -> list[dict[str, Any]]:
-    return [_sample_summary(extra_game(i)) for i in EXTRA_BUILTINS]
-
-
-def _sample_summary(game: dict[str, Any] | None = None) -> dict[str, Any]:
-    game = game or sample_game()
-    clues = sum(len(c["clues"]) for r in game["rounds"] for c in r["categories"]) + (1 if game["final"] else 0)
-    cats = sum(len(r["categories"]) for r in game["rounds"])
-    return {"id": game["id"], "title": game["title"], "clues": clues, "categories": cats, "rounds": len(game["rounds"]), "hasFinal": bool(game["final"]), "source": "sample", "updated": None}
+def _builtin_summaries() -> list[dict[str, Any]]:
+    out = []
+    for game_id in BUILTINS:
+        game = builtin_game(game_id)
+        clues = sum(len(c["clues"]) for r in game["rounds"] for c in r["categories"]) + (1 if game["final"] else 0)
+        cats = sum(len(r["categories"]) for r in game["rounds"])
+        out.append({"id": game["id"], "title": game["title"], "clues": clues, "categories": cats, "rounds": len(game["rounds"]), "hasFinal": bool(game["final"]), "source": "sample", "updated": None})
+    return out
 
 
 # ---------------------------------------------------------------------------------------------
@@ -110,7 +104,7 @@ def _sample_summary(game: dict[str, Any] | None = None) -> dict[str, Any]:
 def list_games() -> dict[str, Any]:
     """{'games': [...], 'source': 'supabase'|'sample', 'warning': str|None}"""
     if not database_configured():
-        return {"games": [_sample_summary(), *_extra_summaries()], "source": "sample", "warning": "No database is configured, so the built-in sample board is shown."}
+        return {"games": _builtin_summaries(), "source": "sample", "warning": "No database is configured, so the built-in question sets are shown."}
     try:
         rows = db.fetch_all(
             """
@@ -127,7 +121,7 @@ def list_games() -> dict[str, Any]:
         )
     except Exception as exc:  # noqa: BLE001
         log.warning("could not read fj_questions: %s", exc)
-        return {"games": [_sample_summary(), *_extra_summaries()], "source": "sample", "warning": "The question table could not be read, so the built-in sample board is shown."}
+        return {"games": _builtin_summaries(), "source": "sample", "warning": "The question table could not be read, so the built-in question sets are shown."}
     games = [
         {
             "id": r["game_id"], "title": r["game_id"], "clues": int(r["clues"]), "categories": int(r["categories"]),
@@ -137,16 +131,14 @@ def list_games() -> dict[str, Any]:
         for r in rows
     ]
     if not games:
-        return {"games": [_sample_summary(), *_extra_summaries()], "source": "sample", "warning": "No question sets are saved yet, so the built-in sample board is shown. Upload yours in Manage questions."}
-    games += [s for s in _extra_summaries() if s["id"] not in {g["id"] for g in games}]
+        return {"games": _builtin_summaries(), "source": "sample", "warning": "No question sets are saved yet, so the built-in question sets are shown. Upload yours in Manage questions."}
+    games += [s for s in _builtin_summaries() if s["id"] not in {g["id"] for g in games}]
     return {"games": games, "source": SOURCE, "warning": None}
 
 
 def get_game(game_id: str) -> dict[str, Any] | None:
-    if game_id == SAMPLE_ID:
-        return sample_game()
-    if game_id in EXTRA_BUILTINS:
-        return extra_game(game_id)
+    if game_id in BUILTINS:
+        return builtin_game(game_id)
     if not database_configured():
         return None
     rows = db.fetch_all(

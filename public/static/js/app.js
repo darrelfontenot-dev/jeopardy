@@ -96,6 +96,7 @@
     var input = $('mod-link-input'), err = $('mod-error');
     global.FJGame.modLinkUrl().then(function (url) {
       input.value = url;
+      if (!$('qr-mod').hidden) $('qr-mod').innerHTML = global.FJ.qrSvg(url);
       err.hidden = true;
     }, function (e) {
       err.hidden = false;
@@ -106,7 +107,11 @@
   function renderRoom() {
     var room = lobby.room;
     $('room-code').textContent = room ? room.code : '\u2026';
-    $('room-link').value = room ? global.FJRemote.joinLink(room.code) : '';
+    var joinUrl = room ? global.FJRemote.joinLink(room.code) : '';
+    if ($('room-link').value !== joinUrl) {
+      $('room-link').value = joinUrl;
+      if (!$('qr-link').hidden) $('qr-link').innerHTML = joinUrl ? global.FJ.qrSvg(joinUrl) : '';
+    }
     $('room-count').textContent = lobby.players.length;
     $('room-players').innerHTML = lobby.players.length ? lobby.players.map(function (p, i) {
       var sig = lobby.sigs && lobby.sigs[p.id];
@@ -315,6 +320,18 @@
     }
     wireCopy('btn-copy-link', 'room-link');
     wireCopy('btn-copy-mod', 'mod-link-input');
+    function wireQr(btnId, inputId, boxId) {
+      $(btnId).onclick = function () {
+        var box = $(boxId), inp = $(inputId);
+        if (!box.hidden) { box.hidden = true; $(btnId).textContent = 'QR Code'; return; }
+        if (!inp.value) return;
+        box.innerHTML = global.FJ.qrSvg(inp.value) || '<p class="notice">Could not make a QR code for this link.</p>';
+        box.hidden = false;
+        $(btnId).textContent = 'Hide QR';
+      };
+    }
+    wireQr('btn-qr-link', 'room-link', 'qr-link');
+    wireQr('btn-qr-mod', 'mod-link-input', 'qr-mod');
     $('room-players').addEventListener('click', function (e) {
       var k = e.target.closest('[data-kick]');
       if (k && confirm('Remove this player from the game?')) lobby.kick(k.dataset.kick).catch(function (err) { alert(err.message); });

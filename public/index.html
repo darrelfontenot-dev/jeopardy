@@ -74,13 +74,13 @@
               <div class="room-code-row">
                 <div><div class="field-label">Game Code</div><div class="room-code" id="room-code">&hellip;</div></div>
                 <div class="room-link-box"><div class="field-label">Player Link <span class="opt-hint">(open it on a phone or laptop)</span></div>
-                  <div class="room-link-row"><input class="text-input" id="room-link" readonly placeholder="Getting the player link&hellip;"><button class="btn" id="btn-copy-link" type="button">Copy</button></div></div>
+                  <div class="room-link-row"><input class="text-input" id="room-link" readonly placeholder="Getting the player link&hellip;"><button class="btn" id="btn-copy-link" type="button">Copy</button><button class="btn" id="btn-qr-link" type="button">QR Code</button></div><div class="qr-box" id="qr-link" hidden></div></div>
               </div>
               <p class="notice" id="room-error" hidden></p>
             </div>
             <div class="room-panel mod-panel">
               <div class="field-label">Moderator Link <span class="opt-hint">(shows the answers; keep it away from the players)</span></div>
-              <div class="room-link-row"><input class="text-input" id="mod-link-input" readonly placeholder="Getting the moderator link&hellip;"><button class="btn" id="btn-copy-mod" type="button">Copy</button></div>
+              <div class="room-link-row"><input class="text-input" id="mod-link-input" readonly placeholder="Getting the moderator link&hellip;"><button class="btn" id="btn-copy-mod" type="button">Copy</button><button class="btn" id="btn-qr-mod" type="button">QR Code</button></div><div class="qr-box" id="qr-mod" hidden></div>
               <p class="notice" id="mod-error" hidden></p>
             </div>
             <div id="room-joined" class="room-panel" hidden>
@@ -223,6 +223,7 @@
 <dialog id="dlg-help" class="fj-dialog"></dialog>
 <dialog id="dlg-mod" class="fj-dialog"></dialog>
 
+<script src="/static/js/qrcode.js"></script>
 <script src="/static/js/engine.js"></script>
 <script src="/static/js/audio.js"></script>
 <script src="/static/js/common.js"></script>

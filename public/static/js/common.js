@@ -115,5 +115,15 @@
     }[k.step] || '';
   };
 
+  /* Returns an <svg> QR code (as HTML) for the text, or '' when it cannot be encoded. */
+  FJ.qrSvg = function (text) {
+    try {
+      var qr = global.qrcode(0, 'M');
+      qr.addData(String(text));
+      qr.make();
+      return qr.createSvgTag({ cellSize: 6, margin: 4, scalable: true });
+    } catch (e) { return ''; }
+  };
+
   global.FJ = FJ;
 })(window);

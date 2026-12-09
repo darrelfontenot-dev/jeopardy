@@ -447,3 +447,7 @@ body.in-player .skip-link { display: none; }
 .host-resp.is-none { font-style: italic; font-weight: 400; opacity: .8; }
 .mod-resp { list-style: none; padding: 0; margin: 4px 0 0; display: flex; flex-direction: column; gap: 4px; font-size: var(--fs-control); }
 .mod-resp li.mod-judging { font-weight: 700; }
+
+.ui .qr-box { margin-top: 10px; width: 180px; max-width: 100%; background: #fff; border-radius: 8px; line-height: 0; }
+.ui .qr-box svg { width: 100%; height: auto; display: block; }
+.ui .dlg-b .qr-box { margin: 12px auto 0; }

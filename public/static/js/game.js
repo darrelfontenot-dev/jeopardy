@@ -221,8 +221,10 @@
         '<p>Tip: cast this board to the TV and turn on &ldquo;Hide host buttons on this screen&rdquo; in the game menu.</p>' +
         '<div class="wager-row"><input id="mod-link" class="text-input mod-link" readonly value="' + esc(url) + '"></div>' +
         '<div class="dlg-actions"><button type="button" class="btn btn-primary" data-mod="copy">Copy Link</button>' +
+        '<button type="button" class="btn" data-mod="qr">QR Code</button>' +
         '<button type="button" class="btn" data-mod="open">Open in a New Window</button>' +
         '<button type="button" class="btn" data-mod="reset">Make a New Link</button></div>' +
+        '<div class="qr-box" id="mod-qr" hidden></div>' +
         '<p class="mod-note">The link stays the same for every game you run in this browser. &ldquo;Make a new link&rdquo; stops the old one from updating.</p>');
     }, function (err) { paint('<p>Could not create the moderator link: ' + esc(err.message) + '</p>'); });
   }
@@ -236,6 +238,10 @@
       var copied = function () { b.textContent = 'Copied!'; setTimeout(function () { b.textContent = 'Copy Link'; }, 1800); };
       (navigator.clipboard ? navigator.clipboard.writeText(inp.value) : Promise.reject()).then(copied,
         function () { document.execCommand('copy'); copied(); });
+    } else if (what === 'qr' && inp) {
+      var box = $('mod-qr');
+      if (box.hidden) { box.innerHTML = FJ.qrSvg(inp.value) || 'Could not make a QR code.'; box.hidden = false; b.textContent = 'Hide QR'; }
+      else { box.hidden = true; b.textContent = 'QR Code'; }
     } else if (what === 'open' && inp) {
       if (!window.open(inp.value, 'fj-mod', 'popup,width=900,height=700')) b.textContent = 'Pop-up blocked - copy the link instead';
     } else if (what === 'reset') {

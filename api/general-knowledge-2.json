@@ -1,0 +1,443 @@
+{
+  "id": "general-knowledge-2",
+  "title": "General Knowledge 2",
+  "final": {
+    "category": "ELEMENTS",
+    "clue": "Marie Curie named this element after her native country.",
+    "answer": "What is polonium?"
+  },
+  "rounds": [
+    {
+      "key": "1",
+      "name": "Jeopardy",
+      "categories": [
+        {
+          "name": "GEOGRAPHY",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "This city, not Istanbul, is the capital of Turkey.",
+              "answer": "What is Ankara?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "Lake Titicaca lies on the border of Peru and this country.",
+              "answer": "What is Bolivia?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "This narrow strait separates Spain from Morocco.",
+              "answer": "What is the Strait of Gibraltar?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "This is the largest country in Africa by area.",
+              "answer": "What is Algeria?",
+              "dd": false
+            },
+            {
+              "value": 1000,
+              "clue": "The capital of Iraq, Baghdad, sits on this river.",
+              "answer": "What is the Tigris?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "HISTORY",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "King John sealed the Magna Carta in this year.",
+              "answer": "What is 1215?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "The Berlin Wall fell in this year.",
+              "answer": "What is 1989?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "The Ottomans conquered this city in 1453, ending the Byzantine Empire.",
+              "answer": "What is Constantinople?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "This queen was on the English throne when the Spanish Armada was defeated in 1588.",
+              "answer": "Who is Elizabeth I?",
+              "dd": false
+            },
+            {
+              "value": 1000,
+              "clue": "This 1919 treaty formally ended World War I with Germany.",
+              "answer": "What is the Treaty of Versailles?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "SCIENCE",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "Carbon has this atomic number.",
+              "answer": "What is 6?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "This unit is used to measure electrical resistance.",
+              "answer": "What is the ohm?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "This gas makes up about 78% of Earth's atmosphere.",
+              "answer": "What is nitrogen?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "This metal has the chemical symbol W.",
+              "answer": "What is tungsten?",
+              "dd": true
+            },
+            {
+              "value": 1000,
+              "clue": "This hormone, produced by the pancreas, regulates blood sugar.",
+              "answer": "What is insulin?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "FILM",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "He directed and starred in \"Citizen Kane\".",
+              "answer": "Who is Orson Welles?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "In 2020 this South Korean film became the first non-English-language Best Picture winner.",
+              "answer": "What is \"Parasite\"?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "In \"Psycho,\" Norman runs this motel.",
+              "answer": "What is the Bates Motel?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "Akira Kurosawa's \"Seven Samurai\" is from this country.",
+              "answer": "What is Japan?",
+              "dd": false
+            },
+            {
+              "value": 1000,
+              "clue": "He played Vito Corleone in \"The Godfather\".",
+              "answer": "Who is Marlon Brando?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "MUSIC",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "This Italian Baroque composer wrote \"The Four Seasons\".",
+              "answer": "Who is Vivaldi?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "This composer of the \"Moonlight Sonata\" continued writing music after going deaf.",
+              "answer": "Who is Beethoven?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "In 2016 this singer-songwriter won the Nobel Prize in Literature.",
+              "answer": "Who is Bob Dylan?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "This Led Zeppelin guitarist wrote the riff for \"Stairway to Heaven\".",
+              "answer": "Who is Jimmy Page?",
+              "dd": false
+            },
+            {
+              "value": 1000,
+              "clue": "This Italian composer wrote the opera \"La Traviata\".",
+              "answer": "Who is Verdi?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "LITERATURE",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "He wrote \"One Hundred Years of Solitude\".",
+              "answer": "Who is Gabriel García Márquez?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "Raskolnikov is the protagonist of this Dostoevsky novel.",
+              "answer": "What is \"Crime and Punishment\"?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "This Irish author wrote \"Ulysses\".",
+              "answer": "Who is James Joyce?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "In the \"Odyssey,\" this hero struggles to return home to Ithaca.",
+              "answer": "Who is Odysseus?",
+              "dd": false
+            },
+            {
+              "value": 1000,
+              "clue": "This Nigerian author wrote \"Things Fall Apart\".",
+              "answer": "Who is Chinua Achebe?",
+              "dd": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "2",
+      "name": "Double Jeopardy",
+      "categories": [
+        {
+          "name": "FOOD & DRINK",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "Kimchi is a staple of this country's cuisine.",
+              "answer": "What is Korea?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "This French sauce of egg yolk, butter and lemon is served on eggs Benedict.",
+              "answer": "What is hollandaise?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "This Swiss cheese with large holes is named for a valley in Bern.",
+              "answer": "What is Emmental?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "The Scoville scale measures this property of chili peppers.",
+              "answer": "What is spiciness (heat)?",
+              "dd": true
+            },
+            {
+              "value": 2000,
+              "clue": "Pisco is a brandy made in Peru and this other South American country.",
+              "answer": "What is Chile?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "ART",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "Vincent van Gogh painted \"The Starry Night\" while staying in an asylum in this country.",
+              "answer": "What is France?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "Salvador Dalí painted melting clocks in this 1931 work.",
+              "answer": "What is \"The Persistence of Memory\"?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "This French sculptor created \"The Thinker\".",
+              "answer": "Who is Auguste Rodin?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "This Spanish artist painted \"Guernica\".",
+              "answer": "Who is Pablo Picasso?",
+              "dd": false
+            },
+            {
+              "value": 2000,
+              "clue": "This Dutch painter created \"Girl with a Pearl Earring\".",
+              "answer": "Who is Johannes Vermeer?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "SPORTS",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "A marathon is this many miles long, to the nearest tenth.",
+              "answer": "What is 26.2?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "The French Open is played on this surface.",
+              "answer": "What is clay?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "This country won the first FIFA World Cup in 1930.",
+              "answer": "What is Uruguay?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "The Ashes is a cricket rivalry between England and this country.",
+              "answer": "What is Australia?",
+              "dd": false
+            },
+            {
+              "value": 2000,
+              "clue": "In 1962 this NBA star scored 100 points in a single game.",
+              "answer": "Who is Wilt Chamberlain?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "LANGUAGE",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "This is the language with the most native speakers in the world.",
+              "answer": "What is Mandarin Chinese?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "\"Schadenfreude\" is a word from this language.",
+              "answer": "What is German?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "\"Carpe diem\" is Latin for this.",
+              "answer": "What is \"seize the day\"?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "Russian is written in this alphabet.",
+              "answer": "What is Cyrillic?",
+              "dd": false
+            },
+            {
+              "value": 2000,
+              "clue": "English belongs to this branch of the Indo-European language family.",
+              "answer": "What is Germanic?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "FIRSTS",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "In 1932 she became the first woman to fly solo across the Atlantic.",
+              "answer": "Who is Amelia Earhart?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "In 1961 he became the first person in space.",
+              "answer": "Who is Yuri Gagarin?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "This Norwegian explorer led the first expedition to reach the South Pole in 1911.",
+              "answer": "Who is Roald Amundsen?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "She became the first female British prime minister in 1979.",
+              "answer": "Who is Margaret Thatcher?",
+              "dd": false
+            },
+            {
+              "value": 2000,
+              "clue": "In 1967 he became the first Black justice of the U.S. Supreme Court.",
+              "answer": "Who is Thurgood Marshall?",
+              "dd": true
+            }
+          ]
+        },
+        {
+          "name": "NATURE & BODY",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "This is the largest organ of the human body.",
+              "answer": "What is the skin?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "This kind of tree, native to California, includes the tallest trees on Earth.",
+              "answer": "What is the coast redwood?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "The stapes, in the ear, is the smallest of these in the human body.",
+              "answer": "What are bones?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "The deepest part of the ocean is in this trench in the western Pacific.",
+              "answer": "What is the Mariana Trench?",
+              "dd": false
+            },
+            {
+              "value": 2000,
+              "clue": "This is the process by which a cell divides into two identical cells.",
+              "answer": "What is mitosis?",
+              "dd": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

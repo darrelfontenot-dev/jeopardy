@@ -1,0 +1,443 @@
+{
+  "id": "christmas-1",
+  "title": "Christmas 1",
+  "final": {
+    "category": "CAROLS",
+    "clue": "In 1818 in Oberndorf, Austria, Joseph Mohr wrote the words and Franz Gruber the music for this carol.",
+    "answer": "What is \"Silent Night\"?"
+  },
+  "rounds": [
+    {
+      "key": "1",
+      "name": "Jeopardy",
+      "categories": [
+        {
+          "name": "CHRISTMAS MOVIES",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "Macaulay Culkin defended his house from burglars in this 1990 comedy.",
+              "answer": "What is \"Home Alone\"?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "Will Ferrell plays Buddy, a human raised at the North Pole, in this 2003 film.",
+              "answer": "What is \"Elf\"?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "In this 1946 classic, an angel named Clarence helps George Bailey.",
+              "answer": "What is \"It's a Wonderful Life\"?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "In \"A Christmas Story,\" Ralphie wants this gift, even though everyone warns he'll shoot his eye out.",
+              "answer": "What is a Red Ryder BB gun?",
+              "dd": false
+            },
+            {
+              "value": 1000,
+              "clue": "Clark Griswold goes overboard with the lights in this National Lampoon film.",
+              "answer": "What is \"Christmas Vacation\"?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "CHRISTMAS MUSIC",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "He introduced \"White Christmas\" and sang it in the 1942 film \"Holiday Inn\".",
+              "answer": "Who is Bing Crosby?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "Mariah Carey sings that \"All I Want for Christmas\" is this.",
+              "answer": "What is \"You\"?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "On the tenth day of Christmas, this many lords are a-leaping.",
+              "answer": "What is ten?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "Brenda Lee sang about \"Rockin' Around\" this.",
+              "answer": "What is the Christmas tree?",
+              "dd": false
+            },
+            {
+              "value": 1000,
+              "clue": "This \"King of Rock and Roll\" recorded \"Blue Christmas\".",
+              "answer": "Who is Elvis Presley?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "SANTA & REINDEER",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "Santa's wife goes by this name.",
+              "answer": "Who is Mrs. Claus?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "Dasher, Dancer, Prancer, Vixen, Comet, Cupid, Donner and this.",
+              "answer": "Who is Blitzen?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "Saint Nicholas, who inspired Santa, was a bishop of Myra in what is now this country.",
+              "answer": "What is Turkey?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "This military command tracks Santa's journey every Christmas Eve.",
+              "answer": "What is NORAD?",
+              "dd": true
+            },
+            {
+              "value": 1000,
+              "clue": "This 19th-century Harper's Weekly cartoonist helped create the image of the jolly, bearded Santa.",
+              "answer": "Who is Thomas Nast?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "FOOD & DRINK",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "This creamy drink is made with milk, cream, sugar and beaten eggs.",
+              "answer": "What is eggnog?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "This dense, candied-fruit-filled cake is the butt of many holiday jokes.",
+              "answer": "What is fruitcake?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "A candy cane is shaped like the letter J, or like one of these shepherd's tools.",
+              "answer": "What is a crook?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "The French treat \"bûche de Noël\" is a cake shaped like this.",
+              "answer": "What is a log (Yule log)?",
+              "dd": false
+            },
+            {
+              "value": 1000,
+              "clue": "This tall, domed Italian sweet bread with candied fruit is a Christmas staple in Milan.",
+              "answer": "What is panettone?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "DECORATIONS",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "This prickly evergreen with red berries is hung in wreaths and garlands.",
+              "answer": "What is holly?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "Tradition says you can kiss someone standing under this plant.",
+              "answer": "What is mistletoe?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "In 1882 Edward Johnson, an associate of this inventor, made the first string of electric Christmas lights.",
+              "answer": "Who is Thomas Edison?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "A giant tree is lit every year at Rockefeller Center in this city.",
+              "answer": "What is New York City?",
+              "dd": false
+            },
+            {
+              "value": 1000,
+              "clue": "The poinsettia is native to this country, south of the U.S.",
+              "answer": "What is Mexico?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "TRADITIONS",
+          "clues": [
+            {
+              "value": 200,
+              "clue": "Christmas Eve falls on this date in December.",
+              "answer": "What is the 24th?",
+              "dd": false
+            },
+            {
+              "value": 400,
+              "clue": "An Advent calendar counts down the days until this.",
+              "answer": "What is Christmas?",
+              "dd": false
+            },
+            {
+              "value": 600,
+              "clue": "In the U.K., December 26 is known by this name.",
+              "answer": "What is Boxing Day?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "The Twelve Days of Christmas end on this January 6 feast.",
+              "answer": "What is Epiphany?",
+              "dd": false
+            },
+            {
+              "value": 1000,
+              "clue": "In 1914 soldiers on both sides of this war paused fighting in a famous Christmas truce.",
+              "answer": "What is World War I?",
+              "dd": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "2",
+      "name": "Double Jeopardy",
+      "categories": [
+        {
+          "name": "AROUND THE WORLD",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "\"Joyeux Noël\" is \"Merry Christmas\" in this language.",
+              "answer": "What is French?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "In this Asian country, a bucket of KFC is a popular Christmas meal.",
+              "answer": "What is Japan?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "St. Lucia's Day, with candle-crowned processions, is celebrated each December 13 in this Scandinavian country.",
+              "answer": "What is Sweden?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "Thirteen mischievous Yule Lads visit children in the weeks before Christmas in this island nation.",
+              "answer": "What is Iceland?",
+              "dd": true
+            },
+            {
+              "value": 2000,
+              "clue": "The horned folk demon Krampus is part of Christmas lore in this Alpine country whose capital is Vienna.",
+              "answer": "What is Austria?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "THE NATIVITY",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "Mary and Joseph traveled to this town, where Jesus was born.",
+              "answer": "What is Bethlehem?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "The Magi brought gold, frankincense and this.",
+              "answer": "What is myrrh?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "This angel announced to Mary that she would bear a son.",
+              "answer": "Who is Gabriel?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "Mary and Joseph traveled for a census ordered by this Roman emperor.",
+              "answer": "Who is Caesar Augustus?",
+              "dd": false
+            },
+            {
+              "value": 2000,
+              "clue": "This king of Judea feared the newborn \"King of the Jews\" and ordered the killing of infants.",
+              "answer": "Who is Herod?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "HOLIDAY TV",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "In \"A Charlie Brown Christmas,\" this character recites the story of the nativity from the Gospel of Luke.",
+              "answer": "Who is Linus?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "Burl Ives narrates this 1964 stop-motion TV special as a snowman named Sam.",
+              "answer": "What is \"Rudolph the Red-Nosed Reindeer\"?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "This horror-film legend narrated the 1966 cartoon \"How the Grinch Stole Christmas!\"",
+              "answer": "Who is Boris Karloff?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "Frosty comes to life when a magic one of these is placed on his head.",
+              "answer": "What is a hat?",
+              "dd": false
+            },
+            {
+              "value": 2000,
+              "clue": "In \"Rudolph,\" this misfit elf would rather be a dentist than make toys.",
+              "answer": "Who is Hermey?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "COMPLETE THE CAROL",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "\"Hark! The herald angels\" this.",
+              "answer": "What is sing?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "\"O come, all ye\" these.",
+              "answer": "What is faithful?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "\"God rest ye merry,\" these.",
+              "answer": "What is gentlemen?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "\"Good King Wenceslas looked out on the feast of\" this saint.",
+              "answer": "Who is Stephen?",
+              "dd": false
+            },
+            {
+              "value": 2000,
+              "clue": "\"Joy to the world, the Lord is come; let\" this \"receive her King\".",
+              "answer": "What is earth?",
+              "dd": false
+            }
+          ]
+        },
+        {
+          "name": "CHRISTMAS HISTORY",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "He wrote \"A Christmas Carol,\" published in 1843.",
+              "answer": "Who is Charles Dickens?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "Clement Clarke Moore is traditionally credited with this 1823 poem beginning \"'Twas the night before Christmas\".",
+              "answer": "What is \"A Visit from St. Nicholas\"?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "Christmas became a U.S. federal holiday in 1870 under this Civil War general turned president.",
+              "answer": "Who is Ulysses S. Grant?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "In 1659 this Puritan colony banned the celebration of Christmas.",
+              "answer": "What is Massachusetts?",
+              "dd": false
+            },
+            {
+              "value": 2000,
+              "clue": "The first commercial Christmas card, in 1843, was made in this country.",
+              "answer": "What is England (the United Kingdom)?",
+              "dd": true
+            }
+          ]
+        },
+        {
+          "name": "CHRISTMAS CHARACTERS",
+          "clues": [
+            {
+              "value": 400,
+              "clue": "In \"A Christmas Carol,\" Bob Cratchit's frail young son has this name.",
+              "answer": "Who is Tiny Tim?",
+              "dd": false
+            },
+            {
+              "value": 800,
+              "clue": "The first spirit to haunt Scrooge is his late partner, Jacob this.",
+              "answer": "Who is Marley?",
+              "dd": false
+            },
+            {
+              "value": 1200,
+              "clue": "In \"How the Grinch Stole Christmas,\" tiny Cindy Lou has this last name.",
+              "answer": "What is Who?",
+              "dd": false
+            },
+            {
+              "value": 1600,
+              "clue": "The Grinch uses this dog as his \"reindeer\".",
+              "answer": "Who is Max?",
+              "dd": false
+            },
+            {
+              "value": 2000,
+              "clue": "He composed the ballet \"The Nutcracker\".",
+              "answer": "Who is Tchaikovsky?",
+              "dd": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
