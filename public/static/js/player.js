@@ -41,7 +41,7 @@
       me = { code: saved.code, token: saved.token, name: saved.name };
       poll();
     }
-    renderJoin(code || saved.code || '', saved.name || '');
+    renderJoin(code || saved.code || saved.lastCode || '', saved.name || '');
     if (me) render();
   }
 
@@ -165,11 +165,11 @@
 
   function leave(msg) {
     gen++;
-    var saved = load();
+    var saved = load(), keepCode = me ? me.code : saved.code;
     me = null; view = null; started = false; ver = -1;
-    save({ name: saved.name });
+    save({ name: saved.name, lastCode: keepCode });
     error = msg || '';
-    renderJoin('', saved.name || '');
+    renderJoin(keepCode || '', saved.name || '');
   }
 
   function keepAwake() {
@@ -197,11 +197,27 @@
         loop();
       }).catch(function (e) {
         if (g !== gen) return;
-        if (e.status === 403) { leave('You were removed from the game, or it restarted. Join again.'); return; }
+        if (e.status === 403) { rejoin(); return; }
         if (e.status === 404) { leave('That game has ended or the code is wrong.'); return; }
         setTimeout(loop, 1500);
       });
     })();
+  }
+
+  /* The saved token stopped working (game restored, storage cleared): quietly take the seat back by name. */
+  function rejoin() {
+    var g = gen, code = me.code, name = me.name;
+    api('POST', '/api/rooms/' + encodeURIComponent(code) + '/join', { name: name, token: null }).then(function (r) {
+      if (g !== gen) return;
+      me = { code: code, token: r.token, name: r.name };
+      save({ code: code, token: r.token, name: r.name });
+      ver = -1;
+      poll();
+    }).catch(function (e) {
+      if (g !== gen) return;
+      if (e.status === 403 || e.status === 404 || e.status === 409 || e.status === 400) leave(e.message);
+      else setTimeout(rejoin, 1500);
+    });
   }
 
   function playerOf(id) {

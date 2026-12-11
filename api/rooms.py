@@ -203,8 +203,14 @@ def join(room: Room, name: str, token: str | None) -> dict:
             _bump(room.code, ver=True)
             current = db.fetch_one("SELECT id, name, token FROM fj_players WHERE room_code = %s AND id = %s", (room.code, row["id"]))
             return {"token": current["token"], "id": current["id"], "name": current["name"]}
-    taken = db.fetch_one("SELECT id, name FROM fj_players WHERE room_code = %s AND lower(name) = lower(%s)", (room.code, name))
-    if room.started:
+    taken = db.fetch_one("SELECT id, name, seen FROM fj_players WHERE room_code = %s AND lower(name) = lower(%s)", (room.code, name))
+    # A player who lost their saved token (cleared storage, new tab) can take back their own seat by name
+    # once the old connection has gone quiet.
+    if taken is not None and not room.started and time.time() - taken["seen"] >= ONLINE_SECONDS:
+        room_started_reclaim = True
+    else:
+        room_started_reclaim = False
+    if room.started or room_started_reclaim:
         # Once play starts the podiums are fixed; a player on a new device takes back their own seat by name.
         if taken is None:
             raise RoomProblem(409, "This game has already started. Ask the host to add you next game.")
