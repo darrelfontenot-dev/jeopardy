@@ -1,0 +1,143 @@
+{
+  "id": "music-1",
+  "title": "Music 1",
+  "final": {
+    "category": "MUSIC HISTORY",
+    "clue": "In 1877 Thomas Edison made the first recording of a human voice on this device, reciting \"Mary Had a Little Lamb.\"",
+    "answer": "What is the phonograph?"
+  },
+  "rounds": [
+    {
+      "key": "1",
+      "name": "Jeopardy",
+      "categories": [
+        {
+          "name": "THE BEATLES",
+          "clues": [
+            { "value": 200, "clue": "The Beatles formed in this English port city.", "answer": "What is Liverpool?", "dd": false },
+            { "value": 400, "clue": "This drummer was born Richard Starkey.", "answer": "Who is Ringo Starr?", "dd": false },
+            { "value": 600, "clue": "The cover of the 1969 album \"Abbey Road\" shows the band doing this on a London street.", "answer": "What is crossing a street (a zebra crossing)?", "dd": false },
+            { "value": 800, "clue": "The 1967 album with a famous cover collage is titled \"Sgt. Pepper's\" this.", "answer": "What is \"Lonely Hearts Club Band\"?", "dd": false },
+            { "value": 1000, "clue": "This producer, often called the \"fifth Beatle,\" worked on almost all of their records.", "answer": "Who is George Martin?", "dd": false }
+          ]
+        },
+        {
+          "name": "THE ORCHESTRA",
+          "clues": [
+            { "value": 200, "clue": "Flutes, oboes and clarinets belong to this instrument family.", "answer": "What are woodwinds?", "dd": false },
+            { "value": 400, "clue": "This string instrument is larger than a violin and viola and is played held between the knees.", "answer": "What is a cello?", "dd": false },
+            { "value": 600, "clue": "In Prokofiev's \"Peter and the Wolf,\" this double-reed instrument plays the duck.", "answer": "What is an oboe?", "dd": false },
+            { "value": 800, "clue": "These large kettledrums, tuned with a foot pedal, are a staple of the percussion section.", "answer": "What are timpani?", "dd": false },
+            { "value": 1000, "clue": "This woodwind, made of brass, was invented by a Belgian instrument maker around 1840.", "answer": "What is a saxophone?", "dd": false }
+          ]
+        },
+        {
+          "name": "NAME THAT BAND",
+          "clues": [
+            { "value": 200, "clue": "Freddie Mercury was the lead singer of this band behind \"Bohemian Rhapsody.\"", "answer": "What is Queen?", "dd": false },
+            { "value": 400, "clue": "Bono fronts this Irish band.", "answer": "What is U2?", "dd": false },
+            { "value": 600, "clue": "Mick Jagger and Keith Richards formed the core of this band, still touring in the 2020s.", "answer": "Who are the Rolling Stones?", "dd": false },
+            { "value": 800, "clue": "Robert Plant and Jimmy Page led this band behind \"Stairway to Heaven.\"", "answer": "What is Led Zeppelin?", "dd": true },
+            { "value": 1000, "clue": "This British band's 1973 album \"The Dark Side of the Moon\" spent years on the charts.", "answer": "What is Pink Floyd?", "dd": false }
+          ]
+        },
+        {
+          "name": "COUNTRY MUSIC",
+          "clues": [
+            { "value": 200, "clue": "The Grand Ole Opry is based in this Tennessee city.", "answer": "What is Nashville?", "dd": false },
+            { "value": 400, "clue": "She wrote and sang \"Jolene\" and \"9 to 5.\"", "answer": "Who is Dolly Parton?", "dd": false },
+            { "value": 600, "clue": "\"The Man in Black\" had a hit with \"Ring of Fire.\"", "answer": "Who is Johnny Cash?", "dd": false },
+            { "value": 800, "clue": "This singer with a braided ponytail sang \"On the Road Again.\"", "answer": "Who is Willie Nelson?", "dd": false },
+            { "value": 1000, "clue": "Sissy Spacek won a Best Actress Oscar for playing this singer in \"Coal Miner's Daughter.\"", "answer": "Who is Loretta Lynn?", "dd": false }
+          ]
+        },
+        {
+          "name": "THE 1990s",
+          "clues": [
+            { "value": 200, "clue": "In 1998 Britney Spears debuted with this song whose title begins with an ellipsis and the word \"Baby.\"", "answer": "What is \"...Baby One More Time\"?", "dd": false },
+            { "value": 400, "clue": "\"Wannabe\" was the first hit for this all-female British group with \"Scary\" and \"Posh\" members.", "answer": "Who are the Spice Girls?", "dd": false },
+            { "value": 600, "clue": "This boy band that included Justin Timberlake sang \"Bye Bye Bye.\"", "answer": "What is *NSYNC?", "dd": false },
+            { "value": 800, "clue": "Alanis Morissette's 1995 breakthrough album was titled \"Jagged Little\" this.", "answer": "What is \"Pill\"?", "dd": false },
+            { "value": 1000, "clue": "Kurt Cobain fronted this Seattle grunge band that released \"Nevermind\" in 1991.", "answer": "What is Nirvana?", "dd": false }
+          ]
+        },
+        {
+          "name": "BROADWAY",
+          "clues": [
+            { "value": 200, "clue": "Lin-Manuel Miranda created this hit musical about a Founding Father on the $10 bill.", "answer": "What is Hamilton?", "dd": false },
+            { "value": 400, "clue": "\"Memory\" is the best-known song from this Andrew Lloyd Webber musical about felines.", "answer": "What is Cats?", "dd": false },
+            { "value": 600, "clue": "This musical tells the story of the witches of Oz, Elphaba and Glinda.", "answer": "What is Wicked?", "dd": false },
+            { "value": 800, "clue": "\"Oh, what a beautiful mornin'\" opens this Rodgers and Hammerstein show set in a U.S. state.", "answer": "What is Oklahoma!?", "dd": false },
+            { "value": 1000, "clue": "In \"Les Misérables,\" this man is a former convict who steals bread and is pursued by Javert.", "answer": "Who is Jean Valjean?", "dd": false }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "2",
+      "name": "Double Jeopardy",
+      "categories": [
+        {
+          "name": "CLASSICAL COMPOSERS",
+          "clues": [
+            { "value": 400, "clue": "This Italian composer wrote \"The Four Seasons.\"", "answer": "Who is Vivaldi?", "dd": false },
+            { "value": 800, "clue": "This Austrian child prodigy composed \"The Magic Flute\" and \"Eine kleine Nachtmusik.\"", "answer": "Who is Mozart?", "dd": false },
+            { "value": 1200, "clue": "This French composer wrote the hypnotic, repetitive \"Boléro\" in 1928.", "answer": "Who is Ravel?", "dd": false },
+            { "value": 1600, "clue": "This Russian composed the ballets \"Swan Lake\" and \"The Nutcracker.\"", "answer": "Who is Tchaikovsky?", "dd": true },
+            { "value": 2000, "clue": "Stravinsky's 1913 ballet \"The Rite of Spring\" reportedly caused a near-riot at its premiere in this city.", "answer": "What is Paris?", "dd": false }
+          ]
+        },
+        {
+          "name": "ROYALTY OF MUSIC",
+          "clues": [
+            { "value": 400, "clue": "Aretha Franklin was known by this royal title, the \"Queen of\" this genre.", "answer": "What is Soul?", "dd": false },
+            { "value": 800, "clue": "Elvis Presley was called the \"King of\" this.", "answer": "What is Rock and Roll?", "dd": false },
+            { "value": 1200, "clue": "Madonna is known as the \"Queen of\" this.", "answer": "What is Pop?", "dd": false },
+            { "value": 1600, "clue": "James Brown was nicknamed the \"Godfather of\" this genre.", "answer": "What is Soul (or funk)?", "dd": false },
+            { "value": 2000, "clue": "Jazz singer Billie Holiday went by this two-word nickname given by saxophonist Lester Young.", "answer": "What is Lady Day?", "dd": false }
+          ]
+        },
+        {
+          "name": "ALBUM COVERS AND TITLES",
+          "clues": [
+            { "value": 400, "clue": "Michael Jackson's 1982 album is the best-selling of all time; its title is this.", "answer": "What is \"Thriller\"?", "dd": false },
+            { "value": 800, "clue": "Adele's 2011 album with \"Rolling in the Deep\" has a number as its title.", "answer": "What is \"21\"?", "dd": false },
+            { "value": 1200, "clue": "This band's 1977 album \"Rumours\" was fueled by members' breakups.", "answer": "What is Fleetwood Mac?", "dd": false },
+            { "value": 1600, "clue": "Prince's 1984 album and film share this colorful, weather-related title.", "answer": "What is \"Purple Rain\"?", "dd": false },
+            { "value": 2000, "clue": "Miles Davis's 1959 jazz album \"Kind of\" this color is one of the best-selling jazz records ever.", "answer": "What is \"Blue\"?", "dd": false }
+          ]
+        },
+        {
+          "name": "MUSIC TERMS",
+          "clues": [
+            { "value": 400, "clue": "This Italian term means fast and lively.", "answer": "What is allegro?", "dd": false },
+            { "value": 800, "clue": "\"Pianissimo\" means to play this way.", "answer": "What is very softly?", "dd": false },
+            { "value": 1200, "clue": "This term describes a gradual increase in volume.", "answer": "What is crescendo?", "dd": false },
+            { "value": 1600, "clue": "A time signature of 3/4 is the rhythm of this graceful dance.", "answer": "What is a waltz?", "dd": false },
+            { "value": 2000, "clue": "This Italian phrase, literally \"in the manner of the chapel,\" means singing without instruments.", "answer": "What is a cappella?", "dd": false }
+          ]
+        },
+        {
+          "name": "FILM MUSIC",
+          "clues": [
+            { "value": 400, "clue": "Celine Dion sang \"My Heart Will Go On\" for this 1997 James Cameron film.", "answer": "What is Titanic?", "dd": false },
+            { "value": 800, "clue": "This composer wrote the scores for \"Star Wars,\" \"Jaws\" and \"E.T.\"", "answer": "Who is John Williams?", "dd": false },
+            { "value": 1200, "clue": "\"Eye of the Tiger\" by Survivor was written for this boxing film, the third in its series.", "answer": "What is Rocky III?", "dd": false },
+            { "value": 1600, "clue": "Elton John and Tim Rice wrote \"Circle of Life\" for this 1994 Disney film.", "answer": "What is The Lion King?", "dd": false },
+            { "value": 2000, "clue": "Audrey Hepburn sang this Henry Mancini song on a fire escape in \"Breakfast at Tiffany's.\"", "answer": "What is \"Moon River\"?", "dd": true }
+          ]
+        },
+        {
+          "name": "NAME THAT SONG",
+          "clues": [
+            { "value": 400, "clue": "\"I've got sunshine on a cloudy day\" begins this Temptations classic.", "answer": "What is \"My Girl\"?", "dd": false },
+            { "value": 800, "clue": "\"Hello from the other side\" is a line from this Adele hit.", "answer": "What is \"Hello\"?", "dd": false },
+            { "value": 1200, "clue": "\"Just a small town girl, livin' in a lonely world\" starts this Journey song.", "answer": "What is \"Don't Stop Believin'\"?", "dd": false },
+            { "value": 1600, "clue": "\"On a dark desert highway, cool wind in my hair\" opens this Eagles song.", "answer": "What is \"Hotel California\"?", "dd": false },
+            { "value": 2000, "clue": "\"How does it feel, to be on your own\" is the refrain of this Bob Dylan song.", "answer": "What is \"Like a Rolling Stone\"?", "dd": false }
+          ]
+        }
+      ]
+    }
+  ]
+}

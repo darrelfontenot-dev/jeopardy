@@ -1,0 +1,103 @@
+{
+  "id": "world-history-2",
+  "title": "World History 2",
+  "final": {"category": "ANCIENT GENERALS", "clue": "This Carthaginian general crossed the Alps with elephants to attack Rome in the Second Punic War.", "answer": "Who is Hannibal?"},
+  "rounds": [
+    {
+      "key": "1",
+      "name": "Jeopardy",
+      "categories": [
+        {"name": "EMPIRES", "clues": [
+          {"value": 200, "clue": "Cuzco was the capital of this South American empire conquered by Pizarro.", "answer": "What is the Inca Empire?", "dd": false},
+          {"value": 400, "clue": "Genghis Khan founded this empire, the largest contiguous land empire in history.", "answer": "What is the Mongol Empire?", "dd": false},
+          {"value": 600, "clue": "Tenochtitlan, on the site of modern Mexico City, was the capital of this empire.", "answer": "What is the Aztec Empire?", "dd": false},
+          {"value": 800, "clue": "Ruled by Suleiman the Magnificent at its peak, this empire's capital was Istanbul.", "answer": "What is the Ottoman Empire?", "dd": true},
+          {"value": 1000, "clue": "Founded by Babur in 1526, this dynasty ruled much of India and built the Taj Mahal.", "answer": "What is the Mughal Empire?", "dd": false}
+        ]},
+        {"name": "RIVERS & SEAS", "clues": [
+          {"value": 200, "clue": "The Danube flows through Vienna, Budapest and this Serbian capital.", "answer": "What is Belgrade?", "dd": false},
+          {"value": 400, "clue": "The Rhine, Europe's busy waterway, empties into this sea.", "answer": "What is the North Sea?", "dd": false},
+          {"value": 600, "clue": "Once the world's fourth-largest lake, this central Asian sea has shrunk dramatically since the 1960s.", "answer": "What is the Aral Sea?", "dd": false},
+          {"value": 800, "clue": "The Mekong River flows through China, Myanmar, Laos, Thailand, Cambodia and this country, where it ends in a delta.", "answer": "What is Vietnam?", "dd": false},
+          {"value": 1000, "clue": "The Caspian Sea is bordered by Russia, Kazakhstan, Turkmenistan, Azerbaijan and this country.", "answer": "What is Iran?", "dd": false}
+        ]},
+        {"name": "ANCIENT ROME & GREECE", "clues": [
+          {"value": 200, "clue": "Julius Caesar was assassinated on the Ides of this month in 44 B.C.", "answer": "What is March?", "dd": false},
+          {"value": 400, "clue": "This Greek philosopher, teacher of Plato, was sentenced to drink hemlock.", "answer": "Who is Socrates?", "dd": false},
+          {"value": 600, "clue": "In 490 B.C. the Athenians defeated the Persians at this battle, which inspired the marathon.", "answer": "What is Marathon?", "dd": false},
+          {"value": 800, "clue": "This Roman emperor, the first to convert to Christianity, moved the capital to Byzantium.", "answer": "Who is Constantine?", "dd": false},
+          {"value": 1000, "clue": "The 31 B.C. naval defeat of Antony and Cleopatra at this battle made Octavian master of Rome.", "answer": "What is Actium?", "dd": false}
+        ]},
+        {"name": "ASIAN DYNASTIES", "clues": [
+          {"value": 200, "clue": "Qin Shi Huang, China's first emperor, is buried with an army of these clay figures.", "answer": "What is the Terracotta Army?", "dd": false},
+          {"value": 400, "clue": "This dynasty, China's last, fell in 1912 after ruling since 1644.", "answer": "What is the Qing dynasty?", "dd": false},
+          {"value": 600, "clue": "Japan's military rulers who governed in the emperor's name were known by this title.", "answer": "What is shogun?", "dd": false},
+          {"value": 800, "clue": "In 1853 Commodore Perry's \"black ships\" arrived to open this isolated country to trade.", "answer": "What is Japan?", "dd": false},
+          {"value": 1000, "clue": "China's 1839-1842 war with Britain over opium trade is named for this drug.", "answer": "What is the Opium War?", "dd": false}
+        ]},
+        {"name": "WORLD WAR I", "clues": [
+          {"value": 200, "clue": "The 1914 assassination of Archduke Franz Ferdinand took place in this city, now the capital of Bosnia.", "answer": "What is Sarajevo?", "dd": false},
+          {"value": 400, "clue": "The 1919 treaty that formally ended the war with Germany was signed at this palace near Paris.", "answer": "What is Versailles?", "dd": false},
+          {"value": 600, "clue": "In 1917 this telegram from Germany proposed an alliance with Mexico against the U.S.", "answer": "What is the Zimmermann Telegram?", "dd": false},
+          {"value": 800, "clue": "This 1915 Allied campaign on a Turkish peninsula was masterminded by Winston Churchill and failed.", "answer": "What is Gallipoli?", "dd": false},
+          {"value": 1000, "clue": "Fighting along the Western Front in France and Belgium was characterized by these long fortified ditches.", "answer": "What are trenches?", "dd": false}
+        ]},
+        {"name": "LATIN AMERICA", "clues": [
+          {"value": 200, "clue": "Spanish conquistador Hernán Cortés conquered this empire beginning in 1519.", "answer": "What is the Aztec Empire?", "dd": false},
+          {"value": 400, "clue": "This is the only Portuguese-speaking country in South America.", "answer": "What is Brazil?", "dd": false},
+          {"value": 600, "clue": "In 1804 this Caribbean nation became the first independent Latin American country after a successful slave revolt against France.", "answer": "What is Haiti?", "dd": false},
+          {"value": 800, "clue": "The Panama Canal, opened in 1914, links the Atlantic with this ocean.", "answer": "What is the Pacific Ocean?", "dd": false},
+          {"value": 1000, "clue": "This Argentine-born doctor became a revolutionary icon alongside Fidel Castro in Cuba.", "answer": "Who is Che Guevara?", "dd": false}
+        ]}
+      ]
+    },
+    {
+      "key": "2",
+      "name": "Double Jeopardy",
+      "categories": [
+        {"name": "THE RENAISSANCE & REFORMATION", "clues": [
+          {"value": 400, "clue": "This Italian city-state, home of the Medici, was the cradle of the Renaissance.", "answer": "What is Florence?", "dd": false},
+          {"value": 800, "clue": "Martin Luther posted his Ninety-five Theses in this country in 1517.", "answer": "What is Germany?", "dd": false},
+          {"value": 1200, "clue": "This German printer's movable-type press, developed around 1440, spread books across Europe.", "answer": "Who is Johannes Gutenberg?", "dd": false},
+          {"value": 1600, "clue": "This Polish astronomer proposed that the Earth orbits the Sun in his 1543 work.", "answer": "Who is Copernicus?", "dd": true},
+          {"value": 2000, "clue": "The 1555 Peace of this German city allowed each prince to choose Lutheranism or Catholicism for his realm.", "answer": "What is Augsburg?", "dd": false}
+        ]},
+        {"name": "SOUTH ASIA", "clues": [
+          {"value": 400, "clue": "In 1947 British India was partitioned into India and this new nation.", "answer": "What is Pakistan?", "dd": false},
+          {"value": 800, "clue": "The Indus Valley civilization's major cities included Mohenjo-daro and this other one.", "answer": "What is Harappa?", "dd": false},
+          {"value": 1200, "clue": "This Mauryan emperor converted to Buddhism after the bloody Kalinga War.", "answer": "Who is Ashoka?", "dd": false},
+          {"value": 1600, "clue": "In 1971 East Pakistan became this independent nation.", "answer": "What is Bangladesh?", "dd": false},
+          {"value": 2000, "clue": "The 1857 uprising against the British East India Company is known by this name for the troops who started it.", "answer": "What is the Sepoy Mutiny?", "dd": false}
+        ]},
+        {"name": "AFRICAN HISTORY", "clues": [
+          {"value": 400, "clue": "Ethiopia's emperor Haile Selassie was a hero of this religious movement that began in Jamaica.", "answer": "What is Rastafari?", "dd": false},
+          {"value": 800, "clue": "The 1884-85 Berlin Conference set rules for European colonization in this scramble.", "answer": "What is the Scramble for Africa?", "dd": false},
+          {"value": 1200, "clue": "The ruins of Great Zimbabwe are in the country that took its name from this stone city.", "answer": "What is Zimbabwe?", "dd": false},
+          {"value": 1600, "clue": "This kingdom on the Nile south of Egypt, whose capital was Meroë, was ruled by the \"Black Pharaohs.\"", "answer": "What is Kush (Nubia)?", "dd": false},
+          {"value": 2000, "clue": "Timbuktu, a center of Islamic learning, was part of this West African empire that followed Mali and was led by Askia.", "answer": "What is the Songhai Empire?", "dd": false}
+        ]},
+        {"name": "20TH CENTURY EVENTS", "clues": [
+          {"value": 400, "clue": "The 1986 nuclear disaster at Chernobyl occurred in this Soviet republic, now an independent country.", "answer": "What is Ukraine?", "dd": false},
+          {"value": 800, "clue": "The 1989 protests in this Beijing square were violently suppressed.", "answer": "What is Tiananmen Square?", "dd": false},
+          {"value": 1200, "clue": "The 1979 revolution in this country overthrew the Shah and brought Ayatollah Khomeini to power.", "answer": "What is Iran?", "dd": false},
+          {"value": 1600, "clue": "This 1994 genocide in an African nation killed about 800,000 Tutsi and moderate Hutu.", "answer": "What is Rwanda?", "dd": false},
+          {"value": 2000, "clue": "The 1948 Berlin Blockade was countered by this Western operation that flew in supplies.", "answer": "What is the Berlin Airlift?", "dd": false}
+        ]},
+        {"name": "NAME THAT COUNTRY", "clues": [
+          {"value": 400, "clue": "Its capital is Ulaanbaatar and Genghis Khan is a national hero.", "answer": "What is Mongolia?", "dd": false},
+          {"value": 800, "clue": "This landlocked Himalayan kingdom measures its success in \"Gross National Happiness.\"", "answer": "What is Bhutan?", "dd": false},
+          {"value": 1200, "clue": "Once called Persia, Zoroastrianism began in this nation; its capital is Tehran.", "answer": "What is Iran?", "dd": false},
+          {"value": 1600, "clue": "This tiny Alpine nation, with Vaduz as capital, is the only doubly landlocked country in Europe.", "answer": "What is Liechtenstein?", "dd": false},
+          {"value": 2000, "clue": "Formerly Ceylon, this teardrop-shaped island nation south of India has Colombo as its largest city.", "answer": "What is Sri Lanka?", "dd": true}
+        ]},
+        {"name": "BATTLES", "clues": [
+          {"value": 400, "clue": "The 1805 British naval victory off Spain's coast, in which Nelson was killed, is known by this name.", "answer": "What is the Battle of Trafalgar?", "dd": false},
+          {"value": 800, "clue": "The 1066 battle in which William defeated Harold took place near this English town.", "answer": "What is Hastings?", "dd": false},
+          {"value": 1200, "clue": "The 1943 Soviet victory at this city on the Volga turned the tide on the Eastern Front.", "answer": "What is Stalingrad?", "dd": false},
+          {"value": 1600, "clue": "In 1571 a Holy League fleet defeated the Ottomans at this Greek gulf battle.", "answer": "What is Lepanto?", "dd": false},
+          {"value": 2000, "clue": "In 1415 Henry V won a famous victory over the French at this battle in the Hundred Years' War.", "answer": "What is Agincourt?", "dd": false}
+        ]}
+      ]
+    }
+  ]
+}

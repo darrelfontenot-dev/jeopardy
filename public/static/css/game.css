@@ -1,4 +1,18 @@
-/* Christmas Jeopardy styles. Colours come from ui-tokens.css; the board look is classic quiz-show blue. */
+/* Host walkthrough */
+.tour[hidden] { display: none; }
+.tour { position: fixed; inset: 0; z-index: 1000; }
+.tour-block { position: absolute; inset: 0; }
+.tour-center .tour-block { background: rgba(3,10,56,.72); }
+.tour-ring { position: fixed; border-radius: 10px; box-shadow: 0 0 0 3px #ffcc00, 0 0 0 9999px rgba(3,10,56,.72); pointer-events: none; transition: all .2s ease; }
+.tour-pop { position: fixed; width: min(420px, calc(100vw - 24px)); max-height: calc(100vh - 24px); overflow: auto; background: #fff; color: var(--text-primary); border-radius: var(--radius-lg); padding: 16px 20px; box-shadow: 0 10px 40px rgba(0,0,0,.45); font-size: var(--fs-control); }
+.tour-pop h2 { margin: 2px 0 8px; font-size: var(--fs-card-title); }
+.tour-pop p { margin: 0 0 8px; line-height: 1.45; }
+.tour-pop ul { margin: 0 0 8px; padding-left: 20px; line-height: 1.5; }
+.tour-step { font-size: var(--fs-small); color: var(--text-muted); text-transform: uppercase; letter-spacing: .08em; }
+.tour-actions { display: flex; align-items: center; gap: 8px; margin-top: 12px; }
+.tour-gap { flex: 1; }
+
+/* Jeopardy styles. Colours come from ui-tokens.css; the board look is classic quiz-show blue. */
 
 [hidden] { display: none !important; }
 

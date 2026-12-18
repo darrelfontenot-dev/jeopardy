@@ -1,0 +1,143 @@
+{
+  "id": "movies-tv-kids",
+  "title": "Movies TV Kids",
+  "final": {
+    "category": "CARTOON STARS",
+    "clue": "This yellow sponge lives in a pineapple under the sea.",
+    "answer": "Who is SpongeBob SquarePants?"
+  },
+  "rounds": [
+    {
+      "key": "1",
+      "name": "Jeopardy",
+      "categories": [
+        {
+          "name": "DISNEY PRINCESSES",
+          "clues": [
+            { "value": 200, "clue": "This princess lost her glass slipper at the ball.", "answer": "Who is Cinderella?", "dd": false },
+            { "value": 400, "clue": "This princess ate a poisoned apple and met seven dwarfs.", "answer": "Who is Snow White?", "dd": false },
+            { "value": 600, "clue": "This princess with magic long golden hair lives in a tower.", "answer": "Who is Rapunzel?", "dd": false },
+            { "value": 800, "clue": "This mermaid princess trades her voice to get legs.", "answer": "Who is Ariel?", "dd": true },
+            { "value": 1000, "clue": "This princess has the ice powers and sings \"Let It Go\".", "answer": "Who is Elsa?", "dd": false }
+          ]
+        },
+        {
+          "name": "ANIMAL MOVIES",
+          "clues": [
+            { "value": 200, "clue": "In this movie, a little clownfish gets lost and his dad swims across the ocean to find him.", "answer": "What is Finding Nemo?", "dd": false },
+            { "value": 400, "clue": "Simba is a young one of these big cats in The Lion King.", "answer": "What is a lion?", "dd": false },
+            { "value": 600, "clue": "This flying elephant has very big ears.", "answer": "Who is Dumbo?", "dd": false },
+            { "value": 800, "clue": "This green ogre lives in a swamp with a talking donkey.", "answer": "Who is Shrek?", "dd": false },
+            { "value": 1000, "clue": "In Kung Fu Panda, Po is this kind of animal.", "answer": "What is a panda?", "dd": false }
+          ]
+        },
+        {
+          "name": "SUPERHEROES",
+          "clues": [
+            { "value": 200, "clue": "This hero wears a red cape and a big S on his chest.", "answer": "Who is Superman?", "dd": false },
+            { "value": 400, "clue": "This hero shoots webs from his wrists and climbs walls.", "answer": "Who is Spider-Man?", "dd": false },
+            { "value": 600, "clue": "This hero's alter ego is Bruce Wayne, and he flies around Gotham City at night.", "answer": "Who is Batman?", "dd": false },
+            { "value": 800, "clue": "This big green hero is very strong when he gets angry.", "answer": "Who is the Hulk?", "dd": false },
+            { "value": 1000, "clue": "This Avenger carries a round shield with a star on it.", "answer": "Who is Captain America?", "dd": false }
+          ]
+        },
+        {
+          "name": "TV CARTOONS",
+          "clues": [
+            { "value": 200, "clue": "This yellow sponge works at the Krusty Krab.", "answer": "Who is SpongeBob SquarePants?", "dd": false },
+            { "value": 400, "clue": "This blue puppy from a TV show has a sister named Bingo.", "answer": "Who is Bluey?", "dd": false },
+            { "value": 600, "clue": "In this show, a pig named Peppa loves jumping in muddy puddles.", "answer": "What is Peppa Pig?", "dd": false },
+            { "value": 800, "clue": "Dora the Explorer has a monkey friend named this, who wears red boots.", "answer": "Who is Boots?", "dd": false },
+            { "value": 1000, "clue": "This cartoon family of yellow-skinned people lives in Springfield.", "answer": "Who are The Simpsons?", "dd": false }
+          ]
+        },
+        {
+          "name": "TOY STORY",
+          "clues": [
+            { "value": 200, "clue": "Woody is this kind of toy character.", "answer": "What is a cowboy?", "dd": false },
+            { "value": 400, "clue": "Buzz Lightyear is a toy of this kind of space traveler.", "answer": "What is a space ranger (or astronaut)?", "dd": false },
+            { "value": 600, "clue": "The boy who owns Woody and Buzz is named this.", "answer": "Who is Andy?", "dd": false },
+            { "value": 800, "clue": "Buzz's famous catchphrase is \"To infinity and\" this.", "answer": "What is beyond?", "dd": false },
+            { "value": 1000, "clue": "This friendly dinosaur toy in Toy Story is afraid of everything.", "answer": "Who is Rex?", "dd": false }
+          ]
+        },
+        {
+          "name": "FANTASY WORLDS",
+          "clues": [
+            { "value": 200, "clue": "Dorothy follows this color of brick road to the Emerald City.", "answer": "What is yellow?", "dd": false },
+            { "value": 400, "clue": "Harry Potter goes to this school to learn magic.", "answer": "What is Hogwarts?", "dd": false },
+            { "value": 600, "clue": "Peter Pan, Wendy and the Lost Boys fly to this place that has a name meaning \"never\".", "answer": "What is Neverland?", "dd": false },
+            { "value": 800, "clue": "Alice follows a white one of these animals down a hole to Wonderland.", "answer": "What is a rabbit?", "dd": false },
+            { "value": 1000, "clue": "In The Wizard of Oz, the Scarecrow wants one of these, which he thinks he doesn't have.", "answer": "What is a brain?", "dd": false }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "2",
+      "name": "Double Jeopardy",
+      "categories": [
+        {
+          "name": "PIXAR PALS",
+          "clues": [
+            { "value": 400, "clue": "In Cars, Lightning McQueen is this type of vehicle.", "answer": "What is a race car?", "dd": false },
+            { "value": 800, "clue": "In Monsters, Inc., the big, blue, furry monster is named this.", "answer": "Who is Sulley?", "dd": false },
+            { "value": 1200, "clue": "In Up, a house floats into the sky with the help of lots of these.", "answer": "What are balloons?", "dd": false },
+            { "value": 1600, "clue": "In Inside Out, Joy, Sadness, Anger, Fear and this one are Riley's feelings.", "answer": "What is Disgust?", "dd": true },
+            { "value": 2000, "clue": "This little robot in a Pixar movie cleans up Earth and falls in love with EVE.", "answer": "Who is WALL-E?", "dd": false }
+          ]
+        },
+        {
+          "name": "FAMOUS FRIENDS",
+          "clues": [
+            { "value": 400, "clue": "Mickey Mouse's girlfriend is named this.", "answer": "Who is Minnie Mouse?", "dd": false },
+            { "value": 800, "clue": "Winnie the Pooh loves to eat this sweet food.", "answer": "What is honey?", "dd": false },
+            { "value": 1200, "clue": "This orange cat in a comic strip loves lasagna.", "answer": "Who is Garfield?", "dd": false },
+            { "value": 1600, "clue": "In a cartoon, Tom the cat is always chasing this clever mouse.", "answer": "Who is Jerry?", "dd": false },
+            { "value": 2000, "clue": "Charlie Brown's pet beagle is named this.", "answer": "Who is Snoopy?", "dd": false }
+          ]
+        },
+        {
+          "name": "KIDS TV",
+          "clues": [
+            { "value": 400, "clue": "On Sesame Street, this furry red monster is very friendly and loves to be tickled.", "answer": "Who is Elmo?", "dd": false },
+            { "value": 800, "clue": "Cookie Monster loves to eat this treat.", "answer": "What are cookies?", "dd": false },
+            { "value": 1200, "clue": "This purple dinosaur sings \"I Love You, You Love Me\".", "answer": "Who is Barney?", "dd": false },
+            { "value": 1600, "clue": "On Mister Rogers' Neighborhood, Mister Rogers changed into this footwear at the start of each show.", "answer": "What are sneakers?", "dd": false },
+            { "value": 2000, "clue": "The Magic School Bus is driven by this teacher, Ms. Frizzle, who takes kids on field trips.", "answer": "Who is Ms. Frizzle?", "dd": false }
+          ]
+        },
+        {
+          "name": "MOVIE VILLAINS",
+          "clues": [
+            { "value": 400, "clue": "In Peter Pan, this pirate with a hook for a hand is the villain.", "answer": "Who is Captain Hook?", "dd": false },
+            { "value": 800, "clue": "In 101 Dalmatians, Cruella de Vil wants to make a coat out of these spotted dogs.", "answer": "What are Dalmatians?", "dd": false },
+            { "value": 1200, "clue": "In The Lion King, Simba's mean uncle is named this.", "answer": "Who is Scar?", "dd": false },
+            { "value": 1600, "clue": "In Sleeping Beauty, this wicked fairy turns into a dragon.", "answer": "Who is Maleficent?", "dd": false },
+            { "value": 2000, "clue": "In The Little Mermaid, this evil sea witch is half woman and half octopus.", "answer": "Who is Ursula?", "dd": false }
+          ]
+        },
+        {
+          "name": "STAR WARS & MORE",
+          "clues": [
+            { "value": 400, "clue": "In Star Wars, this small green Jedi master speaks in a funny way.", "answer": "Who is Yoda?", "dd": false },
+            { "value": 800, "clue": "The Jedi fight with these glowing swords.", "answer": "What are lightsabers?", "dd": false },
+            { "value": 1200, "clue": "In The Mandalorian, this tiny green character is nicknamed \"Baby Yoda\" but has a real name.", "answer": "Who is Grogu?", "dd": false },
+            { "value": 1600, "clue": "In Minions, the little yellow helpers wear these on their eyes.", "answer": "What are goggles?", "dd": false },
+            { "value": 2000, "clue": "In The Lego Movie, the hit song says \"Everything Is\" this.", "answer": "What is Awesome?", "dd": true }
+          ]
+        },
+        {
+          "name": "FOOD & FUN IN MOVIES",
+          "clues": [
+            { "value": 400, "clue": "In Charlie and the Chocolate Factory, Willy Wonka makes this sweet treat.", "answer": "What is chocolate (candy)?", "dd": false },
+            { "value": 800, "clue": "In Ratatouille, Remy the rat wants to be one of these, who cooks food.", "answer": "What is a chef?", "dd": false },
+            { "value": 1200, "clue": "In Cloudy with a Chance of Meatballs, food falls from the sky like this kind of weather.", "answer": "What is rain?", "dd": false },
+            { "value": 1600, "clue": "In Beauty and the Beast, Lumiere is a talking one of these that holds candles.", "answer": "What is a candelabra?", "dd": false },
+            { "value": 2000, "clue": "In Beauty and the Beast, Mrs. Potts is this kind of kitchen item.", "answer": "What is a teapot?", "dd": false }
+          ]
+        }
+      ]
+    }
+  ]
+}

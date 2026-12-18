@@ -1,0 +1,143 @@
+{
+  "id": "movies-tv-2",
+  "title": "Movies TV 2",
+  "final": {
+    "category": "FILM HISTORY",
+    "clue": "Released in 1927, this Al Jolson film is considered the first feature-length movie with synchronized dialogue sequences.",
+    "answer": "What is The Jazz Singer?"
+  },
+  "rounds": [
+    {
+      "key": "1",
+      "name": "Jeopardy",
+      "categories": [
+        {
+          "name": "ALFRED HITCHCOCK",
+          "clues": [
+            { "value": 200, "clue": "This 1963 Hitchcock thriller features swarms of attacking birds in Bodega Bay.", "answer": "What is The Birds?", "dd": false },
+            { "value": 400, "clue": "James Stewart plays a photographer with a broken leg who spies on his neighbors in this 1954 film.", "answer": "What is Rear Window?", "dd": false },
+            { "value": 600, "clue": "Jimmy Stewart and Kim Novak star in this 1958 film about a detective with a fear of heights.", "answer": "What is Vertigo?", "dd": false },
+            { "value": 800, "clue": "Grace Kelly, star of Hitchcock's To Catch a Thief, became princess of this country in 1956.", "answer": "What is Monaco?", "dd": true },
+            { "value": 1000, "clue": "Cary Grant is chased by a crop-duster plane in this 1959 Hitchcock film.", "answer": "What is North by Northwest?", "dd": false }
+          ]
+        },
+        {
+          "name": "SITCOM CHARACTERS",
+          "clues": [
+            { "value": 200, "clue": "Michael Scott is the regional manager played by this actor on the American version of The Office.", "answer": "Who is Steve Carell?", "dd": false },
+            { "value": 400, "clue": "On Seinfeld, Kramer's first name is this.", "answer": "What is Cosmo?", "dd": false },
+            { "value": 600, "clue": "On Arrested Development, Lucille Bluth asks, \"It's one banana, Michael. What could it cost?\" and gives this dollar amount.", "answer": "What is $10?", "dd": false },
+            { "value": 800, "clue": "On Parks and Recreation, Leslie Knope works for the parks department in this fictional Indiana town.", "answer": "What is Pawnee?", "dd": false },
+            { "value": 1000, "clue": "On Frasier, the title character's brother, also a psychiatrist, is this man.", "answer": "Who is Niles Crane?", "dd": false }
+          ]
+        },
+        {
+          "name": "THE 1980s",
+          "clues": [
+            { "value": 200, "clue": "In this 1984 comedy, four scientists start a paranormal elimination business in New York.", "answer": "What is Ghostbusters?", "dd": false },
+            { "value": 400, "clue": "Molly Ringwald stars in this 1984 John Hughes film about a girl whose family forgets her birthday.", "answer": "What is Sixteen Candles?", "dd": false },
+            { "value": 600, "clue": "In this 1985 film, Michael J. Fox's Marty McFly travels to 1955.", "answer": "What is Back to the Future?", "dd": false },
+            { "value": 800, "clue": "The 1986 film Ferris Bueller's Day Off is set in this Illinois city.", "answer": "What is Chicago?", "dd": false },
+            { "value": 1000, "clue": "In this 1987 film, Patrick Swayze plays dance instructor Johnny Castle.", "answer": "What is Dirty Dancing?", "dd": false }
+          ]
+        },
+        {
+          "name": "BEHIND THE CAMERA",
+          "clues": [
+            { "value": 200, "clue": "This Canadian director made Titanic and Avatar.", "answer": "Who is James Cameron?", "dd": false },
+            { "value": 400, "clue": "Martin Scorsese directed Robert De Niro as Jake LaMotta in this black-and-white 1980 boxing film.", "answer": "What is Raging Bull?", "dd": false },
+            { "value": 600, "clue": "Kathryn Bigelow became the first woman to win the Best Director Oscar for this 2008 Iraq War film.", "answer": "What is The Hurt Locker?", "dd": false },
+            { "value": 800, "clue": "This Mexican director won Best Director Oscars for Gravity and Roma.", "answer": "Who is Alfonso Cuarón?", "dd": false },
+            { "value": 1000, "clue": "Akira Kurosawa directed this 1954 Japanese film about villagers who hire warriors to defend against bandits.", "answer": "What is Seven Samurai?", "dd": false }
+          ]
+        },
+        {
+          "name": "PRESTIGE TV",
+          "clues": [
+            { "value": 200, "clue": "This HBO drama about Baltimore's drug trade and police was created by David Simon.", "answer": "What is The Wire?", "dd": false },
+            { "value": 400, "clue": "The Roy family runs Waystar Royco in this HBO series.", "answer": "What is Succession?", "dd": false },
+            { "value": 600, "clue": "In Downton Abbey, Hugh Bonneville plays Robert Crawley, Earl of this.", "answer": "What is Grantham?", "dd": false },
+            { "value": 800, "clue": "Claire Foy, Olivia Colman and Imelda Staunton have all played this monarch in The Crown.", "answer": "Who is Queen Elizabeth II?", "dd": false },
+            { "value": 1000, "clue": "Jon Hamm was Don Draper; Elisabeth Moss played this copywriter on Mad Men.", "answer": "Who is Peggy Olson?", "dd": false }
+          ]
+        },
+        {
+          "name": "MOVIE MUSICALS",
+          "clues": [
+            { "value": 200, "clue": "Julie Andrews sings \"The Hills Are Alive\" in this 1965 film.", "answer": "What is The Sound of Music?", "dd": false },
+            { "value": 400, "clue": "Hugh Jackman plays showman P.T. Barnum in this 2017 musical.", "answer": "What is The Greatest Showman?", "dd": false },
+            { "value": 600, "clue": "In this 1978 musical, John Travolta and Olivia Newton-John play Danny and Sandy.", "answer": "What is Grease?", "dd": false },
+            { "value": 800, "clue": "Gene Kelly splashes through puddles in this 1952 musical.", "answer": "What is Singin' in the Rain?", "dd": false },
+            { "value": 1000, "clue": "Lin-Manuel Miranda wrote the Broadway show that became this 2021 film set in Washington Heights, with the song \"96,000\".", "answer": "What is In the Heights?", "dd": false }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "2",
+      "name": "Double Jeopardy",
+      "categories": [
+        {
+          "name": "BEST PICTURE",
+          "clues": [
+            { "value": 400, "clue": "In 1998, this film about a playwright beat Saving Private Ryan for Best Picture.", "answer": "What is Shakespeare in Love?", "dd": false },
+            { "value": 800, "clue": "This 2016 film was mistakenly announced as Best Picture before Moonlight was named the actual winner.", "answer": "What is La La Land?", "dd": false },
+            { "value": 1200, "clue": "This 1939 epic, with Vivien Leigh as Scarlett O'Hara, won 8 competitive Oscars.", "answer": "What is Gone with the Wind?", "dd": false },
+            { "value": 1600, "clue": "In 1941, this Orson Welles film, often called the greatest ever made, lost Best Picture to How Green Was My Valley.", "answer": "What is Citizen Kane?", "dd": true },
+            { "value": 2000, "clue": "Ernest Borgnine won Best Actor playing a lonely Bronx butcher in this 1955 Best Picture winner.", "answer": "What is Marty?", "dd": false }
+          ]
+        },
+        {
+          "name": "TV TRIVIA",
+          "clues": [
+            { "value": 400, "clue": "The Simpsons has aired for decades; the family lives on Evergreen Terrace in this town.", "answer": "What is Springfield?", "dd": false },
+            { "value": 800, "clue": "In this CBS sitcom, Ted Mosby tells his kids the long story of how he met their mother.", "answer": "What is How I Met Your Mother?", "dd": false },
+            { "value": 1200, "clue": "Rob Lowe, Allison Janney and Martin Sheen starred in this Aaron Sorkin series about a presidential staff.", "answer": "What is The West Wing?", "dd": false },
+            { "value": 1600, "clue": "This British sci-fi series about a Time Lord has been on air since 1963.", "answer": "What is Doctor Who?", "dd": false },
+            { "value": 2000, "clue": "Twin Peaks begins with the discovery of this homecoming queen's body wrapped in plastic.", "answer": "Who is Laura Palmer?", "dd": false }
+          ]
+        },
+        {
+          "name": "FOREIGN FILMS",
+          "clues": [
+            { "value": 400, "clue": "This 2001 French film follows a shy Parisian waitress played by Audrey Tautou.", "answer": "What is Amélie?", "dd": false },
+            { "value": 800, "clue": "Guillermo del Toro's 2006 fantasy film Pan's Labyrinth is set during the civil war of this country.", "answer": "What is Spain?", "dd": false },
+            { "value": 1200, "clue": "Roberto Benigni directed and starred in this 1997 Italian film about a father shielding his young son in a concentration camp.", "answer": "What is Life Is Beautiful?", "dd": false },
+            { "value": 1600, "clue": "This 1960 Federico Fellini film with Marcello Mastroianni features a famous scene in Rome's Trevi Fountain.", "answer": "What is La Dolce Vita?", "dd": false },
+            { "value": 2000, "clue": "Ennio Morricone composed the score for this 1966 Sergio Leone western starring Clint Eastwood, Lee Van Cleef and Eli Wallach.", "answer": "What is The Good, the Bad and the Ugly?", "dd": false }
+          ]
+        },
+        {
+          "name": "SUPERHERO CINEMA",
+          "clues": [
+            { "value": 400, "clue": "In 2008, this Marvel film kicked off the Marvel Cinematic Universe.", "answer": "What is Iron Man?", "dd": false },
+            { "value": 800, "clue": "Chadwick Boseman starred as T'Challa in this 2018 film set in the fictional nation of Wakanda.", "answer": "What is Black Panther?", "dd": false },
+            { "value": 1200, "clue": "In Avengers: Infinity War, Thanos collects these items to wipe out half of life.", "answer": "What are the Infinity Stones?", "dd": false },
+            { "value": 1600, "clue": "Christopher Reeve starred in this 1978 film with the tagline \"You'll believe a man can fly.\"", "answer": "What is Superman?", "dd": false },
+            { "value": 2000, "clue": "In the 1989 Batman film directed by Tim Burton, Jack Nicholson plays the Joker, whose civilian name is this.", "answer": "Who is Jack Napier?", "dd": false }
+          ]
+        },
+        {
+          "name": "CASTING CALLS",
+          "clues": [
+            { "value": 400, "clue": "Before Walter White, Bryan Cranston played the dad Hal on this Fox sitcom.", "answer": "What is Malcolm in the Middle?", "dd": false },
+            { "value": 800, "clue": "Before his film career, Will Smith starred on this NBC sitcom set in Bel-Air.", "answer": "What is The Fresh Prince of Bel-Air?", "dd": false },
+            { "value": 1200, "clue": "Jennifer Aniston played Rachel Green; this actress played Monica Geller on Friends.", "answer": "Who is Courteney Cox?", "dd": false },
+            { "value": 1600, "clue": "Before The Hunger Games, Jennifer Lawrence earned her first Oscar nomination for this 2010 film in which she plays a young woman searching for her father in the Ozarks.", "answer": "What is Winter's Bone?", "dd": false },
+            { "value": 2000, "clue": "Sean Connery was the first actor to portray James Bond on film, in this 1962 movie.", "answer": "What is Dr. No?", "dd": true }
+          ]
+        },
+        {
+          "name": "ICONIC SCENES",
+          "clues": [
+            { "value": 400, "clue": "In Titanic, Jack and Rose stand at the bow and Jack says, \"I'm the king of\" this.", "answer": "What is the world?", "dd": false },
+            { "value": 800, "clue": "In this 1982 film, a boy and his alien friend fly their bikes past the face of the moon.", "answer": "What is E.T. the Extra-Terrestrial?", "dd": false },
+            { "value": 1200, "clue": "Andy Dufresne hides his escape tunnel behind posters of Rita Hayworth, Marilyn Monroe and Raquel Welch in this 1994 prison drama.", "answer": "What is The Shawshank Redemption?", "dd": false },
+            { "value": 1600, "clue": "In Rocky, Sylvester Stallone runs up the steps of this city's art museum.", "answer": "What is Philadelphia?", "dd": false },
+            { "value": 2000, "clue": "In Psycho, the music for the shower scene features these instruments, composed by Bernard Herrmann.", "answer": "What are strings (violins)?", "dd": false }
+          ]
+        }
+      ]
+    }
+  ]
+}

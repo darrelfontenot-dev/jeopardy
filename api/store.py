@@ -75,6 +75,18 @@ BUILTINS = {
     "general-knowledge-kids": "general-knowledge-kids.json",
     "general-knowledge-1": "general-knowledge-1.json",
     "general-knowledge-2": "general-knowledge-2.json",
+    "movies-tv-kids": "movies-tv-kids.json",
+    "movies-tv-1": "movies-tv-1.json",
+    "movies-tv-2": "movies-tv-2.json",
+    "music-kids": "music-kids.json",
+    "music-1": "music-1.json",
+    "music-2": "music-2.json",
+    "science-nature-kids": "science-nature-kids.json",
+    "science-nature-1": "science-nature-1.json",
+    "science-nature-2": "science-nature-2.json",
+    "world-history-kids": "world-history-kids.json",
+    "world-history-1": "world-history-1.json",
+    "world-history-2": "world-history-2.json",
 }
 _builtin: dict[str, dict[str, Any]] = {}
 

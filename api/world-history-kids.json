@@ -1,0 +1,103 @@
+{
+  "id": "world-history-kids",
+  "title": "World History Kids",
+  "final": {"category": "OUR PLANET", "clue": "Earth has this many continents.", "answer": "What is seven?"},
+  "rounds": [
+    {
+      "key": "1",
+      "name": "Jeopardy",
+      "categories": [
+        {"name": "CONTINENTS", "clues": [
+          {"value": 200, "clue": "The United States is on this continent.", "answer": "What is North America?", "dd": false},
+          {"value": 400, "clue": "Kangaroos live in this country-continent.", "answer": "What is Australia?", "dd": false},
+          {"value": 600, "clue": "Lions and elephants roam the grasslands of this continent.", "answer": "What is Africa?", "dd": false},
+          {"value": 800, "clue": "Penguins live on this icy, frozen continent at the bottom of the world.", "answer": "What is Antarctica?", "dd": false},
+          {"value": 1000, "clue": "France, Italy and Spain are on this continent.", "answer": "What is Europe?", "dd": false}
+        ]},
+        {"name": "FAMOUS PLACES", "clues": [
+          {"value": 200, "clue": "The Eiffel Tower is in this country's city of Paris.", "answer": "What is France?", "dd": false},
+          {"value": 400, "clue": "The Great Wall is in this country.", "answer": "What is China?", "dd": false},
+          {"value": 600, "clue": "The huge stone pyramids of Giza are in this country.", "answer": "What is Egypt?", "dd": false},
+          {"value": 800, "clue": "The Colosseum, where gladiators fought, is in this Italian city.", "answer": "What is Rome?", "dd": true},
+          {"value": 1000, "clue": "Big Ben is a famous clock tower in this city.", "answer": "What is London?", "dd": false}
+        ]},
+        {"name": "ANIMALS OF THE WORLD", "clues": [
+          {"value": 200, "clue": "This black-and-white bear from China loves to eat bamboo.", "answer": "What is a panda?", "dd": false},
+          {"value": 400, "clue": "This hopping Australian animal carries its baby in a pouch.", "answer": "What is a kangaroo?", "dd": false},
+          {"value": 600, "clue": "This tall African animal has a very long neck.", "answer": "What is a giraffe?", "dd": false},
+          {"value": 800, "clue": "This animal with a hump on its back lives in deserts.", "answer": "What is a camel?", "dd": false},
+          {"value": 1000, "clue": "This sleepy Australian animal eats eucalyptus leaves and looks like a teddy bear.", "answer": "What is a koala?", "dd": false}
+        ]},
+        {"name": "OCEANS & WATER", "clues": [
+          {"value": 200, "clue": "Earth's biggest ocean has this name, meaning \"peaceful.\"", "answer": "What is the Pacific Ocean?", "dd": false},
+          {"value": 400, "clue": "Ships sail across this ocean between America and Europe.", "answer": "What is the Atlantic Ocean?", "dd": false},
+          {"value": 600, "clue": "This longest river in Egypt flows north to the Mediterranean Sea.", "answer": "What is the Nile?", "dd": false},
+          {"value": 800, "clue": "Very cold, this ocean surrounds the North Pole.", "answer": "What is the Arctic Ocean?", "dd": false},
+          {"value": 1000, "clue": "A piece of land surrounded by water on all sides is called this.", "answer": "What is an island?", "dd": false}
+        ]},
+        {"name": "LONG AGO", "clues": [
+          {"value": 200, "clue": "These giant reptiles lived millions of years ago and are now extinct.", "answer": "What are dinosaurs?", "dd": false},
+          {"value": 400, "clue": "Ancient Egyptian kings were called this, and were buried in pyramids.", "answer": "What are pharaohs?", "dd": false},
+          {"value": 600, "clue": "Knights in shiny armor lived in these big stone buildings with towers.", "answer": "What are castles?", "dd": false},
+          {"value": 800, "clue": "These ocean-sailing, fierce raiders from Scandinavia wore helmets and sailed in longships.", "answer": "Who are the Vikings?", "dd": false},
+          {"value": 1000, "clue": "In 1492, Christopher Columbus sailed across this ocean to find new lands.", "answer": "What is the Atlantic Ocean?", "dd": false}
+        ]},
+        {"name": "AROUND THE WORLD", "clues": [
+          {"value": 200, "clue": "People in Mexico say \"hola\" to mean this in English.", "answer": "What is hello?", "dd": false},
+          {"value": 400, "clue": "Pizza and spaghetti come from this boot-shaped country.", "answer": "What is Italy?", "dd": false},
+          {"value": 600, "clue": "People in Japan eat this rice-and-fish food, called sushi, using chopsticks.", "answer": "What is sushi?", "dd": false},
+          {"value": 800, "clue": "The kangaroo and koala are symbols of this country, whose capital is Canberra.", "answer": "What is Australia?", "dd": false},
+          {"value": 1000, "clue": "Canada's flag has this red leaf on it.", "answer": "What is a maple leaf?", "dd": false}
+        ]}
+      ]
+    },
+    {
+      "key": "2",
+      "name": "Double Jeopardy",
+      "categories": [
+        {"name": "COUNTRIES", "clues": [
+          {"value": 400, "clue": "This country, south of the United States, is famous for tacos.", "answer": "What is Mexico?", "dd": false},
+          {"value": 800, "clue": "Kids in this country, home of Tokyo, ride very fast bullet trains.", "answer": "What is Japan?", "dd": false},
+          {"value": 1200, "clue": "This huge country, home of Moscow, is the biggest in the world.", "answer": "What is Russia?", "dd": false},
+          {"value": 1600, "clue": "This country, shaped like a triangle at the bottom of Asia, is home to the Taj Mahal.", "answer": "What is India?", "dd": true},
+          {"value": 2000, "clue": "Rio de Janeiro and the Amazon rainforest are in this big South American country.", "answer": "What is Brazil?", "dd": false}
+        ]},
+        {"name": "LAND FORMS", "clues": [
+          {"value": 400, "clue": "A very tall piece of land, like Mount Everest, is called this.", "answer": "What is a mountain?", "dd": false},
+          {"value": 800, "clue": "The Sahara is the largest hot one of these dry, sandy places.", "answer": "What is a desert?", "dd": false},
+          {"value": 1200, "clue": "A mountain that erupts with hot lava is called this.", "answer": "What is a volcano?", "dd": false},
+          {"value": 1600, "clue": "A thick, warm forest full of rain, like the Amazon, is called this kind of forest.", "answer": "What is a rainforest?", "dd": false},
+          {"value": 2000, "clue": "Mount Everest, the tallest mountain on Earth, is in this mountain range.", "answer": "What are the Himalayas?", "dd": false}
+        ]},
+        {"name": "FAMOUS PEOPLE", "clues": [
+          {"value": 400, "clue": "This queen of England, who loved her pet corgi dogs, reigned for 70 years.", "answer": "Who is Queen Elizabeth II?", "dd": false},
+          {"value": 800, "clue": "This South African leader, Nelson ___, spent years in prison and then became president.", "answer": "Who is Nelson Mandela?", "dd": false},
+          {"value": 1200, "clue": "This Italian explorer sailed in 1492 with three ships: the Niña, Pinta and Santa María.", "answer": "Who is Christopher Columbus?", "dd": false},
+          {"value": 1600, "clue": "This scientist, famous for his wild white hair, came up with the theory of relativity.", "answer": "Who is Albert Einstein?", "dd": false},
+          {"value": 2000, "clue": "This young king of Macedonia, \"the Great,\" built a huge empire long ago.", "answer": "Who is Alexander the Great?", "dd": false}
+        ]},
+        {"name": "HOLIDAYS & CULTURES", "clues": [
+          {"value": 400, "clue": "People in China celebrate their new year with dragon dances and this color of envelopes.", "answer": "What is red?", "dd": false},
+          {"value": 800, "clue": "In India, this festival of lights is celebrated with candles and lamps.", "answer": "What is Diwali?", "dd": false},
+          {"value": 1200, "clue": "In Mexico, this festival is called Day of the ___, celebrating loved ones who have passed.", "answer": "What is the Day of the Dead?", "dd": false},
+          {"value": 1600, "clue": "In Japan, people wear this traditional robe-like clothing with a wide sash.", "answer": "What is a kimono?", "dd": false},
+          {"value": 2000, "clue": "In Scotland, men sometimes play this musical instrument that is a bag with pipes.", "answer": "What are bagpipes?", "dd": false}
+        ]},
+        {"name": "CAPITAL CITIES", "clues": [
+          {"value": 400, "clue": "This city on the Thames River is the capital of England.", "answer": "What is London?", "dd": false},
+          {"value": 800, "clue": "This city, home of the Eiffel Tower, is the capital of France.", "answer": "What is Paris?", "dd": false},
+          {"value": 1200, "clue": "Japan's capital is this city.", "answer": "What is Tokyo?", "dd": false},
+          {"value": 1600, "clue": "Egypt's capital, near the pyramids, is this city.", "answer": "What is Cairo?", "dd": false},
+          {"value": 2000, "clue": "Canada's capital is this city, not Toronto.", "answer": "What is Ottawa?", "dd": true}
+        ]},
+        {"name": "ANCIENT WORLD", "clues": [
+          {"value": 400, "clue": "The ancient Egyptians made mummies and wrote with picture symbols called these.", "answer": "What are hieroglyphics?", "dd": false},
+          {"value": 800, "clue": "The first Olympic Games were held long ago in this country.", "answer": "What is Greece?", "dd": false},
+          {"value": 1200, "clue": "The ancient Romans built long stone water channels called this.", "answer": "What are aqueducts?", "dd": false},
+          {"value": 1600, "clue": "This giant wooden animal was used by the Greeks to sneak into the city of Troy.", "answer": "What is the Trojan Horse?", "dd": false},
+          {"value": 2000, "clue": "This Egyptian queen, famous for her beauty, ruled long ago and was the last pharaoh of Egypt.", "answer": "Who is Cleopatra?", "dd": false}
+        ]}
+      ]
+    }
+  ]
+}

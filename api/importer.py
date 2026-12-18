@@ -254,7 +254,7 @@ def build_template(game: dict[str, Any] | None = None) -> bytes:
         cell.fill = PatternFill("solid", fgColor=blue)
         cell.alignment = Alignment(horizontal="center", vertical="center")
         cell.border = border
-        cell.comment = Comment(notes[cell.value], "Christmas Jeopardy")
+        cell.comment = Comment(notes[cell.value], "Jeopardy")
 
     def style_row(row: int, fill: str, first_of_category: bool) -> None:
         for col in range(1, 9):

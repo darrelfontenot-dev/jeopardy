@@ -1,0 +1,103 @@
+{
+  "id": "world-history-1",
+  "title": "World History 1",
+  "final": {"category": "WORLD CAPITALS", "clue": "Brazil moved its capital from Rio de Janeiro to this planned city in 1960.", "answer": "What is Brasília?"},
+  "rounds": [
+    {
+      "key": "1",
+      "name": "Jeopardy",
+      "categories": [
+        {"name": "ANCIENT CIVILIZATIONS", "clues": [
+          {"value": 200, "clue": "The Great Pyramid at Giza was built as a tomb for a pharaoh of this ancient land.", "answer": "What is Egypt?", "dd": false},
+          {"value": 400, "clue": "Athens is the birthplace of this form of government, meaning \"rule by the people.\"", "answer": "What is democracy?", "dd": false},
+          {"value": 600, "clue": "This empire's legions built roads across Europe, and its capital sat on seven hills.", "answer": "What is the Roman Empire?", "dd": false},
+          {"value": 800, "clue": "The Sumerians of this region between the Tigris and Euphrates invented cuneiform writing.", "answer": "What is Mesopotamia?", "dd": false},
+          {"value": 1000, "clue": "The Inca built the mountaintop city of Machu Picchu in this present-day country.", "answer": "What is Peru?", "dd": false}
+        ]},
+        {"name": "WORLD GEOGRAPHY", "clues": [
+          {"value": 200, "clue": "This is the longest river in Africa, flowing north through Egypt.", "answer": "What is the Nile?", "dd": false},
+          {"value": 400, "clue": "Mount Everest lies on the border of Nepal and this country's Tibet region.", "answer": "What is China?", "dd": false},
+          {"value": 600, "clue": "This is the largest country in the world by area.", "answer": "What is Russia?", "dd": false},
+          {"value": 800, "clue": "This strait, only about 8 miles wide at its narrowest, separates Spain from Morocco.", "answer": "What is the Strait of Gibraltar?", "dd": true},
+          {"value": 1000, "clue": "Lake Baikal, the world's deepest lake, is in this region of Russia.", "answer": "What is Siberia?", "dd": false}
+        ]},
+        {"name": "EUROPEAN HISTORY", "clues": [
+          {"value": 200, "clue": "In 1066, William the Conqueror invaded England from this region of France.", "answer": "What is Normandy?", "dd": false},
+          {"value": 400, "clue": "The storming of the Bastille in 1789 kicked off this revolution.", "answer": "What is the French Revolution?", "dd": false},
+          {"value": 600, "clue": "This Corsican-born emperor was defeated at Waterloo in 1815.", "answer": "Who is Napoleon Bonaparte?", "dd": false},
+          {"value": 800, "clue": "This Tudor king broke with the Catholic Church to marry Anne Boleyn.", "answer": "Who is Henry VIII?", "dd": false},
+          {"value": 1000, "clue": "The 1648 Peace of Westphalia ended this 1618-1648 religious conflict centered in Germany.", "answer": "What is the Thirty Years' War?", "dd": false}
+        ]},
+        {"name": "WORLD WAR II", "clues": [
+          {"value": 200, "clue": "World War II in Europe began in 1939 when Germany invaded this country.", "answer": "What is Poland?", "dd": false},
+          {"value": 400, "clue": "D-Day, June 6, 1944, saw Allied troops land on the beaches of this region of France.", "answer": "What is Normandy?", "dd": false},
+          {"value": 600, "clue": "This British Prime Minister led the UK through most of the war.", "answer": "Who is Winston Churchill?", "dd": false},
+          {"value": 800, "clue": "Germany's 1941 invasion of the Soviet Union was code-named Operation this.", "answer": "What is Barbarossa?", "dd": false},
+          {"value": 1000, "clue": "The 1945 conference at this Crimean resort city brought together Roosevelt, Churchill and Stalin.", "answer": "What is Yalta?", "dd": false}
+        ]},
+        {"name": "ASIA & THE PACIFIC", "clues": [
+          {"value": 200, "clue": "Tokyo is the capital of this island nation.", "answer": "What is Japan?", "dd": false},
+          {"value": 400, "clue": "This Himalayan nation, once ruled by a king, is home to eight of the world's ten tallest peaks.", "answer": "What is Nepal?", "dd": false},
+          {"value": 600, "clue": "This Indian leader known for nonviolent resistance led the movement for independence from Britain.", "answer": "Who is Mahatma Gandhi?", "dd": false},
+          {"value": 800, "clue": "Britain returned this territory to China in 1997.", "answer": "What is Hong Kong?", "dd": false},
+          {"value": 1000, "clue": "The Mongol ruler who founded the Yuan dynasty in China was this grandson of Genghis Khan.", "answer": "Who is Kublai Khan?", "dd": false}
+        ]},
+        {"name": "EXPLORERS", "clues": [
+          {"value": 200, "clue": "In 1492 this explorer sailed for Spain and landed in the Caribbean.", "answer": "Who is Christopher Columbus?", "dd": false},
+          {"value": 400, "clue": "This Portuguese explorer's expedition was the first to circumnavigate the globe, though he died en route.", "answer": "Who is Ferdinand Magellan?", "dd": false},
+          {"value": 600, "clue": "In 1911 this Norwegian explorer was the first to reach the South Pole.", "answer": "Who is Roald Amundsen?", "dd": false},
+          {"value": 800, "clue": "This Venetian merchant's travels to China were recounted in a book about his journeys.", "answer": "Who is Marco Polo?", "dd": false},
+          {"value": 1000, "clue": "This Portuguese navigator was the first European to sail to India by sea, in 1498.", "answer": "Who is Vasco da Gama?", "dd": false}
+        ]}
+      ]
+    },
+    {
+      "key": "2",
+      "name": "Double Jeopardy",
+      "categories": [
+        {"name": "MEDIEVAL WORLD", "clues": [
+          {"value": 400, "clue": "In 1215 King John of England sealed this document limiting royal power.", "answer": "What is the Magna Carta?", "dd": false},
+          {"value": 800, "clue": "The bubonic plague of the 1340s is known by this two-word name.", "answer": "What is the Black Death?", "dd": false},
+          {"value": 1200, "clue": "This French peasant girl led armies against the English and was burned at the stake in 1431.", "answer": "Who is Joan of Arc?", "dd": false},
+          {"value": 1600, "clue": "Medieval Europeans launched these religious wars, beginning in 1096, to capture Jerusalem.", "answer": "What are the Crusades?", "dd": true},
+          {"value": 2000, "clue": "In 1453 the Ottoman Turks captured this city, ending the Byzantine Empire.", "answer": "What is Constantinople?", "dd": false}
+        ]},
+        {"name": "AFRICA", "clues": [
+          {"value": 400, "clue": "This country at Africa's southern tip ended apartheid in the 1990s.", "answer": "What is South Africa?", "dd": false},
+          {"value": 800, "clue": "Africa's highest peak, Mount Kilimanjaro, is in this country.", "answer": "What is Tanzania?", "dd": false},
+          {"value": 1200, "clue": "The Sahara Desert is bordered on the south by this semi-arid region whose name is Arabic for \"coast.\"", "answer": "What is the Sahel?", "dd": false},
+          {"value": 1600, "clue": "In 1957 this West African nation, formerly the Gold Coast, became the first sub-Saharan colony to gain independence.", "answer": "What is Ghana?", "dd": false},
+          {"value": 2000, "clue": "This 14th-century king of Mali made a famous pilgrimage to Mecca and was possibly the richest person in history.", "answer": "Who is Mansa Musa?", "dd": false}
+        ]},
+        {"name": "REVOLUTIONS & LEADERS", "clues": [
+          {"value": 400, "clue": "Vladimir Lenin led this 1917 revolution in Russia.", "answer": "What is the Bolshevik (or October) Revolution?", "dd": false},
+          {"value": 800, "clue": "This Chinese leader founded the People's Republic of China in 1949.", "answer": "Who is Mao Zedong?", "dd": false},
+          {"value": 1200, "clue": "This Venezuelan-born liberator helped free Colombia, Venezuela, Ecuador, Peru and Bolivia from Spain.", "answer": "Who is Simón Bolívar?", "dd": false},
+          {"value": 1600, "clue": "This Cuban revolutionary took power in 1959 after overthrowing Fulgencio Batista.", "answer": "Who is Fidel Castro?", "dd": false},
+          {"value": 2000, "clue": "The last Tsar of Russia, executed in 1918, bore this name.", "answer": "Who is Nicholas II?", "dd": false}
+        ]},
+        {"name": "THE COLD WAR", "clues": [
+          {"value": 400, "clue": "The wall dividing this city fell in November 1989.", "answer": "What is Berlin?", "dd": false},
+          {"value": 800, "clue": "In 1957 the Soviet Union launched this first artificial satellite.", "answer": "What is Sputnik?", "dd": false},
+          {"value": 1200, "clue": "The 1962 crisis over Soviet missiles in this country brought the world close to nuclear war.", "answer": "What is Cuba?", "dd": false},
+          {"value": 1600, "clue": "This Soviet leader introduced the reforms of glasnost and perestroika.", "answer": "Who is Mikhail Gorbachev?", "dd": false},
+          {"value": 2000, "clue": "The Soviet Union dissolved in this year.", "answer": "What is 1991?", "dd": false}
+        ]},
+        {"name": "LANDMARKS", "clues": [
+          {"value": 400, "clue": "The Taj Mahal in India was built by Shah Jahan as a tomb for this wife.", "answer": "Who is Mumtaz Mahal?", "dd": false},
+          {"value": 800, "clue": "This Cambodian temple complex is the largest religious monument in the world.", "answer": "What is Angkor Wat?", "dd": false},
+          {"value": 1200, "clue": "The ancient Greek temple of the goddess Athena stands atop this Athens hill.", "answer": "What is the Acropolis?", "dd": false},
+          {"value": 1600, "clue": "This ancient rose-red city, carved into rock, is in Jordan.", "answer": "What is Petra?", "dd": false},
+          {"value": 2000, "clue": "The mysterious Easter Island statues are called these.", "answer": "What are moai?", "dd": true}
+        ]},
+        {"name": "ISLANDS & NATIONS", "clues": [
+          {"value": 400, "clue": "This island nation, once a British colony, is the birthplace of Bob Marley.", "answer": "What is Jamaica?", "dd": false},
+          {"value": 800, "clue": "This large island nation off southeast Africa is famous for its lemurs.", "answer": "What is Madagascar?", "dd": false},
+          {"value": 1200, "clue": "The Republic of Ireland's capital is this city on the River Liffey.", "answer": "What is Dublin?", "dd": false},
+          {"value": 1600, "clue": "This Mediterranean island, ruled at times by Arabs and Normans, is the largest in the sea.", "answer": "What is Sicily?", "dd": false},
+          {"value": 2000, "clue": "This Southeast Asian archipelago nation, with Jakarta as capital, has the world's largest Muslim population.", "answer": "What is Indonesia?", "dd": false}
+        ]}
+      ]
+    }
+  ]
+}

@@ -18,7 +18,7 @@
     ['screen-setup', 'screen-admin', 'screen-game', 'screen-host'].forEach(function (id) { $(id).hidden = true; });
     root = $('screen-player');
     root.hidden = false;
-    document.title = 'Buzzer - Christmas Jeopardy';
+    document.title = 'Buzzer - Jeopardy';
     root.addEventListener('click', onClick);
     root.addEventListener('pointerdown', onPress);
     root.addEventListener('submit', function (e) {
@@ -48,7 +48,7 @@
   /* ------------------------------------------------------------------ joining */
 
   function renderJoin(code, name) {
-    root.innerHTML = '<div class="pl-shell"><div class="pl-brand"><img src="/static/img/logo-light.svg" alt="" class="pl-logo"><span>CHRISTMAS JEOPARDY</span></div>' +
+    root.innerHTML = '<div class="pl-shell"><div class="pl-brand"><img src="/static/img/logo-light.svg" alt="" class="pl-logo"><span>JEOPARDY</span></div>' +
       '<form id="pl-join" class="pl-card" autocomplete="off"><h1>Join a Game</h1>' +
       '<label for="pl-code">Game Code</label><input id="pl-code" class="pl-input pl-code" maxlength="4" value="' + esc(code) + '" placeholder="ABCD" autocapitalize="characters" spellcheck="false">' +
       '<label for="pl-name">Your Name</label><input id="pl-name" class="pl-input" maxlength="20" value="' + esc(name) + '" placeholder="Name on your podium">' +
@@ -130,7 +130,7 @@
 
   function openPad() {
     padOpen = true;
-    root.innerHTML = '<div class="pl-shell"><div class="pl-brand"><img src="/static/img/logo-light.svg" alt="" class="pl-logo"><span>CHRISTMAS JEOPARDY</span></div>' +
+    root.innerHTML = '<div class="pl-shell"><div class="pl-brand"><img src="/static/img/logo-light.svg" alt="" class="pl-logo"><span>JEOPARDY</span></div>' +
       '<div class="pl-card"><h1>Write Your Name</h1><p class="pl-note pl-left">This is what appears on your podium on the big screen.</p>' + padHtml() +
       '<button class="pl-btn" type="button" data-pl="pad-save">Save</button>' +
       '<div class="pl-padrow"><button type="button" class="pl-link" data-pl="pad-cancel">Cancel</button>' +

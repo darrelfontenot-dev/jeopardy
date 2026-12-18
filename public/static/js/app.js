@@ -39,7 +39,7 @@
     $('screen-game').hidden = true;
     document.body.classList.add('ui');
     document.body.classList.remove('in-game');
-    document.title = 'Christmas Jeopardy';
+    document.title = 'Jeopardy';
     if (name === 'setup') {
       prefs = FJ.loadPrefs();
       opts = optsFromPrefs(prefs);
@@ -338,6 +338,7 @@
     });
     $('btn-reload-games').onclick = function () { loadGames(true); };
     $('btn-start').onclick = startGame;
+    $('btn-tour').onclick = function () { global.FJTour.start(); };
     document.querySelectorAll('[data-nav]').forEach(function (b) {
       b.addEventListener('click', function () {
         if (b.dataset.nav === 'admin' && !me.isAdmin) unlockAdmin(); else showScreen(b.dataset.nav);
@@ -390,7 +391,9 @@
 
   /* Uploading to an existing set replaces it (built-in sets too: the upload then takes over until it is reset); "New Question Set" reveals a name box. */
   var NEW_SET = '__new__';
-  var BUILTIN_IDS = ['christmas-kids', 'christmas-1', 'christmas-2', 'general-knowledge-kids', 'general-knowledge-1', 'general-knowledge-2'];
+  var BUILTIN_IDS = ['christmas-kids', 'christmas-1', 'christmas-2', 'general-knowledge-kids', 'general-knowledge-1', 'general-knowledge-2',
+    'movies-tv-kids', 'movies-tv-1', 'movies-tv-2', 'music-kids', 'music-1', 'music-2',
+    'science-nature-kids', 'science-nature-1', 'science-nature-2', 'world-history-kids', 'world-history-1', 'world-history-2'];
 
   function renderSetPicker() {
     var sel = $('up-set'), cur = sel.value;
@@ -561,7 +564,7 @@
       $('who').textContent = '';
       $('who2').textContent = '';
     });
-    loadGames(false);
+    loadGames(false).then(function () { global.FJTour.maybeAutoStart(); });
   }
 
   document.addEventListener('DOMContentLoaded', boot);

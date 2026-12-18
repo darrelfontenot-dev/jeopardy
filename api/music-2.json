@@ -1,0 +1,143 @@
+{
+  "id": "music-2",
+  "title": "Music 2",
+  "final": {
+    "category": "AMERICAN COMPOSERS",
+    "clue": "This New Yorker premiered \"Rhapsody in Blue\" in 1924 and later wrote the opera \"Porgy and Bess.\"",
+    "answer": "Who is George Gershwin?"
+  },
+  "rounds": [
+    {
+      "key": "1",
+      "name": "Jeopardy",
+      "categories": [
+        {
+          "name": "JAZZ GREATS",
+          "clues": [
+            { "value": 200, "clue": "This New Orleans trumpeter, nicknamed \"Satchmo,\" sang \"What a Wonderful World.\"", "answer": "Who is Louis Armstrong?", "dd": false },
+            { "value": 400, "clue": "Dave Brubeck's \"Take Five\" gets its name from this unusual time signature.", "answer": "What is 5/4?", "dd": false },
+            { "value": 600, "clue": "This saxophonist recorded the 1965 album \"A Love Supreme.\"", "answer": "Who is John Coltrane?", "dd": false },
+            { "value": 800, "clue": "Ella Fitzgerald was known by this title as a \"First Lady\" of a type of music.", "answer": "What is the \"First Lady of Song\"?", "dd": false },
+            { "value": 1000, "clue": "Alto saxophonist Charlie Parker, nicknamed \"Bird,\" was a pioneer of this fast, complex jazz style of the 1940s.", "answer": "What is bebop?", "dd": false }
+          ]
+        },
+        {
+          "name": "OPERA",
+          "clues": [
+            { "value": 200, "clue": "Placido Domingo and José Carreras joined this Italian in \"The Three Tenors.\"", "answer": "Who is Luciano Pavarotti?", "dd": false },
+            { "value": 400, "clue": "Verdi's opera \"Aida\" is set in this ancient country.", "answer": "What is Egypt?", "dd": false },
+            { "value": 600, "clue": "This French composer wrote \"Carmen,\" with its \"Habanera\" and \"Toreador Song.\"", "answer": "Who is Bizet?", "dd": false },
+            { "value": 800, "clue": "Wagner's \"Ring\" cycle consists of this many operas.", "answer": "What is four?", "dd": false },
+            { "value": 1000, "clue": "This famous Milan opera house opened in 1778.", "answer": "What is La Scala?", "dd": false }
+          ]
+        },
+        {
+          "name": "COLORFUL SONG TITLES",
+          "clues": [
+            { "value": 200, "clue": "\"Purple Haze\" was a 1967 hit for this guitarist.", "answer": "Who is Jimi Hendrix?", "dd": false },
+            { "value": 400, "clue": "Chris Martin's band recorded \"Yellow\" in 2000.", "answer": "What is Coldplay?", "dd": false },
+            { "value": 600, "clue": "\"Paint It Black\" opens with this instrument played by Brian Jones, from India.", "answer": "What is the sitar?", "dd": false },
+            { "value": 800, "clue": "This British band, formed from the remnants of Joy Division, recorded \"Blue Monday.\"", "answer": "What is New Order?", "dd": true },
+            { "value": 1000, "clue": "This British band's 1967 hit \"A Whiter Shade of Pale\" borrows from Bach.", "answer": "What is Procol Harum?", "dd": false }
+          ]
+        },
+        {
+          "name": "SOUL AND MOTOWN",
+          "clues": [
+            { "value": 200, "clue": "This man founded Motown Records in Detroit in 1959.", "answer": "Who is Berry Gordy?", "dd": false },
+            { "value": 400, "clue": "Marvin Gaye's 1971 album asks \"What's Going\" this.", "answer": "What is \"On\"?", "dd": false },
+            { "value": 600, "clue": "This blind singer signed with Motown at age 11 as \"Little\" this performer.", "answer": "Who is Stevie Wonder?", "dd": false },
+            { "value": 800, "clue": "Aretha Franklin's \"Respect\" was originally written and recorded by this soul singer.", "answer": "Who is Otis Redding?", "dd": false },
+            { "value": 1000, "clue": "This Memphis label, Motown's Southern rival, was home to Otis Redding and Booker T. & the M.G.'s.", "answer": "What is Stax?", "dd": false }
+          ]
+        },
+        {
+          "name": "THE 1980s",
+          "clues": [
+            { "value": 200, "clue": "Madonna's 1984 hit was \"Like a\" this.", "answer": "What is \"Virgin\"?", "dd": false },
+            { "value": 400, "clue": "In 1981 MTV launched by playing this song by The Buggles first.", "answer": "What is \"Video Killed the Radio Star\"?", "dd": false },
+            { "value": 600, "clue": "Bon Jovi sang \"Livin' on a Prayer\" about Tommy and Gina; the band comes from this state.", "answer": "What is New Jersey?", "dd": false },
+            { "value": 800, "clue": "The 1985 Live Aid concerts were held in London and this U.S. city.", "answer": "What is Philadelphia?", "dd": false },
+            { "value": 1000, "clue": "Sting was the frontman of this trio that sang \"Every Breath You Take.\"", "answer": "What is The Police?", "dd": false }
+          ]
+        },
+        {
+          "name": "INSTRUMENT FACTS",
+          "clues": [
+            { "value": 200, "clue": "A standard modern piano has this many keys.", "answer": "What is 88?", "dd": false },
+            { "value": 400, "clue": "A standard violin has this many strings.", "answer": "What is four?", "dd": false },
+            { "value": 600, "clue": "Antonio Stradivari made his famous violins in this Italian city.", "answer": "What is Cremona?", "dd": false },
+            { "value": 800, "clue": "This electronic instrument, invented by Leon Theremin, is played without touching it.", "answer": "What is the theremin?", "dd": false },
+            { "value": 1000, "clue": "Ravi Shankar taught this Beatle to play the sitar.", "answer": "Who is George Harrison?", "dd": false }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "2",
+      "name": "Double Jeopardy",
+      "categories": [
+        {
+          "name": "SYMPHONIC",
+          "clues": [
+            { "value": 400, "clue": "Bach, Beethoven and this composer of four symphonies are the \"Three B's.\"", "answer": "Who is Brahms?", "dd": false },
+            { "value": 800, "clue": "Schubert's Symphony No. 8 is known by this nickname because he left it with two movements.", "answer": "What is the \"Unfinished\" Symphony?", "dd": false },
+            { "value": 1200, "clue": "This Czech composer wrote the \"New World\" Symphony while living in the United States.", "answer": "Who is Dvořák?", "dd": false },
+            { "value": 1600, "clue": "Handel's \"Messiah,\" with its \"Hallelujah\" chorus, premiered in 1742 in this Irish capital.", "answer": "What is Dublin?", "dd": true },
+            { "value": 2000, "clue": "Shostakovich's Symphony No. 7, written during a siege, is named for this Russian city.", "answer": "What is Leningrad (St. Petersburg)?", "dd": false }
+          ]
+        },
+        {
+          "name": "ROCK HISTORY",
+          "clues": [
+            { "value": 400, "clue": "The 1969 Woodstock festival was held in this U.S. state.", "answer": "What is New York?", "dd": false },
+            { "value": 800, "clue": "Jimi Hendrix famously played a distorted version of this song at Woodstock.", "answer": "What is \"The Star-Spangled Banner\"?", "dd": false },
+            { "value": 1200, "clue": "Chuck Berry wrote \"Johnny B. Goode\" about a boy from the country who plays this instrument.", "answer": "What is the guitar?", "dd": false },
+            { "value": 1600, "clue": "A 1959 plane crash killed Buddy Holly, Ritchie Valens and this \"Chantilly Lace\" singer.", "answer": "Who is The Big Bopper?", "dd": false },
+            { "value": 2000, "clue": "Ray Davies led this British band to fame with \"You Really Got Me\" in 1964.", "answer": "Who are The Kinks?", "dd": false }
+          ]
+        },
+        {
+          "name": "HIP-HOP",
+          "clues": [
+            { "value": 400, "clue": "Eminem's alter ego, who asks \"Will the real\" one \"please stand up,\" has this name.", "answer": "Who is Slim Shady?", "dd": false },
+            { "value": 800, "clue": "This former Fugees member won five Grammys, including Album of the Year, for her 1998 solo debut.", "answer": "Who is Lauryn Hill?", "dd": false },
+            { "value": 1200, "clue": "\"Straight Outta Compton\" was the 1988 debut album by this group with Ice Cube and Dr. Dre.", "answer": "What is N.W.A?", "dd": false },
+            { "value": 1600, "clue": "In 2018 this rapper became the first non-classical, non-jazz artist to win the Pulitzer Prize for Music, for \"DAMN.\"", "answer": "Who is Kendrick Lamar?", "dd": false },
+            { "value": 2000, "clue": "The Wu-Tang Clan hail from this New York City borough, which they nicknamed \"Shaolin.\"", "answer": "What is Staten Island?", "dd": false }
+          ]
+        },
+        {
+          "name": "MUSIC THEORY",
+          "clues": [
+            { "value": 400, "clue": "The key of C major has this many sharps or flats.", "answer": "What is none (zero)?", "dd": false },
+            { "value": 800, "clue": "The interval from C up to G is this.", "answer": "What is a fifth?", "dd": false },
+            { "value": 1200, "clue": "This is the lowest of the standard female voice types.", "answer": "What is contralto (alto)?", "dd": false },
+            { "value": 1600, "clue": "The notes C, E and G form this kind of triad.", "answer": "What is a C major triad?", "dd": false },
+            { "value": 2000, "clue": "Arnold Schoenberg developed this method of composition using all 12 pitches in a fixed order.", "answer": "What is the twelve-tone technique?", "dd": false }
+          ]
+        },
+        {
+          "name": "FILM AND TV MUSIC",
+          "clues": [
+            { "value": 400, "clue": "Pharrell Williams's hit \"Happy\" came from this animated sequel with Minions.", "answer": "What is Despicable Me 2?", "dd": false },
+            { "value": 800, "clue": "\"I'll Be There for You\" was the theme to this 1994 sitcom, sung by The Rembrandts.", "answer": "What is Friends?", "dd": false },
+            { "value": 1200, "clue": "Adele won an Oscar for this 2012 James Bond theme.", "answer": "What is \"Skyfall\"?", "dd": false },
+            { "value": 1600, "clue": "In 2003 this Eminem song from \"8 Mile\" became the first rap song to win the Best Original Song Oscar.", "answer": "What is \"Lose Yourself\"?", "dd": false },
+            { "value": 2000, "clue": "This Italian composer scored Sergio Leone's \"The Good, the Bad and the Ugly.\"", "answer": "Who is Ennio Morricone?", "dd": true }
+          ]
+        },
+        {
+          "name": "WORLD MUSIC",
+          "clues": [
+            { "value": 400, "clue": "The tango originated in the port of Buenos Aires in this country.", "answer": "What is Argentina?", "dd": false },
+            { "value": 800, "clue": "Bossa nova, as in \"The Girl from Ipanema,\" comes from this country.", "answer": "What is Brazil?", "dd": false },
+            { "value": 1200, "clue": "Bhangra, an energetic folk dance music, comes from this region of India and Pakistan.", "answer": "What is Punjab?", "dd": false },
+            { "value": 1600, "clue": "Fela Kuti pioneered Afrobeat in this West African country.", "answer": "What is Nigeria?", "dd": false },
+            { "value": 2000, "clue": "A gamelan is an ensemble of gongs and metallophones from Java and Bali in this country.", "answer": "What is Indonesia?", "dd": false }
+          ]
+        }
+      ]
+    }
+  ]
+}

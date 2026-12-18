@@ -1,0 +1,143 @@
+{
+  "id": "music-kids",
+  "title": "Music Kids",
+  "final": {
+    "category": "MUSIC",
+    "clue": "Do, re, mi, fa, sol, la, ti, do are the notes of this kind of musical \"ladder.\"",
+    "answer": "What is a scale?"
+  },
+  "rounds": [
+    {
+      "key": "1",
+      "name": "Jeopardy",
+      "categories": [
+        {
+          "name": "INSTRUMENTS",
+          "clues": [
+            { "value": 200, "clue": "You hit this with sticks to make a beat.", "answer": "What is a drum?", "dd": false },
+            { "value": 400, "clue": "This instrument has black and white keys.", "answer": "What is a piano?", "dd": false },
+            { "value": 600, "clue": "You strum the strings on this instrument, often at a campfire.", "answer": "What is a guitar?", "dd": false },
+            { "value": 800, "clue": "This small wooden string instrument is played with a bow and held under your chin.", "answer": "What is a violin?", "dd": false },
+            { "value": 1000, "clue": "This big, triangle-shaped instrument with many strings is often shown being played by angels.", "answer": "What is a harp?", "dd": false }
+          ]
+        },
+        {
+          "name": "NURSERY RHYMES",
+          "clues": [
+            { "value": 200, "clue": "Twinkle, twinkle, little this.", "answer": "What is a star?", "dd": false },
+            { "value": 400, "clue": "Old MacDonald had one of these, E-I-E-I-O.", "answer": "What is a farm?", "dd": false },
+            { "value": 600, "clue": "The wheels on this vehicle go round and round.", "answer": "What is the bus?", "dd": false },
+            { "value": 800, "clue": "Baa, baa, black sheep, have you any this?", "answer": "What is wool?", "dd": false },
+            { "value": 1000, "clue": "Humpty Dumpty sat on this and had a great fall.", "answer": "What is a wall?", "dd": false }
+          ]
+        },
+        {
+          "name": "SINGING AND SOUNDS",
+          "clues": [
+            { "value": 200, "clue": "You use this to sing; it comes out of your mouth.", "answer": "What is your voice?", "dd": false },
+            { "value": 400, "clue": "A group of people who sing together is called this.", "answer": "What is a choir?", "dd": false },
+            { "value": 600, "clue": "Loud is one way to sing; this word is the opposite, meaning quiet.", "answer": "What is soft?", "dd": false },
+            { "value": 800, "clue": "This steady, repeating pulse is what you clap along to in a song.", "answer": "What is the beat?", "dd": true },
+            { "value": 1000, "clue": "The person who waves a baton to lead an orchestra is called this.", "answer": "Who is the conductor?", "dd": false }
+          ]
+        },
+        {
+          "name": "DISNEY SONGS",
+          "clues": [
+            { "value": 200, "clue": "In Frozen, Elsa sings \"Let It\" this.", "answer": "What is \"Go\"?", "dd": false },
+            { "value": 400, "clue": "In The Lion King, Timon and Pumbaa sing that \"Hakuna Matata\" means \"no\" these.", "answer": "What are worries?", "dd": false },
+            { "value": 600, "clue": "This red-haired mermaid sings \"Part of Your World.\"", "answer": "Who is Ariel?", "dd": false },
+            { "value": 800, "clue": "In Aladdin, Aladdin sings about a magic one of these, a \"whole new world\" ride.", "answer": "What is a carpet?", "dd": false },
+            { "value": 1000, "clue": "In Mary Poppins, \"A Spoonful of\" this helps the medicine go down.", "answer": "What is sugar?", "dd": false }
+          ]
+        },
+        {
+          "name": "ANIMAL SONGS",
+          "clues": [
+            { "value": 200, "clue": "In this song, Baby, Mommy and Daddy all go doo doo doo doo doo doo.", "answer": "What is \"Baby Shark\"?", "dd": false },
+            { "value": 400, "clue": "The itsy bitsy one of these creatures climbed up the waterspout.", "answer": "What is a spider?", "dd": false },
+            { "value": 600, "clue": "In a song, five little ones of these animals jumped on the bed.", "answer": "What are monkeys?", "dd": false },
+            { "value": 800, "clue": "In \"Five Little Ducks,\" Mother Duck says this sound to call them back.", "answer": "What is \"Quack\"?", "dd": false },
+            { "value": 1000, "clue": "In \"Row, Row, Row Your Boat,\" you row gently down this.", "answer": "What is the stream?", "dd": false }
+          ]
+        },
+        {
+          "name": "FAMOUS MUSIC",
+          "clues": [
+            { "value": 200, "clue": "You sing this song to someone when they blow out candles on a cake.", "answer": "What is \"Happy Birthday\"?", "dd": false },
+            { "value": 400, "clue": "The \"Star-Spangled Banner\" is the national anthem of this country.", "answer": "What is the United States?", "dd": false },
+            { "value": 600, "clue": "The Beatles were a famous band from this country where London is.", "answer": "What is England (or the United Kingdom)?", "dd": false },
+            { "value": 800, "clue": "This pop star's first name is Taylor and her last name is Swift.", "answer": "Who is Taylor Swift?", "dd": false },
+            { "value": 1000, "clue": "This composer wrote the famous \"Ode to Joy\" and the Fifth Symphony that goes da-da-da-DUM.", "answer": "Who is Beethoven?", "dd": false }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "2",
+      "name": "Double Jeopardy",
+      "categories": [
+        {
+          "name": "BAND INSTRUMENTS",
+          "clues": [
+            { "value": 400, "clue": "You shake this round, jingly instrument with metal discs around the edge.", "answer": "What is a tambourine?", "dd": false },
+            { "value": 800, "clue": "This simple instrument, often the first kids play in school, has holes you cover with your fingers.", "answer": "What is a recorder?", "dd": false },
+            { "value": 1200, "clue": "This shiny brass instrument has three buttons called valves and plays high, bright notes.", "answer": "What is a trumpet?", "dd": false },
+            { "value": 1600, "clue": "This brass instrument has a long, U-shaped slide that moves in and out.", "answer": "What is a trombone?", "dd": true },
+            { "value": 2000, "clue": "This is the largest string instrument in an orchestra, so big the player stands or sits on a tall stool next to it.", "answer": "What is a double bass?", "dd": false }
+          ]
+        },
+        {
+          "name": "FINISH THE SONG",
+          "clues": [
+            { "value": 400, "clue": "If you're happy and you know it, clap your these.", "answer": "What are hands?", "dd": false },
+            { "value": 800, "clue": "Mary had a little this, its fleece was white as snow.", "answer": "What is a lamb?", "dd": false },
+            { "value": 1200, "clue": "\"Take Me Out to the Ball Game\" is sung during this sport.", "answer": "What is baseball?", "dd": false },
+            { "value": 1600, "clue": "\"Row, row, row your boat, gently down the stream. Merrily, merrily, life is but a\" this.", "answer": "What is a dream?", "dd": false },
+            { "value": 2000, "clue": "\"Somewhere over the rainbow, way up high\" is sung by Dorothy in this movie.", "answer": "What is The Wizard of Oz?", "dd": false }
+          ]
+        },
+        {
+          "name": "MOVIE MUSIC",
+          "clues": [
+            { "value": 400, "clue": "In Toy Story, Woody sings \"You've Got a Friend in\" this.", "answer": "What is me?", "dd": false },
+            { "value": 800, "clue": "In Encanto, the family sings \"We Don't Talk About\" this man.", "answer": "Who is Bruno?", "dd": false },
+            { "value": 1200, "clue": "In Moana, this demigod with a big hook sings \"You're Welcome.\"", "answer": "Who is Maui?", "dd": false },
+            { "value": 1600, "clue": "In The Jungle Book, Baloo the bear sings about the \"Bare\" these.", "answer": "What are necessities?", "dd": false },
+            { "value": 2000, "clue": "In The Sound of Music, Maria sings that the hills are alive with the sound of this.", "answer": "What is music?", "dd": false }
+          ]
+        },
+        {
+          "name": "MUSIC WORDS",
+          "clues": [
+            { "value": 400, "clue": "When two people sing together, it's called this; when only one sings, it's a solo.", "answer": "What is a duet?", "dd": false },
+            { "value": 800, "clue": "A band that marches in a parade often plays this kind of loud, steady music.", "answer": "What is a march?", "dd": false },
+            { "value": 1200, "clue": "A large group of musicians who play many instruments together is called this.", "answer": "What is an orchestra?", "dd": false },
+            { "value": 1600, "clue": "This Italian music word means to play very loudly.", "answer": "What is forte?", "dd": false },
+            { "value": 2000, "clue": "The five lines that written notes sit on are called this.", "answer": "What is a staff?", "dd": false }
+          ]
+        },
+        {
+          "name": "AROUND THE WORLD",
+          "clues": [
+            { "value": 400, "clue": "Bagpipes are a famous instrument of this country that is part of the United Kingdom and has kilts.", "answer": "What is Scotland?", "dd": false },
+            { "value": 800, "clue": "Mariachi bands, with trumpets, violins and guitars, come from this country just south of the U.S.", "answer": "What is Mexico?", "dd": false },
+            { "value": 1200, "clue": "Yodeling is a style of singing famous in the Alps of this country known for chocolate and cuckoo clocks.", "answer": "What is Switzerland?", "dd": false },
+            { "value": 1600, "clue": "Samba music and Carnival parades are famous in this large South American country.", "answer": "What is Brazil?", "dd": false },
+            { "value": 2000, "clue": "The didgeridoo, a long wooden horn, comes from the Aboriginal people of this country and continent.", "answer": "What is Australia?", "dd": true }
+          ]
+        },
+        {
+          "name": "POP STARS",
+          "clues": [
+            { "value": 400, "clue": "She sings \"Shake It Off\" and is known for her \"Eras Tour.\"", "answer": "Who is Taylor Swift?", "dd": false },
+            { "value": 800, "clue": "This British boy band with Harry Styles sang \"What Makes You Beautiful.\"", "answer": "What is One Direction?", "dd": false },
+            { "value": 1200, "clue": "This seven-member Korean group sang \"Dynamite\" and \"Butter.\"", "answer": "What is BTS?", "dd": false },
+            { "value": 1600, "clue": "This singer's hits include \"Uptown Funk\" and \"Just the Way You Are.\"", "answer": "Who is Bruno Mars?", "dd": false },
+            { "value": 2000, "clue": "This \"King of Pop\" was famous for the moonwalk and the song \"Thriller.\"", "answer": "Who is Michael Jackson?", "dd": false }
+          ]
+        }
+      ]
+    }
+  ]
+}

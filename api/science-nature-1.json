@@ -1,0 +1,143 @@
+{
+  "id": "science-nature-1",
+  "title": "Science Nature 1",
+  "final": {
+    "category": "THE PERIODIC TABLE",
+    "clue": "This element with atomic number 79 has the chemical symbol Au.",
+    "answer": "What is gold?"
+  },
+  "rounds": [
+    {
+      "key": "1",
+      "name": "Jeopardy",
+      "categories": [
+        {
+          "name": "THE HUMAN BODY",
+          "clues": [
+            { "value": 200, "clue": "The adult human body has this many bones, give or take.", "answer": "What is 206?", "dd": false },
+            { "value": 400, "clue": "This largest organ of the body covers you from head to toe.", "answer": "What is the skin?", "dd": false },
+            { "value": 600, "clue": "Red blood cells carry oxygen using this iron-rich protein.", "answer": "What is hemoglobin?", "dd": false },
+            { "value": 800, "clue": "The pancreas produces this hormone that regulates blood sugar.", "answer": "What is insulin?", "dd": false },
+            { "value": 1000, "clue": "The smallest bones in the body, the hammer, anvil and stirrup, are found in this organ.", "answer": "What is the ear?", "dd": false }
+          ]
+        },
+        {
+          "name": "PLANETS & SPACE",
+          "clues": [
+            { "value": 200, "clue": "This is the largest planet in our solar system.", "answer": "What is Jupiter?", "dd": false },
+            { "value": 400, "clue": "In 1969 Neil Armstrong became the first person to walk on this.", "answer": "What is the Moon?", "dd": false },
+            { "value": 600, "clue": "This planet is the hottest in the solar system, even though Mercury is closer to the Sun.", "answer": "What is Venus?", "dd": false },
+            { "value": 800, "clue": "Our galaxy is called this, a name from the Latin for a band of milk.", "answer": "What is the Milky Way?", "dd": false },
+            { "value": 1000, "clue": "Pluto was reclassified in 2006 as one of these, a smaller world not a full planet.", "answer": "What is a dwarf planet?", "dd": false }
+          ]
+        },
+        {
+          "name": "ANIMAL KINGDOM",
+          "clues": [
+            { "value": 200, "clue": "This is the fastest land animal, reaching about 70 mph.", "answer": "What is a cheetah?", "dd": false },
+            { "value": 400, "clue": "A group of lions is called this.", "answer": "What is a pride?", "dd": false },
+            { "value": 600, "clue": "Koalas eat almost nothing but the leaves of this tree.", "answer": "What is eucalyptus?", "dd": false },
+            { "value": 800, "clue": "This is the only mammal capable of true flight.", "answer": "What is a bat?", "dd": true },
+            { "value": 1000, "clue": "Frogs, toads and salamanders belong to this class of animals that live both in water and on land.", "answer": "What are amphibians?", "dd": false }
+          ]
+        },
+        {
+          "name": "CHEMISTRY",
+          "clues": [
+            { "value": 200, "clue": "The chemical formula for water is this.", "answer": "What is H2O?", "dd": false },
+            { "value": 400, "clue": "This gas makes up about 78% of Earth's atmosphere.", "answer": "What is nitrogen?", "dd": false },
+            { "value": 600, "clue": "On the pH scale, a value of 7 is this, neither acidic nor basic.", "answer": "What is neutral?", "dd": false },
+            { "value": 800, "clue": "Table salt is a compound of sodium and this element.", "answer": "What is chlorine?", "dd": false },
+            { "value": 1000, "clue": "This is the lightest element, with atomic number 1.", "answer": "What is hydrogen?", "dd": false }
+          ]
+        },
+        {
+          "name": "PLANTS & TREES",
+          "clues": [
+            { "value": 200, "clue": "Plants make food from sunlight in this process.", "answer": "What is photosynthesis?", "dd": false },
+            { "value": 400, "clue": "This green pigment in leaves absorbs sunlight.", "answer": "What is chlorophyll?", "dd": false },
+            { "value": 600, "clue": "The tallest trees in the world, found in California, are these coastal giants, Sequoia sempervirens.", "answer": "What are redwoods?", "dd": false },
+            { "value": 800, "clue": "Plants take in this gas from the air to perform photosynthesis.", "answer": "What is carbon dioxide?", "dd": false },
+            { "value": 1000, "clue": "The Venus flytrap gets extra nutrients by catching and digesting these.", "answer": "What are insects?", "dd": false }
+          ]
+        },
+        {
+          "name": "EARTH SCIENCE",
+          "clues": [
+            { "value": 200, "clue": "The Mohs scale ranks the hardness of these natural solids, with talc softest and diamond hardest.", "answer": "What are minerals?", "dd": false },
+            { "value": 400, "clue": "The Richter scale measures the strength of these.", "answer": "What are earthquakes?", "dd": false },
+            { "value": 600, "clue": "Rock formed from cooled lava or magma is called this type.", "answer": "What is igneous?", "dd": false },
+            { "value": 800, "clue": "Earth's outer layer, on which we live, is called this.", "answer": "What is the crust?", "dd": false },
+            { "value": 1000, "clue": "The supercontinent that existed about 300 million years ago was called this.", "answer": "What is Pangaea?", "dd": false }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "2",
+      "name": "Double Jeopardy",
+      "categories": [
+        {
+          "name": "OCEANS & SEA LIFE",
+          "clues": [
+            { "value": 400, "clue": "This is the largest ocean on Earth.", "answer": "What is the Pacific Ocean?", "dd": false },
+            { "value": 800, "clue": "This marine mammal has a spiral tusk and is nicknamed the \"unicorn of the sea.\"", "answer": "What is a narwhal?", "dd": false },
+            { "value": 1200, "clue": "The Great Barrier Reef lies off the coast of this country.", "answer": "What is Australia?", "dd": false },
+            { "value": 1600, "clue": "This is the largest animal ever known to have lived.", "answer": "What is the blue whale?", "dd": true },
+            { "value": 2000, "clue": "The Mariana Trench, the deepest known part of the ocean, lies near this U.S. territory island, Guam, in the western Pacific; its deepest point is named for this \"Deep.\"", "answer": "What is the Challenger Deep?", "dd": false }
+          ]
+        },
+        {
+          "name": "FAMOUS SCIENTISTS",
+          "clues": [
+            { "value": 400, "clue": "This scientist published On the Origin of Species in 1859.", "answer": "Who is Charles Darwin?", "dd": false },
+            { "value": 800, "clue": "This Polish-born scientist won Nobel Prizes in both Physics and Chemistry.", "answer": "Who is Marie Curie?", "dd": false },
+            { "value": 1200, "clue": "This Italian astronomer used a telescope to discover Jupiter's four largest moons.", "answer": "Who is Galileo?", "dd": false },
+            { "value": 1600, "clue": "This British scientist discovered penicillin in 1928.", "answer": "Who is Alexander Fleming?", "dd": false },
+            { "value": 2000, "clue": "This Russian chemist created the first widely recognized periodic table in 1869.", "answer": "Who is Dmitri Mendeleev?", "dd": false }
+          ]
+        },
+        {
+          "name": "WEATHER & CLIMATE",
+          "clues": [
+            { "value": 400, "clue": "A funnel-shaped rotating column of air touching the ground is called this.", "answer": "What is a tornado?", "dd": false },
+            { "value": 800, "clue": "This instrument measures atmospheric pressure.", "answer": "What is a barometer?", "dd": false },
+            { "value": 1200, "clue": "The calm center of a hurricane is called this.", "answer": "What is the eye?", "dd": false },
+            { "value": 1600, "clue": "Greenhouse gases that trap heat include carbon dioxide and this gas, the main component of natural gas.", "answer": "What is methane?", "dd": false },
+            { "value": 2000, "clue": "This layer of the atmosphere, between the troposphere and the mesosphere, contains the protective ozone layer.", "answer": "What is the stratosphere?", "dd": false }
+          ]
+        },
+        {
+          "name": "BIOLOGY",
+          "clues": [
+            { "value": 400, "clue": "This is the basic unit of life.", "answer": "What is the cell?", "dd": false },
+            { "value": 800, "clue": "DNA has this shape, described as a twisted ladder.", "answer": "What is a double helix?", "dd": false },
+            { "value": 1200, "clue": "This part of the cell is often called its powerhouse.", "answer": "What is the mitochondrion?", "dd": false },
+            { "value": 1600, "clue": "Humans normally have this many chromosomes in each body cell.", "answer": "What is 46?", "dd": false },
+            { "value": 2000, "clue": "Gregor Mendel, the father of genetics, experimented with these plants.", "answer": "What are pea plants?", "dd": false }
+          ]
+        },
+        {
+          "name": "ROCKS, MINERALS & ELEMENTS",
+          "clues": [
+            { "value": 400, "clue": "Diamonds are made of this element, also found in pencil lead.", "answer": "What is carbon?", "dd": false },
+            { "value": 800, "clue": "The chemical symbol Fe stands for this metal.", "answer": "What is iron?", "dd": false },
+            { "value": 1200, "clue": "This is the only metal that is liquid at room temperature.", "answer": "What is mercury?", "dd": false },
+            { "value": 1600, "clue": "The chemical symbol Na comes from the Latin name for this element.", "answer": "What is sodium?", "dd": false },
+            { "value": 2000, "clue": "This noble gas, symbol He, is used to fill balloons and is the second most abundant element in the universe.", "answer": "What is helium?", "dd": true }
+          ]
+        },
+        {
+          "name": "INVENTIONS & TECH",
+          "clues": [
+            { "value": 400, "clue": "Thomas Edison is famous for improving this household device that gives off light.", "answer": "What is the light bulb?", "dd": false },
+            { "value": 800, "clue": "The Wright brothers made the first powered airplane flight at Kitty Hawk in this state.", "answer": "What is North Carolina?", "dd": false },
+            { "value": 1200, "clue": "This Italian physicist invented the first electric battery in 1800.", "answer": "Who is Alessandro Volta?", "dd": false },
+            { "value": 1600, "clue": "In 1990 NASA launched this orbiting telescope, named for the astronomer who showed that other galaxies exist.", "answer": "What is the Hubble Space Telescope?", "dd": false },
+            { "value": 2000, "clue": "In 1876 Alexander Graham Bell patented this device that transmits speech over wires.", "answer": "What is the telephone?", "dd": false }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "id": "science-nature-kids",
+  "title": "Science Nature Kids",
+  "final": {
+    "category": "OUR PLANET",
+    "clue": "Earth is the third planet from this star.",
+    "answer": "What is the Sun?"
+  },
+  "rounds": [
+    {
+      "key": "1",
+      "name": "Jeopardy",
+      "categories": [
+        {
+          "name": "ANIMALS",
+          "clues": [
+            { "value": 200, "clue": "This pet says \"meow.\"", "answer": "What is a cat?", "dd": false },
+            { "value": 400, "clue": "This big gray animal has a long trunk.", "answer": "What is an elephant?", "dd": false },
+            { "value": 600, "clue": "This tall animal has a very long neck.", "answer": "What is a giraffe?", "dd": false },
+            { "value": 800, "clue": "A baby kangaroo is called this.", "answer": "What is a joey?", "dd": false },
+            { "value": 1000, "clue": "This black and white bird from Antarctica cannot fly but loves to swim.", "answer": "What is a penguin?", "dd": false }
+          ]
+        },
+        {
+          "name": "COLORS OF NATURE",
+          "clues": [
+            { "value": 200, "clue": "Grass is this color.", "answer": "What is green?", "dd": false },
+            { "value": 400, "clue": "The sky on a sunny day is this color.", "answer": "What is blue?", "dd": false },
+            { "value": 600, "clue": "A ripe banana is this color.", "answer": "What is yellow?", "dd": false },
+            { "value": 800, "clue": "A rainbow has this many colors.", "answer": "What is seven?", "dd": false },
+            { "value": 1000, "clue": "Mixing blue and yellow paint makes this color.", "answer": "What is green?", "dd": false }
+          ]
+        },
+        {
+          "name": "THE WEATHER",
+          "clues": [
+            { "value": 200, "clue": "Water falling from clouds is called this.", "answer": "What is rain?", "dd": false },
+            { "value": 400, "clue": "Cold, white, fluffy flakes that fall in winter are this.", "answer": "What is snow?", "dd": false },
+            { "value": 600, "clue": "This is the loud boom you hear during a storm.", "answer": "What is thunder?", "dd": false },
+            { "value": 800, "clue": "You see this colorful arch in the sky when it rains while the sun shines.", "answer": "What is a rainbow?", "dd": true },
+            { "value": 1000, "clue": "You use this tool to measure how hot or cold it is.", "answer": "What is a thermometer?", "dd": false }
+          ]
+        },
+        {
+          "name": "YOUR BODY",
+          "clues": [
+            { "value": 200, "clue": "You see with these two body parts.", "answer": "What are eyes?", "dd": false },
+            { "value": 400, "clue": "You breathe air using these two body parts inside your chest.", "answer": "What are lungs?", "dd": false },
+            { "value": 600, "clue": "This organ in your chest pumps blood.", "answer": "What is the heart?", "dd": false },
+            { "value": 800, "clue": "Your body has these hard parts that make up your skeleton.", "answer": "What are bones?", "dd": false },
+            { "value": 1000, "clue": "You use this organ inside your head to think.", "answer": "What is the brain?", "dd": false }
+          ]
+        },
+        {
+          "name": "PLANTS",
+          "clues": [
+            { "value": 200, "clue": "A tiny seed grows into one of these.", "answer": "What is a plant?", "dd": false },
+            { "value": 400, "clue": "Plants need water and this from the sun to grow.", "answer": "What is light (or sunlight)?", "dd": false },
+            { "value": 600, "clue": "Bees visit these colorful parts of a plant to get nectar.", "answer": "What are flowers?", "dd": false },
+            { "value": 800, "clue": "This part of a tree is covered in bark.", "answer": "What is the trunk?", "dd": false },
+            { "value": 1000, "clue": "Tall evergreen trees with needles and cones are called this.", "answer": "What are pine trees (or conifers)?", "dd": false }
+          ]
+        },
+        {
+          "name": "SPACE",
+          "clues": [
+            { "value": 200, "clue": "This bright star gives us light and warmth during the day.", "answer": "What is the Sun?", "dd": false },
+            { "value": 400, "clue": "You can see this in the night sky; it changes shape from crescent to full.", "answer": "What is the Moon?", "dd": false },
+            { "value": 600, "clue": "The planet we live on is called this.", "answer": "What is Earth?", "dd": false },
+            { "value": 800, "clue": "This red planet is named after a Roman god of war.", "answer": "What is Mars?", "dd": false },
+            { "value": 1000, "clue": "This planet has big beautiful rings around it.", "answer": "What is Saturn?", "dd": false }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "2",
+      "name": "Double Jeopardy",
+      "categories": [
+        {
+          "name": "BUGS & CRAWLERS",
+          "clues": [
+            { "value": 400, "clue": "This insect makes honey.", "answer": "What is a bee?", "dd": false },
+            { "value": 800, "clue": "A caterpillar turns into this flying insect.", "answer": "What is a butterfly?", "dd": false },
+            { "value": 1200, "clue": "A spider has this many legs.", "answer": "What is eight?", "dd": false },
+            { "value": 1600, "clue": "This glowing insect lights up on summer nights.", "answer": "What is a firefly (or lightning bug)?", "dd": true },
+            { "value": 2000, "clue": "Ants live together in a big group called this.", "answer": "What is a colony?", "dd": false }
+          ]
+        },
+        {
+          "name": "OCEAN LIFE",
+          "clues": [
+            { "value": 400, "clue": "This big fish with a pointy fin and sharp teeth is the scary star of \"Jaws.\"", "answer": "What is a shark?", "dd": false },
+            { "value": 800, "clue": "This sea creature has eight arms.", "answer": "What is an octopus?", "dd": false },
+            { "value": 1200, "clue": "A whale breathes air through a hole on top of its head called this.", "answer": "What is a blowhole?", "dd": false },
+            { "value": 1600, "clue": "This hard-shelled sea animal walks sideways and has two pinchers.", "answer": "What is a crab?", "dd": false },
+            { "value": 2000, "clue": "Colorful underwater homes for many fish are made by tiny animals called this.", "answer": "What is coral?", "dd": false }
+          ]
+        },
+        {
+          "name": "FOOD FROM NATURE",
+          "clues": [
+            { "value": 400, "clue": "Cows give us this white drink.", "answer": "What is milk?", "dd": false },
+            { "value": 800, "clue": "Chickens lay these.", "answer": "What are eggs?", "dd": false },
+            { "value": 1200, "clue": "Orange vegetables that rabbits love to eat.", "answer": "What are carrots?", "dd": false },
+            { "value": 1600, "clue": "Bees make this sweet, sticky food.", "answer": "What is honey?", "dd": false },
+            { "value": 2000, "clue": "Bread is made from flour, which comes from grinding this grain.", "answer": "What is wheat?", "dd": false }
+          ]
+        },
+        {
+          "name": "SCIENCE FUN",
+          "clues": [
+            { "value": 400, "clue": "Ice is water that is frozen. When it melts it becomes this.", "answer": "What is liquid (water)?", "dd": false },
+            { "value": 800, "clue": "A magnet sticks to things made of this metal, like a paper clip.", "answer": "What is iron (or steel)?", "dd": false },
+            { "value": 1200, "clue": "This invisible force pulls things down toward the ground.", "answer": "What is gravity?", "dd": false },
+            { "value": 1600, "clue": "You use this tool to make tiny things look bigger.", "answer": "What is a microscope?", "dd": false },
+            { "value": 2000, "clue": "The three states of matter are solid, liquid, and this.", "answer": "What is gas?", "dd": false }
+          ]
+        },
+        {
+          "name": "DINOSAURS & BIG ANIMALS",
+          "clues": [
+            { "value": 400, "clue": "The T. rex is short for Tyrannosaurus this, Latin for \"king.\"", "answer": "What is rex?", "dd": false },
+            { "value": 800, "clue": "Scientists who dig up dinosaur bones are looking for these.", "answer": "What are fossils?", "dd": false },
+            { "value": 1200, "clue": "This dinosaur has three horns on its face and its name ends in \"tops.\"", "answer": "What is Triceratops?", "dd": false },
+            { "value": 1600, "clue": "This big cat, called the \"king of the jungle,\" has a big mane.", "answer": "What is a lion?", "dd": false },
+            { "value": 2000, "clue": "Many scientists think dinosaurs died out after a giant one of these from space hit Earth.", "answer": "What is an asteroid?", "dd": true }
+          ]
+        },
+        {
+          "name": "SEASONS & EARTH",
+          "clues": [
+            { "value": 400, "clue": "Flowers bloom in this season after winter.", "answer": "What is spring?", "dd": false },
+            { "value": 800, "clue": "In this season leaves turn red and orange and fall off trees.", "answer": "What is fall (or autumn)?", "dd": false },
+            { "value": 1200, "clue": "Most of Earth's surface is covered by this.", "answer": "What is water (the oceans)?", "dd": false },
+            { "value": 1600, "clue": "A mountain that can erupt with hot melted rock is called this.", "answer": "What is a volcano?", "dd": false },
+            { "value": 2000, "clue": "Earth is divided into seven of these big pieces of land, like Asia and Africa.", "answer": "What are continents?", "dd": false }
+          ]
+        }
+      ]
+    }
+  ]
+}

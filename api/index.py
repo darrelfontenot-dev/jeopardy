@@ -1,4 +1,4 @@
-"""Christmas Jeopardy API (FastAPI on Vercel, data in Supabase). The front end is static files in ../public."""
+"""Jeopardy API (FastAPI on Vercel, data in Supabase). The front end is static files in ../public."""
 
 from __future__ import annotations
 
@@ -34,7 +34,7 @@ LOCAL_DEV = os.environ.get("LOCAL_DEV", "").lower() in {"1", "true", "yes"}
 # Default Final Jeopardy music: an uploaded media file name or a link ("" = built-in loop).
 THINK_MUSIC = os.environ.get("THINK_MUSIC", "Final Jeopardy.mp3").strip()
 
-app = FastAPI(title="Christmas Jeopardy", docs_url=None, redoc_url=None)
+app = FastAPI(title="Jeopardy", docs_url=None, redoc_url=None)
 
 
 async def _call(fn, *args):
@@ -101,7 +101,7 @@ def template() -> Response:
     return Response(
         importer.build_template(),
         media_type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-        headers={"Content-Disposition": 'attachment; filename="christmas-jeopardy-template.xlsx"'},
+        headers={"Content-Disposition": 'attachment; filename="jeopardy-template.xlsx"'},
     )
 
 

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Christmas Jeopardy</title>
+<title>Jeopardy</title>
 <link rel="icon" type="image/svg+xml" href="/static/img/logo-dark.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,13 +20,14 @@
   <header class="header">
     <div class="header-left">
       <img class="brand-logo" src="/static/img/logo-dark.svg" alt="">
-      <span class="logo-text">Christmas Jeopardy</span>
+      <span class="logo-text">Jeopardy</span>
     </div>
     <nav class="header-nav" aria-label="Primary">
       <button class="nav-tab active" data-nav="setup" aria-current="page">Play</button>
       <button class="nav-tab" data-nav="admin" id="nav-admin">Manage Questions</button>
     </nav>
     <div class="header-right">
+      <button class="btn" id="btn-tour" type="button">&#10067; Tour</button>
       <span class="refresh-stamp" id="who"></span>
     </div>
   </header>
@@ -35,7 +36,7 @@
     <div class="hero-card">
       <div class="hero-left">
         <div class="hero-title-block">
-          <div class="hero-title">Christmas Jeopardy</div>
+          <div class="hero-title">Jeopardy</div>
           <div class="start-row">
             <button class="btn btn-primary btn-xl" id="btn-start" type="button">Start Game</button>
             <span class="field-note" id="start-note"></span>
@@ -136,7 +137,7 @@
   <header class="header">
     <div class="header-left">
       <img class="brand-logo" src="/static/img/logo-dark.svg" alt="">
-      <span class="logo-text">Christmas Jeopardy</span>
+      <span class="logo-text">Jeopardy</span>
     </div>
     <nav class="header-nav" aria-label="Primary">
       <button class="nav-tab" data-nav="setup">Play</button>
@@ -189,7 +190,7 @@
 <!-- ============ Game ============ -->
 <div id="screen-game" class="fj" hidden>
   <header class="fj-bar">
-    <div class="fj-brand"><img src="/static/img/logo-light.svg" alt="" class="fj-logo"><div><span class="fj-brand-a">CHRISTMAS</span> <span class="fj-brand-name">JEOPARDY</span></div></div>
+    <div class="fj-brand"><img src="/static/img/logo-light.svg" alt="" class="fj-logo"><div><span class="fj-brand-name">JEOPARDY</span></div></div>
     <div class="fj-round" id="fj-round"></div>
     <div class="fj-tools">
       <span class="fj-join" id="fj-join" hidden></span>
@@ -232,6 +233,7 @@
 <script src="/static/js/remote.js"></script>
 <script src="/static/js/player.js"></script>
 <script src="/static/js/moderator.js"></script>
+<script src="/static/js/tour.js"></script>
 <script src="/static/js/app.js"></script>
 </body>
 </html>

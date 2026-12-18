@@ -21,7 +21,7 @@
     var root = $('screen-host');
     root.hidden = false;
     root.classList.add('mod');
-    document.title = 'Moderator - Christmas Jeopardy';
+    document.title = 'Moderator - Jeopardy';
     root.addEventListener('click', onClick);
     root.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' && e.target.id === 'h-wager') { e.preventDefault(); wager(); }
@@ -46,7 +46,7 @@
     ['screen-setup', 'screen-admin', 'screen-game'].forEach(function (id) { $(id).hidden = true; });
     var root = $('screen-host');
     root.hidden = false;
-    document.title = 'Host console - Christmas Jeopardy';
+    document.title = 'Host console - Jeopardy';
     if (!global.BroadcastChannel) {
       root.innerHTML = '<div class="host-wait">This browser cannot link windows. Use Chrome or Edge.</div>';
       return;

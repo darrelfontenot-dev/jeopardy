@@ -1,0 +1,143 @@
+{
+  "id": "science-nature-2",
+  "title": "Science Nature 2",
+  "final": {
+    "category": "SCIENCE HISTORY",
+    "clue": "In 1953 James Watson and Francis Crick, using X-ray images by Rosalind Franklin, proposed the structure of this molecule.",
+    "answer": "What is DNA?"
+  },
+  "rounds": [
+    {
+      "key": "1",
+      "name": "Jeopardy",
+      "categories": [
+        {
+          "name": "ASTRONOMY",
+          "clues": [
+            { "value": 200, "clue": "The Sun is classified as a G-type main-sequence star, informally called a \"yellow\" this.", "answer": "What is a dwarf?", "dd": false },
+            { "value": 400, "clue": "Jupiter's Great Red Spot is a giant one of these, a storm that has raged for centuries.", "answer": "What is an anticyclone (storm)?", "dd": false },
+            { "value": 600, "clue": "This largest moon of Saturn has a thick atmosphere and lakes of liquid methane.", "answer": "What is Titan?", "dd": false },
+            { "value": 800, "clue": "The boundary around a black hole beyond which nothing can escape is called this.", "answer": "What is the event horizon?", "dd": false },
+            { "value": 1000, "clue": "A light-year measures this quantity, not time.", "answer": "What is distance?", "dd": false }
+          ]
+        },
+        {
+          "name": "ANATOMY & MEDICINE",
+          "clues": [
+            { "value": 200, "clue": "The femur is the longest bone in the body; it is found in this part of the body.", "answer": "What is the thigh (or leg)?", "dd": false },
+            { "value": 400, "clue": "Vitamin C deficiency causes this disease that once afflicted sailors.", "answer": "What is scurvy?", "dd": false },
+            { "value": 600, "clue": "The thin muscle beneath the lungs that helps you breathe is called this.", "answer": "What is the diaphragm?", "dd": false },
+            { "value": 800, "clue": "The four chambers of the heart are two atria and two of these.", "answer": "What are ventricles?", "dd": false },
+            { "value": 1000, "clue": "This type of blood cell, also called a thrombocyte, helps blood clot.", "answer": "What are platelets?", "dd": false }
+          ]
+        },
+        {
+          "name": "BIRDS",
+          "clues": [
+            { "value": 200, "clue": "This large flightless bird of Australia is the second tallest living bird, after the ostrich.", "answer": "What is an emu?", "dd": false },
+            { "value": 400, "clue": "This bird of prey is the national bird of the United States.", "answer": "What is the bald eagle?", "dd": false },
+            { "value": 600, "clue": "The Arctic tern makes what is probably the longest migration of any animal, flying between these two regions.", "answer": "What are the Arctic and Antarctic?", "dd": false },
+            { "value": 800, "clue": "This extinct bird of Mauritius is a classic symbol of extinction.", "answer": "What is the dodo?", "dd": true },
+            { "value": 1000, "clue": "Of all birds, this tiny one can hover and even fly backward.", "answer": "What is a hummingbird?", "dd": false }
+          ]
+        },
+        {
+          "name": "GEOLOGY",
+          "clues": [
+            { "value": 200, "clue": "The point on Earth's surface directly above an earthquake's focus is called this.", "answer": "What is the epicenter?", "dd": false },
+            { "value": 400, "clue": "Limestone that has been changed by heat and pressure becomes this rock used in sculptures.", "answer": "What is marble?", "dd": false },
+            { "value": 600, "clue": "The Ring of Fire, with many volcanoes and earthquakes, surrounds this ocean.", "answer": "What is the Pacific Ocean?", "dd": false },
+            { "value": 800, "clue": "The innermost layer of Earth is mostly made of these two metals.", "answer": "What are iron and nickel?", "dd": false },
+            { "value": 1000, "clue": "This geological era, the \"Age of Reptiles,\" included the Triassic, Jurassic and Cretaceous periods.", "answer": "What is the Mesozoic?", "dd": false }
+          ]
+        },
+        {
+          "name": "CHEMISTRY & MATTER",
+          "clues": [
+            { "value": 200, "clue": "In chemistry, this is the term for the smallest unit of an element that retains its properties.", "answer": "What is an atom?", "dd": false },
+            { "value": 400, "clue": "The noble gases include helium, neon, argon, krypton, xenon and this radioactive one.", "answer": "What is radon?", "dd": false },
+            { "value": 600, "clue": "Dry ice is the solid form of this gas.", "answer": "What is carbon dioxide?", "dd": false },
+            { "value": 800, "clue": "The number of protons in an atom's nucleus is called this number.", "answer": "What is the atomic number?", "dd": false },
+            { "value": 1000, "clue": "This is the most abundant element in Earth's crust by mass.", "answer": "What is oxygen?", "dd": false }
+          ]
+        },
+        {
+          "name": "ECOLOGY",
+          "clues": [
+            { "value": 200, "clue": "An organism that makes its own food, like a plant, is called this.", "answer": "What is a producer (or autotroph)?", "dd": false },
+            { "value": 400, "clue": "A relationship in which both species benefit is called this, as with bees and flowers.", "answer": "What is mutualism?", "dd": false },
+            { "value": 600, "clue": "The \"keystone species\" concept was first described using this starfish, whose removal altered tidal pools.", "answer": "What is Pisaster (the purple sea star)?", "dd": false },
+            { "value": 800, "clue": "Animals that eat both plants and animals are called these.", "answer": "What are omnivores?", "dd": false },
+            { "value": 1000, "clue": "This biome of the far north, with permanently frozen subsoil called permafrost, has a name that came into English from Russian.", "answer": "What is tundra?", "dd": false }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "2",
+      "name": "Double Jeopardy",
+      "categories": [
+        {
+          "name": "PHYSICS",
+          "clues": [
+            { "value": 400, "clue": "Newton's first law is also known as the law of this.", "answer": "What is inertia?", "dd": false },
+            { "value": 800, "clue": "The SI unit of force is named for this scientist.", "answer": "Who is Isaac Newton?", "dd": false },
+            { "value": 1200, "clue": "The phenomenon in which light bends as it passes from air into water is called this.", "answer": "What is refraction?", "dd": false },
+            { "value": 1600, "clue": "This principle by Werner Heisenberg says you cannot precisely know both a particle's position and this.", "answer": "What is momentum?", "dd": true },
+            { "value": 2000, "clue": "The temperature at which all molecular motion theoretically stops is this, 0 on the Kelvin scale.", "answer": "What is absolute zero?", "dd": false }
+          ]
+        },
+        {
+          "name": "NOBEL LAUREATES",
+          "clues": [
+            { "value": 400, "clue": "Marie Curie shared her first Nobel Prize with her husband Pierre and this physicist who discovered radioactivity.", "answer": "Who is Henri Becquerel?", "dd": false },
+            { "value": 800, "clue": "Einstein won the 1921 Nobel Prize in Physics for explaining this effect, not relativity.", "answer": "What is the photoelectric effect?", "dd": false },
+            { "value": 1200, "clue": "This American chemist won both the Chemistry and Peace Nobel Prizes and championed vitamin C.", "answer": "Who is Linus Pauling?", "dd": false },
+            { "value": 1600, "clue": "This woman won the 1964 Nobel Prize in Chemistry for determining structures of penicillin and vitamin B12.", "answer": "Who is Dorothy Hodgkin?", "dd": false },
+            { "value": 2000, "clue": "Barbara McClintock won the 1983 Nobel Prize for discovering these \"jumping genes\" in maize.", "answer": "What are transposons?", "dd": false }
+          ]
+        },
+        {
+          "name": "MAMMALS",
+          "clues": [
+            { "value": 400, "clue": "The only mammals that lay eggs are the platypus and this spiny anteater.", "answer": "What is the echidna?", "dd": false },
+            { "value": 800, "clue": "This is the largest living land carnivore, a bear found in the Arctic.", "answer": "What is the polar bear?", "dd": false },
+            { "value": 1200, "clue": "A group of these hoofed African animals is called a dazzle.", "answer": "What are zebras?", "dd": false },
+            { "value": 1600, "clue": "Kangaroos and koalas belong to this group of mammals whose young develop in a pouch.", "answer": "What are marsupials?", "dd": false },
+            { "value": 2000, "clue": "This is the largest cat in the Americas, with rosette-spotted fur.", "answer": "What is the jaguar?", "dd": false }
+          ]
+        },
+        {
+          "name": "THE UNIVERSE",
+          "clues": [
+            { "value": 400, "clue": "The theory that the universe began from a single hot dense point is called this.", "answer": "What is the Big Bang?", "dd": false },
+            { "value": 800, "clue": "This nearest large spiral galaxy to the Milky Way is named for a princess of myth.", "answer": "What is Andromeda?", "dd": false },
+            { "value": 1200, "clue": "This American astronomer found the universe is expanding, and a space telescope is named for him.", "answer": "Who is Edwin Hubble?", "dd": false },
+            { "value": 1600, "clue": "The Sun will eventually become a red giant and then shrink into this type of small, dense star.", "answer": "What is a white dwarf?", "dd": false },
+            { "value": 2000, "clue": "Unseen matter that makes up about 85% of the universe's matter is called this.", "answer": "What is dark matter?", "dd": false }
+          ]
+        },
+        {
+          "name": "BOTANY",
+          "clues": [
+            { "value": 400, "clue": "Tiny pores on leaves through which plants breathe are called these.", "answer": "What are stomata?", "dd": false },
+            { "value": 800, "clue": "These seed-bearing plants, like oaks and roses, are known as angiosperms.", "answer": "What are flowering plants?", "dd": false },
+            { "value": 1200, "clue": "Pine trees are in this group of cone-bearing plants.", "answer": "What are conifers (or gymnosperms)?", "dd": false },
+            { "value": 1600, "clue": "This tissue in plants carries water up from the roots.", "answer": "What is xylem?", "dd": false },
+            { "value": 2000, "clue": "The world's largest flower, found in Indonesian rainforests and smelling of rotting flesh, is this.", "answer": "What is the Rafflesia (corpse flower)?", "dd": true }
+          ]
+        },
+        {
+          "name": "TECHNOLOGY HISTORY",
+          "clues": [
+            { "value": 400, "clue": "Johannes Gutenberg is credited with introducing this to Europe around 1440.", "answer": "What is the printing press (movable type)?", "dd": false },
+            { "value": 800, "clue": "This British mathematician is considered the first computer programmer for her notes on Babbage's Analytical Engine.", "answer": "Who is Ada Lovelace?", "dd": false },
+            { "value": 1200, "clue": "Tim Berners-Lee invented this system for sharing documents on the Internet in 1989.", "answer": "What is the World Wide Web?", "dd": false },
+            { "value": 1600, "clue": "In 1957 the Soviet Union launched this first artificial Earth satellite.", "answer": "What is Sputnik 1?", "dd": false },
+            { "value": 2000, "clue": "This 1947 invention at Bell Labs, which replaced vacuum tubes, was created by Bardeen, Brattain and Shockley.", "answer": "What is the transistor?", "dd": false }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "id": "movies-tv-1",
+  "title": "Movies TV 1",
+  "final": {
+    "category": "BEST PICTURE WINNERS",
+    "clue": "This 1997 epic about a doomed ocean liner won 11 Academy Awards, including Best Picture, tying the record held by Ben-Hur.",
+    "answer": "What is Titanic?"
+  },
+  "rounds": [
+    {
+      "key": "1",
+      "name": "Jeopardy",
+      "categories": [
+        {
+          "name": "FAMOUS MOVIE QUOTES",
+          "clues": [
+            { "value": 200, "clue": "\"May the Force be with you\" is a line from this film franchise.", "answer": "What is Star Wars?", "dd": false },
+            { "value": 400, "clue": "In Forrest Gump, Forrest says \"Life is like a box of\" these.", "answer": "What are chocolates?", "dd": false },
+            { "value": 600, "clue": "Arnold Schwarzenegger's famous line in The Terminator is \"I'll be\" this.", "answer": "What is back?", "dd": false },
+            { "value": 800, "clue": "In Jaws, Chief Brody says, \"You're gonna need a bigger\" this.", "answer": "What is boat?", "dd": true },
+            { "value": 1000, "clue": "Humphrey Bogart says, \"Here's looking at you, kid,\" in this 1942 classic set in Morocco.", "answer": "What is Casablanca?", "dd": false }
+          ]
+        },
+        {
+          "name": "SITCOM SETTINGS",
+          "clues": [
+            { "value": 200, "clue": "Ross, Rachel, Monica, Chandler, Joey and Phoebe hang out at this coffee shop.", "answer": "What is Central Perk?", "dd": false },
+            { "value": 400, "clue": "In this sitcom, Sam, Norm and Cliff are regulars at a Boston bar.", "answer": "What is Cheers?", "dd": false },
+            { "value": 600, "clue": "The Office is set at the Scranton branch of this paper company.", "answer": "What is Dunder Mifflin?", "dd": false },
+            { "value": 800, "clue": "Jerry, George, Elaine and Kramer live in this city.", "answer": "What is New York City?", "dd": false },
+            { "value": 1000, "clue": "Sheldon and Leonard of The Big Bang Theory work at this California university.", "answer": "What is Caltech?", "dd": false }
+          ]
+        },
+        {
+          "name": "ANIMATED FILMS",
+          "clues": [
+            { "value": 200, "clue": "This 1937 Disney film was the first full-length cel-animated feature.", "answer": "What is Snow White and the Seven Dwarfs?", "dd": false },
+            { "value": 400, "clue": "Tom Hanks voices Woody in this Pixar franchise.", "answer": "What is Toy Story?", "dd": false },
+            { "value": 600, "clue": "In Shrek, Eddie Murphy voices this talking animal.", "answer": "What is Donkey?", "dd": false },
+            { "value": 800, "clue": "This 2001 Hayao Miyazaki film won the Oscar for Best Animated Feature.", "answer": "What is Spirited Away?", "dd": false },
+            { "value": 1000, "clue": "In this 2017 Pixar film set during Día de Muertos, Miguel wants to become a musician.", "answer": "What is Coco?", "dd": false }
+          ]
+        },
+        {
+          "name": "ACTION HEROES",
+          "clues": [
+            { "value": 200, "clue": "Harrison Ford plays this whip-cracking archaeologist.", "answer": "Who is Indiana Jones?", "dd": false },
+            { "value": 400, "clue": "Bruce Willis plays New York cop John McClane in this film set in Nakatomi Plaza.", "answer": "What is Die Hard?", "dd": false },
+            { "value": 600, "clue": "Keanu Reeves plays Neo in this 1999 sci-fi film, choosing between a red pill and a blue pill.", "answer": "What is The Matrix?", "dd": false },
+            { "value": 800, "clue": "Tom Cruise plays secret agent Ethan Hunt in this franchise.", "answer": "What is Mission: Impossible?", "dd": false },
+            { "value": 1000, "clue": "Actor Daniel Craig first played James Bond in this 2006 film.", "answer": "What is Casino Royale?", "dd": false }
+          ]
+        },
+        {
+          "name": "TV DRAMAS",
+          "clues": [
+            { "value": 200, "clue": "In this HBO fantasy series, \"You win or you die\" is a famous line about the game of thrones.", "answer": "What is Game of Thrones?", "dd": false },
+            { "value": 400, "clue": "Walter White is a chemistry teacher turned drug maker in this AMC series.", "answer": "What is Breaking Bad?", "dd": false },
+            { "value": 600, "clue": "Hawkins, Indiana, is the setting of this Netflix series featuring Eleven and the Upside Down.", "answer": "What is Stranger Things?", "dd": false },
+            { "value": 800, "clue": "Don Draper is the star of this series about 1960s advertising executives.", "answer": "What is Mad Men?", "dd": false },
+            { "value": 1000, "clue": "Tony Soprano is the New Jersey mob boss in this HBO drama.", "answer": "What is The Sopranos?", "dd": false }
+          ]
+        },
+        {
+          "name": "HARRY POTTER",
+          "clues": [
+            { "value": 200, "clue": "Harry has this lightning-shaped mark on his forehead.", "answer": "What is a scar?", "dd": false },
+            { "value": 400, "clue": "Daniel Radcliffe, Emma Watson and Rupert Grint play Harry, Hermione and this friend.", "answer": "Who is Ron Weasley?", "dd": false },
+            { "value": 600, "clue": "The Hogwarts house that values bravery and has a lion as its mascot.", "answer": "What is Gryffindor?", "dd": false },
+            { "value": 800, "clue": "Alan Rickman played this Potions master.", "answer": "Who is Severus Snape?", "dd": false },
+            { "value": 1000, "clue": "To catch the Hogwarts Express in the films, students pass through a barrier at King's Cross to reach Platform this number.", "answer": "What is 9 3/4?", "dd": false }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "2",
+      "name": "Double Jeopardy",
+      "categories": [
+        {
+          "name": "OSCAR WINNERS",
+          "clues": [
+            { "value": 400, "clue": "This 1994 film starring Tom Hanks won Best Picture and has a famous bench at a bus stop.", "answer": "What is Forrest Gump?", "dd": false },
+            { "value": 800, "clue": "In 2020, this South Korean film became the first non-English-language film to win Best Picture.", "answer": "What is Parasite?", "dd": false },
+            { "value": 1200, "clue": "Meryl Streep won Best Actress for playing Margaret Thatcher in this 2011 film with a metallic nickname.", "answer": "What is The Iron Lady?", "dd": false },
+            { "value": 1600, "clue": "Christopher Nolan won his first Best Director Oscar for this 2023 film about J. Robert Oppenheimer.", "answer": "What is Oppenheimer?", "dd": true },
+            { "value": 2000, "clue": "This 1991 film won the \"Big Five\" Oscars, including Best Actress for Jodie Foster and Best Actor for Anthony Hopkins.", "answer": "What is The Silence of the Lambs?", "dd": false }
+          ]
+        },
+        {
+          "name": "CLASSIC TV",
+          "clues": [
+            { "value": 400, "clue": "In I Love Lucy, Lucy's husband Ricky is this nationality.", "answer": "What is Cuban?", "dd": false },
+            { "value": 800, "clue": "The Mary Tyler Moore Show is set in this Minnesota city.", "answer": "What is Minneapolis?", "dd": false },
+            { "value": 1200, "clue": "This sitcom follows the Bunker family, with Archie as the bigoted patriarch.", "answer": "What is All in the Family?", "dd": false },
+            { "value": 1600, "clue": "Rod Serling hosted this sci-fi anthology series that began in 1959.", "answer": "What is The Twilight Zone?", "dd": false },
+            { "value": 2000, "clue": "The final episode of this Korean War sitcom aired in 1983 and drew over 100 million viewers.", "answer": "What is M*A*S*H?", "dd": false }
+          ]
+        },
+        {
+          "name": "SCI-FI & FANTASY",
+          "clues": [
+            { "value": 400, "clue": "In Back to the Future, the time machine is built from this type of car.", "answer": "What is a DeLorean?", "dd": false },
+            { "value": 800, "clue": "Ridley Scott directed this 1979 film in which the crew of the Nostromo encounters a deadly creature.", "answer": "What is Alien?", "dd": false },
+            { "value": 1200, "clue": "Peter Jackson directed this trilogy based on J.R.R. Tolkien's books, beginning with The Fellowship of the Ring.", "answer": "What is The Lord of the Rings?", "dd": false },
+            { "value": 1600, "clue": "James Cameron's 2009 film is set on this moon, Pandora's home.", "answer": "What is Avatar?", "dd": false },
+            { "value": 2000, "clue": "Spock, Kirk and McCoy are the main trio of this franchise's original 1960s TV series.", "answer": "What is Star Trek?", "dd": false }
+          ]
+        },
+        {
+          "name": "ACTORS & ROLES",
+          "clues": [
+            { "value": 400, "clue": "Robert Downey Jr. plays this billionaire in Iron Man.", "answer": "Who is Tony Stark?", "dd": false },
+            { "value": 800, "clue": "Leonardo DiCaprio finally won his Best Actor Oscar for this 2015 survival film.", "answer": "What is The Revenant?", "dd": false },
+            { "value": 1200, "clue": "Hugh Jackman plays this clawed mutant in the X-Men films.", "answer": "Who is Wolverine?", "dd": false },
+            { "value": 1600, "clue": "Heath Ledger, Jake Gyllenhaal and Michelle Williams starred in this 2005 film about two cowboys.", "answer": "What is Brokeback Mountain?", "dd": false },
+            { "value": 2000, "clue": "Frances McDormand won Best Actress for this 2017 film set in a small Missouri town.", "answer": "What is Three Billboards Outside Ebbing, Missouri?", "dd": false }
+          ]
+        },
+        {
+          "name": "STREAMING HITS",
+          "clues": [
+            { "value": 400, "clue": "In this South Korean Netflix series, contestants play deadly childhood games like \"Red Light, Green Light.\"", "answer": "What is Squid Game?", "dd": false },
+            { "value": 800, "clue": "Ted Lasso is an American football coach hired to coach this sport's English team.", "answer": "What is soccer (football)?", "dd": false },
+            { "value": 1200, "clue": "The Crown follows the reign of this British monarch.", "answer": "Who is Queen Elizabeth II?", "dd": false },
+            { "value": 1600, "clue": "This Disney+ Star Wars series features a bounty hunter and Grogu.", "answer": "What is The Mandalorian?", "dd": false },
+            { "value": 2000, "clue": "Pedro Pascal stars in this HBO series based on a Naughty Dog video game about Joel and Ellie.", "answer": "What is The Last of Us?", "dd": true }
+          ]
+        },
+        {
+          "name": "ROMANTIC COMEDIES",
+          "clues": [
+            { "value": 400, "clue": "Billy Crystal and Meg Ryan star in this 1989 film that features a famous deli scene.", "answer": "What is When Harry Met Sally?", "dd": false },
+            { "value": 800, "clue": "Julia Roberts plays Vivian, a Hollywood escort who is hired by Richard Gere's businessman in this 1990 film.", "answer": "What is Pretty Woman?", "dd": false },
+            { "value": 1200, "clue": "Hugh Grant plays Prime Minister in this ensemble Christmas rom-com directed by Richard Curtis.", "answer": "What is Love Actually?", "dd": false },
+            { "value": 1600, "clue": "Sandra Bullock and Ryan Reynolds star in this 2009 comedy about an editor who forces her assistant to marry her.", "answer": "What is The Proposal?", "dd": false },
+            { "value": 2000, "clue": "Nora Ephron directed this 1993 film starring Tom Hanks and Meg Ryan that ends at the top of the Empire State Building.", "answer": "What is Sleepless in Seattle?", "dd": false }
+          ]
+        }
+      ]
+    }
+  ]
+}
