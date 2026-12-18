@@ -1,0 +1,143 @@
+{
+  "id": "general-knowledge-1b",
+  "title": "General Knowledge 1B",
+  "final": {
+    "category": "ART",
+    "clue": "This Dutch artist painted \"The Starry Night\" in 1889 while staying at an asylum in Saint-Rémy-de-Provence.",
+    "answer": "Who is Vincent van Gogh?"
+  },
+  "rounds": [
+    {
+      "key": "1",
+      "name": "Jeopardy",
+      "categories": [
+        {
+          "name": "PRESIDENTS",
+          "clues": [
+            { "value": 200, "clue": "He was the first President of the United States.", "answer": "Who is George Washington?", "dd": false },
+            { "value": 400, "clue": "He is the only man to serve as both the 22nd and 24th president.", "answer": "Who is Grover Cleveland?", "dd": false },
+            { "value": 600, "clue": "This third president doubled the size of the U.S. with the 1803 Louisiana Purchase.", "answer": "Who is Thomas Jefferson?", "dd": false },
+            { "value": 800, "clue": "After his presidency, he became the only person to serve as Chief Justice of the United States.", "answer": "Who is William Howard Taft?", "dd": false },
+            { "value": 1000, "clue": "This eighth president was the first born a U.S. citizen rather than a British subject.", "answer": "Who is Martin Van Buren?", "dd": false }
+          ]
+        },
+        {
+          "name": "OCEANS & RIVERS",
+          "clues": [
+            { "value": 200, "clue": "This is the largest and deepest of the world's oceans.", "answer": "What is the Pacific Ocean?", "dd": false },
+            { "value": 400, "clue": "The Eiffel Tower stands beside this river flowing through Paris.", "answer": "What is the Seine?", "dd": false },
+            { "value": 600, "clue": "The deepest point on Earth, the Challenger Deep, lies in this western Pacific trench.", "answer": "What is the Mariana Trench?", "dd": false },
+            { "value": 800, "clue": "This is the longest river in Europe, flowing through Russia to the Caspian Sea.", "answer": "What is the Volga?", "dd": false },
+            { "value": 1000, "clue": "This narrow strait separates Russia's Chukotka Peninsula from Alaska.", "answer": "What is the Bering Strait?", "dd": false }
+          ]
+        },
+        {
+          "name": "SPACE",
+          "clues": [
+            { "value": 200, "clue": "This star is the closest to Earth.", "answer": "What is the Sun?", "dd": false },
+            { "value": 400, "clue": "Its reddish color earned this planet the nickname \"the Red Planet.\"", "answer": "What is Mars?", "dd": false },
+            { "value": 600, "clue": "In 1961 this Soviet cosmonaut became the first human in space.", "answer": "Who is Yuri Gagarin?", "dd": false },
+            { "value": 800, "clue": "Saturn's largest moon, it has a thick orange atmosphere and is the second-largest moon in the solar system.", "answer": "What is Titan?", "dd": true },
+            { "value": 1000, "clue": "Apollo 11's lunar module, which landed on the Moon in 1969, had this bird name.", "answer": "What is Eagle?", "dd": false }
+          ]
+        },
+        {
+          "name": "INVENTIONS",
+          "clues": [
+            { "value": 200, "clue": "Alexander Graham Bell patented this communication device in 1876.", "answer": "What is the telephone?", "dd": false },
+            { "value": 400, "clue": "Around 1440 Johannes Gutenberg developed this machine that used movable metal type.", "answer": "What is the printing press?", "dd": false },
+            { "value": 600, "clue": "Tim Berners-Lee invented this system of linked pages, abbreviated WWW, in 1989.", "answer": "What is the World Wide Web?", "dd": false },
+            { "value": 800, "clue": "In 1793 Eli Whitney patented this machine that separated seeds from cotton fibers.", "answer": "What is the cotton gin?", "dd": false },
+            { "value": 1000, "clue": "In 1800 Italian physicist Alessandro Volta created the first electric battery, called a \"pile\" of this name.", "answer": "What is the voltaic pile?", "dd": false }
+          ]
+        },
+        {
+          "name": "TV CLASSICS",
+          "clues": [
+            { "value": 200, "clue": "Lucille Ball starred in this 1950s sitcom as a redhead with schemes to get into Ricky's show.", "answer": "What is I Love Lucy?", "dd": false },
+            { "value": 400, "clue": "Jerry, George, Elaine and Kramer were the main characters of this \"show about nothing.\"", "answer": "What is Seinfeld?", "dd": false },
+            { "value": 600, "clue": "Sheriff Andy Taylor kept the peace in this fictional North Carolina town.", "answer": "What is Mayberry?", "dd": false },
+            { "value": 800, "clue": "Rod Serling hosted this eerie anthology series that began in 1959.", "answer": "What is The Twilight Zone?", "dd": false },
+            { "value": 1000, "clue": "This long-running sitcom followed Hawkeye Pierce and a medical unit during the Korean War.", "answer": "What is M*A*S*H?", "dd": false }
+          ]
+        },
+        {
+          "name": "MYTHOLOGY",
+          "clues": [
+            { "value": 200, "clue": "In Greek myth, he was the king of the gods who ruled from Mount Olympus.", "answer": "Who is Zeus?", "dd": false },
+            { "value": 400, "clue": "The planet Mars is named for this Roman god of war.", "answer": "Who is Mars?", "dd": false },
+            { "value": 600, "clue": "This Norse god of thunder wields the hammer Mjölnir.", "answer": "Who is Thor?", "dd": false },
+            { "value": 800, "clue": "This Greek hero's only weak spot was the heel his mother held when dipping him in the River Styx.", "answer": "Who is Achilles?", "dd": false },
+            { "value": 1000, "clue": "The Egyptian god of embalming and the dead was depicted with the head of this animal, a jackal.", "answer": "Who is Anubis?", "dd": false }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "2",
+      "name": "Double Jeopardy",
+      "categories": [
+        {
+          "name": "DINOSAURS",
+          "clues": [
+            { "value": 400, "clue": "Its name means \"tyrant lizard king,\" and it is the most famous meat-eating dinosaur.", "answer": "What is Tyrannosaurus rex?", "dd": false },
+            { "value": 800, "clue": "This plant-eater had three facial horns and a large bony frill.", "answer": "What is Triceratops?", "dd": false },
+            { "value": 1200, "clue": "Stegosaurus, with its back plates and spiked tail, lived during this period between the Triassic and Cretaceous.", "answer": "What is the Jurassic?", "dd": false },
+            { "value": 1600, "clue": "The asteroid impact that helped end the dinosaurs about 66 million years ago left this crater on Mexico's Yucatán Peninsula.", "answer": "What is Chicxulub?", "dd": true },
+            { "value": 2000, "clue": "The feathered fossil Archaeopteryx is considered a link between dinosaurs and this group of animals.", "answer": "What are birds?", "dd": false }
+          ]
+        },
+        {
+          "name": "POETRY",
+          "clues": [
+            { "value": 400, "clue": "Edgar Allan Poe wrote this poem in which a bird repeats \"Nevermore.\"", "answer": "What is \"The Raven\"?", "dd": false },
+            { "value": 800, "clue": "This Japanese verse form has three lines of five, seven and five syllables.", "answer": "What is haiku?", "dd": false },
+            { "value": 1200, "clue": "He wrote \"The Road Not Taken,\" which ends \"I took the one less traveled by.\"", "answer": "Who is Robert Frost?", "dd": false },
+            { "value": 1600, "clue": "Walt Whitman's \"O Captain! My Captain!\" mourns this assassinated president.", "answer": "Who is Abraham Lincoln?", "dd": false },
+            { "value": 2000, "clue": "John Milton's epic poem about Satan's fall and Adam and Eve has this title.", "answer": "What is Paradise Lost?", "dd": false }
+          ]
+        },
+        {
+          "name": "FASHION",
+          "clues": [
+            { "value": 400, "clue": "Levi Strauss helped popularize this rugged blue garment for gold miners.", "answer": "What are jeans?", "dd": false },
+            { "value": 800, "clue": "This French designer introduced the \"little black dress\" and Chanel No. 5 perfume.", "answer": "Who is Coco Chanel?", "dd": false },
+            { "value": 1200, "clue": "This Italian designer was shot outside his Miami Beach mansion in 1997.", "answer": "Who is Gianni Versace?", "dd": false },
+            { "value": 1600, "clue": "This French designer's luxury shoes are known for their signature shiny red soles.", "answer": "Who is Christian Louboutin?", "dd": false },
+            { "value": 2000, "clue": "This Italian fashion house founded in Florence in 1921 uses a logo of two interlocking Gs.", "answer": "What is Gucci?", "dd": false }
+          ]
+        },
+        {
+          "name": "CARS",
+          "clues": [
+            { "value": 400, "clue": "Henry Ford's company introduced this affordable car in 1908, mass-producing it on an assembly line.", "answer": "What is the Model T?", "dd": false },
+            { "value": 800, "clue": "The Beetle was built by this German automaker whose name means \"people's car.\"", "answer": "What is Volkswagen?", "dd": false },
+            { "value": 1200, "clue": "This Italian maker's logo is a prancing black horse on a yellow shield.", "answer": "What is Ferrari?", "dd": false },
+            { "value": 1600, "clue": "Four interlocking rings form the logo of this German automaker.", "answer": "What is Audi?", "dd": false },
+            { "value": 2000, "clue": "The time machine in Back to the Future was built from this stainless-steel car with gull-wing doors.", "answer": "What is the DeLorean?", "dd": false }
+          ]
+        },
+        {
+          "name": "THE HUMAN BODY",
+          "clues": [
+            { "value": 400, "clue": "This is the body's largest organ.", "answer": "What is the skin?", "dd": false },
+            { "value": 800, "clue": "Your body produces this vitamin when your skin is exposed to sunlight.", "answer": "What is vitamin D?", "dd": false },
+            { "value": 1200, "clue": "An adult human skeleton typically has this many bones.", "answer": "What is 206?", "dd": false },
+            { "value": 1600, "clue": "The stapes, found in the middle ear, is the smallest of these in the human body.", "answer": "What are bones?", "dd": false },
+            { "value": 2000, "clue": "Latin for \"little brain,\" this part of the brain coordinates balance and movement.", "answer": "What is the cerebellum?", "dd": true }
+          ]
+        },
+        {
+          "name": "U.S. STATES",
+          "clues": [
+            { "value": 400, "clue": "This is the largest U.S. state by area.", "answer": "What is Alaska?", "dd": false },
+            { "value": 800, "clue": "This city is the capital of California.", "answer": "What is Sacramento?", "dd": false },
+            { "value": 1200, "clue": "This New England state borders only one other state, New Hampshire.", "answer": "What is Maine?", "dd": false },
+            { "value": 1600, "clue": "Montpelier is the smallest state capital by population and the capital of this state.", "answer": "What is Vermont?", "dd": false },
+            { "value": 2000, "clue": "At 14,505 feet, this California peak is the highest in the contiguous United States.", "answer": "What is Mount Whitney?", "dd": false }
+          ]
+        }
+      ]
+    }
+  ]
+}

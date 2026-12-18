@@ -1,0 +1,143 @@
+{
+  "id": "general-knowledge-1d",
+  "title": "General Knowledge 1D",
+  "final": {
+    "category": "WORLD LANDMARKS",
+    "clue": "Completed in 1889 for a World's Fair, this Paris landmark was the world's tallest structure until the Chrysler Building surpassed it in 1930.",
+    "answer": "What is the Eiffel Tower?"
+  },
+  "rounds": [
+    {
+      "key": "1",
+      "name": "Jeopardy",
+      "categories": [
+        {
+          "name": "THE HUMAN BODY",
+          "clues": [
+            { "value": 200, "clue": "This organ pumps blood through your body.", "answer": "What is the heart?", "dd": false },
+            { "value": 400, "clue": "The femur, found in the thigh, is the longest one of these in the body.", "answer": "What is a bone?", "dd": false },
+            { "value": 600, "clue": "This clear front part of the eye covers the iris and pupil.", "answer": "What is the cornea?", "dd": false },
+            { "value": 800, "clue": "Red blood cells carry oxygen using this iron-rich protein.", "answer": "What is hemoglobin?", "dd": false },
+            { "value": 1000, "clue": "The smallest bones in the body, the hammer, anvil and stirrup, are found in this organ.", "answer": "What is the ear?", "dd": false }
+          ]
+        },
+        {
+          "name": "FAMOUS WOMEN",
+          "clues": [
+            { "value": 200, "clue": "In 1932 this American aviator became the first woman to fly solo across the Atlantic.", "answer": "Who is Amelia Earhart?", "dd": false },
+            { "value": 400, "clue": "This Polish-born scientist won Nobel Prizes in both Physics and Chemistry.", "answer": "Who is Marie Curie?", "dd": false },
+            { "value": 600, "clue": "In 1955 this woman refused to give up her bus seat in Montgomery, Alabama.", "answer": "Who is Rosa Parks?", "dd": false },
+            { "value": 800, "clue": "This British nurse of the Crimean War was nicknamed \"The Lady with the Lamp.\"", "answer": "Who is Florence Nightingale?", "dd": false },
+            { "value": 1000, "clue": "In 1960 Sirimavo Bandaranaike of this island nation became the world's first elected female prime minister.", "answer": "What is Sri Lanka (Ceylon)?", "dd": false }
+          ]
+        },
+        {
+          "name": "ANCIENT CIVILIZATIONS",
+          "clues": [
+            { "value": 200, "clue": "The ancient Egyptians built these massive tombs for their pharaohs at Giza.", "answer": "What are the pyramids?", "dd": false },
+            { "value": 400, "clue": "The Parthenon, a temple to Athena, stands on this hill above Athens.", "answer": "What is the Acropolis?", "dd": false },
+            { "value": 600, "clue": "This Mesopotamian people developed cuneiform, among the earliest known writing systems.", "answer": "Who are the Sumerians?", "dd": false },
+            { "value": 800, "clue": "The Rosetta Stone, key to deciphering hieroglyphs, was inscribed in hieroglyphic, Demotic and this third language.", "answer": "What is Ancient Greek?", "dd": true },
+            { "value": 1000, "clue": "The Inca built the mountaintop citadel of Machu Picchu in the Andes mountains of this country.", "answer": "What is Peru?", "dd": false }
+          ]
+        },
+        {
+          "name": "COMPUTERS",
+          "clues": [
+            { "value": 200, "clue": "A mouse moves this on the screen.", "answer": "What is the cursor (or pointer)?", "dd": false },
+            { "value": 400, "clue": "This company founded by Steve Jobs and Steve Wozniak makes the Mac.", "answer": "What is Apple?", "dd": false },
+            { "value": 600, "clue": "In computing, 8 bits make up one of these.", "answer": "What is a byte?", "dd": false },
+            { "value": 800, "clue": "Tim Berners-Lee is credited with inventing this system, abbreviated WWW.", "answer": "What is the World Wide Web?", "dd": false },
+            { "value": 1000, "clue": "This open-source operating system kernel was first released by Linus Torvalds in 1991.", "answer": "What is Linux?", "dd": false }
+          ]
+        },
+        {
+          "name": "WEATHER",
+          "clues": [
+            { "value": 200, "clue": "A rainbow appears when sunlight passes through these falling drops of water.", "answer": "What is rain (raindrops)?", "dd": false },
+            { "value": 400, "clue": "This instrument measures atmospheric pressure.", "answer": "What is a barometer?", "dd": false },
+            { "value": 600, "clue": "The calm center of a hurricane is called this.", "answer": "What is the eye?", "dd": false },
+            { "value": 800, "clue": "This scale, ranked 1 to 5, rates hurricanes by wind speed.", "answer": "What is the Saffir-Simpson scale?", "dd": false },
+            { "value": 1000, "clue": "These thin, wispy, high-altitude clouds are named from the Latin for \"curl of hair.\"", "answer": "What are cirrus clouds?", "dd": false }
+          ]
+        },
+        {
+          "name": "BIRDS",
+          "clues": [
+            { "value": 200, "clue": "This bird, the largest living, cannot fly but can run very fast.", "answer": "What is the ostrich?", "dd": false },
+            { "value": 400, "clue": "This bird of prey is the national bird of the United States.", "answer": "What is the bald eagle?", "dd": false },
+            { "value": 600, "clue": "This tiny bird can hover and even fly backward by beating its wings rapidly.", "answer": "What is a hummingbird?", "dd": false },
+            { "value": 800, "clue": "Kiwis are native to this country.", "answer": "What is New Zealand?", "dd": false },
+            { "value": 1000, "clue": "The Arctic tern is famed for the longest one of these yearly trips of any animal, pole to pole.", "answer": "What is migration?", "dd": false }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "2",
+      "name": "Double Jeopardy",
+      "categories": [
+        {
+          "name": "SUPERHEROES",
+          "clues": [
+            { "value": 400, "clue": "Clark Kent works as a reporter at this newspaper, the Daily ___.", "answer": "What is the Daily Planet?", "dd": false },
+            { "value": 800, "clue": "Bruce Wayne's butler and guardian figure is this man.", "answer": "Who is Alfred (Pennyworth)?", "dd": false },
+            { "value": 1200, "clue": "Peter Parker was bitten by a radioactive one of these to gain his powers.", "answer": "What is a spider?", "dd": false },
+            { "value": 1600, "clue": "Wonder Woman is from this island home of the Amazons.", "answer": "What is Themyscira (Paradise Island)?", "dd": true },
+            { "value": 2000, "clue": "Marvel's Black Panther is the king of this fictional African nation.", "answer": "What is Wakanda?", "dd": false }
+          ]
+        },
+        {
+          "name": "BODIES OF WATER",
+          "clues": [
+            { "value": 400, "clue": "This is the largest ocean on Earth.", "answer": "What is the Pacific Ocean?", "dd": false },
+            { "value": 800, "clue": "The Great Lakes include Superior, Huron, Michigan, Erie and this one.", "answer": "What is Ontario?", "dd": false },
+            { "value": 1200, "clue": "This sea between Europe and Africa shares its name with the Latin for \"middle of the land.\"", "answer": "What is the Mediterranean Sea?", "dd": false },
+            { "value": 1600, "clue": "At about 1,400 feet below sea level, the surface of this salty lake is Earth's lowest land elevation.", "answer": "What is the Dead Sea?", "dd": false },
+            { "value": 2000, "clue": "Lake Baikal, the world's deepest lake, is in this country.", "answer": "What is Russia?", "dd": false }
+          ]
+        },
+        {
+          "name": "POP CULTURE OF THE 1990s",
+          "clues": [
+            { "value": 400, "clue": "This sitcom about six friends in New York City ran from 1994 to 2004.", "answer": "What is Friends?", "dd": false },
+            { "value": 800, "clue": "These small, handheld digital pets from Japan beeped for food and attention.", "answer": "What are Tamagotchis?", "dd": false },
+            { "value": 1200, "clue": "Leonardo DiCaprio and Kate Winslet starred in this 1997 blockbuster that won 11 Oscars.", "answer": "What is Titanic?", "dd": false },
+            { "value": 1600, "clue": "This Seattle band's 1991 album \"Nevermind\" included \"Smells Like Teen Spirit.\"", "answer": "Who is Nirvana?", "dd": false },
+            { "value": 2000, "clue": "In 1996 this cloned sheep became the first mammal cloned from an adult cell.", "answer": "Who is Dolly?", "dd": false }
+          ]
+        },
+        {
+          "name": "IDIOMS",
+          "clues": [
+            { "value": 400, "clue": "To \"spill the beans\" means to do this with a secret.", "answer": "What is reveal it?", "dd": false },
+            { "value": 800, "clue": "\"Break the ___\" means to ease tension at the start of a social gathering.", "answer": "What is ice?", "dd": false },
+            { "value": 1200, "clue": "When something happens \"once in a blue moon,\" it happens this often.", "answer": "What is rarely?", "dd": false },
+            { "value": 1600, "clue": "\"The elephant in the room\" refers to a big problem that people avoid doing this about.", "answer": "What is discussing (talking about)?", "dd": false },
+            { "value": 2000, "clue": "\"To bite the bullet\" is said to come from soldiers biting down on one during this kind of procedure without anesthesia.", "answer": "What is surgery?", "dd": false }
+          ]
+        },
+        {
+          "name": "INVENTIONS",
+          "clues": [
+            { "value": 400, "clue": "Alexander Graham Bell is credited with inventing this device in 1876.", "answer": "What is the telephone?", "dd": false },
+            { "value": 800, "clue": "Johannes Gutenberg introduced this machine to Europe around 1440.", "answer": "What is the printing press?", "dd": false },
+            { "value": 1200, "clue": "The Wright brothers made their first powered flight in 1903 at this North Carolina location.", "answer": "What is Kitty Hawk?", "dd": false },
+            { "value": 1600, "clue": "Scottish scientist Alexander Fleming discovered this antibiotic in 1928.", "answer": "What is penicillin?", "dd": false },
+            { "value": 2000, "clue": "Percy Spencer invented this kitchen appliance after a candy bar melted in his pocket near radar equipment.", "answer": "What is the microwave oven?", "dd": true }
+          ]
+        },
+        {
+          "name": "WORDS & LANGUAGE",
+          "clues": [
+            { "value": 400, "clue": "This word describes a word that means the opposite of another.", "answer": "What is an antonym?", "dd": false },
+            { "value": 800, "clue": "\"Bonjour\" is a greeting in this language.", "answer": "What is French?", "dd": false },
+            { "value": 1200, "clue": "A word that reads the same forward and backward, like \"level,\" is called this.", "answer": "What is a palindrome?", "dd": false },
+            { "value": 1600, "clue": "Mandarin is the most widely spoken native language; this language is typically ranked second, with about 480 million native speakers.", "answer": "What is Spanish?", "dd": false },
+            { "value": 2000, "clue": "A word like \"buzz\" or \"sizzle\" that imitates the sound it describes is called this.", "answer": "What is onomatopoeia?", "dd": false }
+          ]
+        }
+      ]
+    }
+  ]
+}

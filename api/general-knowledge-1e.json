@@ -1,0 +1,143 @@
+{
+  "id": "general-knowledge-1e",
+  "title": "General Knowledge 1E",
+  "final": {
+    "category": "THE OLYMPICS",
+    "clue": "The first modern Summer Olympic Games, held in 1896, took place in this European capital.",
+    "answer": "What is Athens?"
+  },
+  "rounds": [
+    {
+      "key": "1",
+      "name": "Jeopardy",
+      "categories": [
+        {
+          "name": "U.S. STATES",
+          "clues": [
+            { "value": 200, "clue": "This state, the largest by area, is home to Denali.", "answer": "What is Alaska?", "dd": false },
+            { "value": 400, "clue": "Austin is the capital of this state.", "answer": "What is Texas?", "dd": false },
+            { "value": 600, "clue": "The Grand Canyon is in this Southwestern state.", "answer": "What is Arizona?", "dd": false },
+            { "value": 800, "clue": "This is the only U.S. state made up entirely of islands.", "answer": "What is Hawaii?", "dd": false },
+            { "value": 1000, "clue": "This is the smallest U.S. state by area.", "answer": "What is Rhode Island?", "dd": false }
+          ]
+        },
+        {
+          "name": "MATH & NUMBERS",
+          "clues": [
+            { "value": 200, "clue": "This is the result of multiplying 12 by 12.", "answer": "What is 144?", "dd": false },
+            { "value": 400, "clue": "A triangle's three interior angles add up to this many degrees.", "answer": "What is 180?", "dd": false },
+            { "value": 600, "clue": "This Greek letter represents the ratio of a circle's circumference to its diameter.", "answer": "What is pi?", "dd": false },
+            { "value": 800, "clue": "Numbers divisible only by 1 and themselves, like 7 and 11, are called this.", "answer": "What are prime numbers?", "dd": false },
+            { "value": 1000, "clue": "In the Pythagorean theorem, a squared plus b squared equals this squared.", "answer": "What is c (the hypotenuse)?", "dd": false }
+          ]
+        },
+        {
+          "name": "BROADWAY",
+          "clues": [
+            { "value": 200, "clue": "This long-running musical features a masked man haunting the Paris Opera House.", "answer": "What is The Phantom of the Opera?", "dd": false },
+            { "value": 400, "clue": "This Disney musical based on a 1994 film features the songs \"Circle of Life\" and \"Hakuna Matata.\"", "answer": "What is The Lion King?", "dd": false },
+            { "value": 600, "clue": "\"Hamilton\" was created by and originally starred this man.", "answer": "Who is Lin-Manuel Miranda?", "dd": false },
+            { "value": 800, "clue": "\"Oklahoma!\" was the first collaboration of this songwriting duo, who later wrote \"The Sound of Music.\"", "answer": "Who are Rodgers and Hammerstein?", "dd": true },
+            { "value": 1000, "clue": "This Stephen Sondheim musical about a vengeful barber is subtitled \"The Demon Barber of Fleet Street.\"", "answer": "What is Sweeney Todd?", "dd": false }
+          ]
+        },
+        {
+          "name": "CANDY & SNACKS",
+          "clues": [
+            { "value": 200, "clue": "These chocolate candies \"melt in your mouth, not in your hand.\"", "answer": "What are M&M's?", "dd": false },
+            { "value": 400, "clue": "This sandwich cookie by Nabisco has a creme filling between two chocolate wafers.", "answer": "What is the Oreo?", "dd": false },
+            { "value": 600, "clue": "A s'more combines graham crackers, toasted marshmallow and this sweet.", "answer": "What is chocolate?", "dd": false },
+            { "value": 800, "clue": "Pringles potato crisps are known for being stacked in this shape of container.", "answer": "What is a tube (can)?", "dd": false },
+            { "value": 1000, "clue": "Willy Wonka's candy factory is the setting of this Roald Dahl novel.", "answer": "What is Charlie and the Chocolate Factory?", "dd": false }
+          ]
+        },
+        {
+          "name": "EXPLORERS",
+          "clues": [
+            { "value": 200, "clue": "In 1492 this Italian explorer sailed west under the Spanish flag and reached the Caribbean.", "answer": "Who is Christopher Columbus?", "dd": false },
+            { "value": 400, "clue": "In 1969 this American became the first person to walk on the Moon.", "answer": "Who is Neil Armstrong?", "dd": false },
+            { "value": 600, "clue": "This Portuguese explorer led the first expedition to circumnavigate the globe, though he died in the Philippines.", "answer": "Who is Ferdinand Magellan?", "dd": false },
+            { "value": 800, "clue": "Sir Edmund Hillary and Tenzing Norgay were the first to reach the summit of this mountain in 1953.", "answer": "What is Mount Everest?", "dd": false },
+            { "value": 1000, "clue": "In 1911 this Norwegian explorer led the first expedition to reach the South Pole.", "answer": "Who is Roald Amundsen?", "dd": false }
+          ]
+        },
+        {
+          "name": "GEMS & MINERALS",
+          "clues": [
+            { "value": 200, "clue": "This sparkling gem, the hardest natural substance, is the traditional engagement ring stone.", "answer": "What is a diamond?", "dd": false },
+            { "value": 400, "clue": "This green gemstone is the birthstone for May.", "answer": "What is the emerald?", "dd": false },
+            { "value": 600, "clue": "Rubies and sapphires are both varieties of this mineral.", "answer": "What is corundum?", "dd": false },
+            { "value": 800, "clue": "Gems like pearls are formed inside this type of creature, such as an oyster.", "answer": "What is a mollusk?", "dd": false },
+            { "value": 1000, "clue": "On the Mohs scale of mineral hardness, this soft mineral used in baby powder is number 1.", "answer": "What is talc?", "dd": false }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "2",
+      "name": "Double Jeopardy",
+      "categories": [
+        {
+          "name": "COMEDY",
+          "clues": [
+            { "value": 400, "clue": "This late-night sketch show, set in New York, has aired on NBC since 1975.", "answer": "What is Saturday Night Live?", "dd": false },
+            { "value": 800, "clue": "This British comedy group's \"Flying Circus\" and \"Holy Grail\" made them famous.", "answer": "Who is Monty Python?", "dd": false },
+            { "value": 1200, "clue": "Jerry Seinfeld's TV sitcom was famously described as being \"about\" this.", "answer": "What is nothing?", "dd": false },
+            { "value": 1600, "clue": "Lucille Ball starred with her real-life husband Desi Arnaz in this classic 1950s sitcom.", "answer": "What is I Love Lucy?", "dd": true },
+            { "value": 2000, "clue": "This silent film comedian famously dangled from a clock in 1923's \"Safety Last!\"", "answer": "Who is Harold Lloyd?", "dd": false }
+          ]
+        },
+        {
+          "name": "TRANSPORTATION",
+          "clues": [
+            { "value": 400, "clue": "Henry Ford's Model T was produced on one of these moving factory lines.", "answer": "What is an assembly line?", "dd": false },
+            { "value": 800, "clue": "This famous train ran between Paris and Istanbul and starred in an Agatha Christie mystery.", "answer": "What is the Orient Express?", "dd": false },
+            { "value": 1200, "clue": "Opened in 1883, this New York City suspension bridge spans the East River between Manhattan and Brooklyn.", "answer": "What is the Brooklyn Bridge?", "dd": false },
+            { "value": 1600, "clue": "This supersonic passenger jet, retired in 2003, flew between New York and London in about 3.5 hours.", "answer": "What is the Concorde?", "dd": false },
+            { "value": 2000, "clue": "This canal, opened in 1914, links the Atlantic and Pacific Oceans.", "answer": "What is the Panama Canal?", "dd": false }
+          ]
+        },
+        {
+          "name": "FAMOUS LANDMARKS",
+          "clues": [
+            { "value": 400, "clue": "This giant statue in New York Harbor was a gift from France.", "answer": "What is the Statue of Liberty?", "dd": false },
+            { "value": 800, "clue": "This ancient amphitheater in Rome hosted gladiator contests.", "answer": "What is the Colosseum?", "dd": false },
+            { "value": 1200, "clue": "The Taj Mahal, in Agra, was built by Emperor Shah Jahan as a tomb for this wife.", "answer": "Who is Mumtaz Mahal?", "dd": false },
+            { "value": 1600, "clue": "This tilted tower in Italy is the bell tower of a cathedral in Pisa.", "answer": "What is the Leaning Tower of Pisa?", "dd": false },
+            { "value": 2000, "clue": "Four U.S. presidents are carved into this South Dakota mountain.", "answer": "What is Mount Rushmore?", "dd": false }
+          ]
+        },
+        {
+          "name": "MYTHOLOGY",
+          "clues": [
+            { "value": 400, "clue": "In Greek mythology this god is the king of the gods and wields thunderbolts.", "answer": "Who is Zeus?", "dd": false },
+            { "value": 800, "clue": "The Roman name for the Greek goddess of love, Aphrodite, is this.", "answer": "Who is Venus?", "dd": false },
+            { "value": 1200, "clue": "This hero of Greek myth completed twelve labors.", "answer": "Who is Heracles (Hercules)?", "dd": false },
+            { "value": 1600, "clue": "In Norse mythology this god wields the hammer Mjolnir.", "answer": "Who is Thor?", "dd": false },
+            { "value": 2000, "clue": "This snake-haired Gorgon of Greek myth could turn onlookers to stone and was slain by Perseus.", "answer": "Who is Medusa?", "dd": false }
+          ]
+        },
+        {
+          "name": "LITERATURE",
+          "clues": [
+            { "value": 400, "clue": "This Harper Lee novel features lawyer Atticus Finch.", "answer": "What is To Kill a Mockingbird?", "dd": false },
+            { "value": 800, "clue": "Herman Melville wrote about Captain Ahab's pursuit of this white whale.", "answer": "What is Moby-Dick?", "dd": false },
+            { "value": 1200, "clue": "This Jane Austen novel features Elizabeth Bennet and Mr. Darcy.", "answer": "What is Pride and Prejudice?", "dd": false },
+            { "value": 1600, "clue": "George Orwell's 1949 dystopian novel gave us the phrase \"Big Brother is watching you.\"", "answer": "What is 1984?", "dd": false },
+            { "value": 2000, "clue": "Russian author Leo Tolstoy wrote this epic novel set during the Napoleonic Wars.", "answer": "What is War and Peace?", "dd": true }
+          ]
+        },
+        {
+          "name": "SCIENCE",
+          "clues": [
+            { "value": 400, "clue": "This planet is known as the Red Planet.", "answer": "What is Mars?", "dd": false },
+            { "value": 800, "clue": "The chemical symbol for gold is these two letters.", "answer": "What is Au?", "dd": false },
+            { "value": 1200, "clue": "This force, described by Isaac Newton, pulls objects toward each other based on their mass.", "answer": "What is gravity?", "dd": false },
+            { "value": 1600, "clue": "Plants make food from sunlight in this process.", "answer": "What is photosynthesis?", "dd": false },
+            { "value": 2000, "clue": "This is the most abundant gas in Earth's atmosphere, making up about 78 percent.", "answer": "What is nitrogen?", "dd": false }
+          ]
+        }
+      ]
+    }
+  ]
+}

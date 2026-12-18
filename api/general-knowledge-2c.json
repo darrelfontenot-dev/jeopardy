@@ -1,0 +1,143 @@
+{
+  "id": "general-knowledge-2c",
+  "title": "General Knowledge 2C",
+  "final": {
+    "category": "EXPLORATION",
+    "clue": "This Portuguese navigator died in the Philippines in 1521 during an expedition whose surviving ship completed the first circumnavigation of the globe.",
+    "answer": "Who is Ferdinand Magellan?"
+  },
+  "rounds": [
+    {
+      "key": "1",
+      "name": "Jeopardy",
+      "categories": [
+        {
+          "name": "LAW & GOVERNMENT",
+          "clues": [
+            { "value": 200, "clue": "The U.S. Supreme Court currently has this many justices.", "answer": "What is nine?", "dd": false },
+            { "value": 400, "clue": "This Latin writ, meaning \"you shall have the body,\" protects against unlawful imprisonment.", "answer": "What is habeas corpus?", "dd": false },
+            { "value": 600, "clue": "This 1966 Supreme Court case requires police to inform suspects of their rights before questioning.", "answer": "What is Miranda v. Arizona?", "dd": false },
+            { "value": 800, "clue": "Ratified in 1865, this constitutional amendment abolished slavery.", "answer": "What is the 13th Amendment?", "dd": false },
+            { "value": 1000, "clue": "As Chief Justice, he wrote the 1803 Marbury v. Madison opinion establishing judicial review.", "answer": "Who is John Marshall?", "dd": false }
+          ]
+        },
+        {
+          "name": "NOBEL PRIZES",
+          "clues": [
+            { "value": 200, "clue": "The prizes were established in the will of this Swedish inventor of dynamite.", "answer": "Who is Alfred Nobel?", "dd": false },
+            { "value": 400, "clue": "Marie Curie won Nobel Prizes in these two fields.", "answer": "What are Physics and Chemistry?", "dd": false },
+            { "value": 600, "clue": "Einstein's 1921 Physics prize was for his explanation of this effect, not relativity.", "answer": "What is the photoelectric effect?", "dd": false },
+            { "value": 800, "clue": "This British wartime leader won the 1953 Nobel Prize in Literature.", "answer": "Who is Winston Churchill?", "dd": false },
+            { "value": 1000, "clue": "This French existentialist declined the 1964 Nobel Prize in Literature.", "answer": "Who is Jean-Paul Sartre?", "dd": false }
+          ]
+        },
+        {
+          "name": "MATHEMATICS",
+          "clues": [
+            { "value": 200, "clue": "A triangle with three sides of different lengths is called this.", "answer": "What is scalene?", "dd": false },
+            { "value": 400, "clue": "In this sequence, each number is the sum of the previous two: 1, 1, 2, 3, 5, 8...", "answer": "What is the Fibonacci sequence?", "dd": false },
+            { "value": 600, "clue": "The Pythagorean theorem states that a² + b² equals this squared.", "answer": "What is c (the hypotenuse)?", "dd": false },
+            { "value": 800, "clue": "This Greek mathematician, called the \"father of geometry,\" wrote the Elements.", "answer": "Who is Euclid?", "dd": true },
+            { "value": 1000, "clue": "The constant e, about 2.718, is named for this Swiss mathematician, who also introduced the notation f(x).", "answer": "Who is Leonhard Euler?", "dd": false }
+          ]
+        },
+        {
+          "name": "ARCHITECTURE",
+          "clues": [
+            { "value": 200, "clue": "This American architect designed Fallingwater and New York's Guggenheim Museum.", "answer": "Who is Frank Lloyd Wright?", "dd": false },
+            { "value": 400, "clue": "Pointed arches, ribbed vaults, and flying buttresses characterize this medieval style.", "answer": "What is Gothic?", "dd": false },
+            { "value": 600, "clue": "This Catalan architect began the Sagrada Família in Barcelona.", "answer": "Who is Antoni Gaudí?", "dd": false },
+            { "value": 800, "clue": "This Renaissance architect designed the great dome of Florence Cathedral.", "answer": "Who is Filippo Brunelleschi?", "dd": false },
+            { "value": 1000, "clue": "After the Great Fire of 1666, this man rebuilt St. Paul's Cathedral in London.", "answer": "Who is Sir Christopher Wren?", "dd": false }
+          ]
+        },
+        {
+          "name": "ANCIENT GREECE & ROME",
+          "clues": [
+            { "value": 200, "clue": "In 490 BC the Athenians defeated a Persian army at this battle.", "answer": "What is Marathon?", "dd": false },
+            { "value": 400, "clue": "In 49 BC this Roman general crossed the Rubicon with his army.", "answer": "Who is Julius Caesar?", "dd": false },
+            { "value": 600, "clue": "This Spartan king died leading a last stand at Thermopylae.", "answer": "Who is Leonidas?", "dd": false },
+            { "value": 800, "clue": "This Athenian statesman presided over the city's Golden Age and delivered a famous funeral oration.", "answer": "Who is Pericles?", "dd": false },
+            { "value": 1000, "clue": "This Roman emperor created the Tetrarchy, dividing rule among four men, around 293 AD.", "answer": "Who is Diocletian?", "dd": false }
+          ]
+        },
+        {
+          "name": "LITERATURE CLASSICS",
+          "clues": [
+            { "value": 200, "clue": "In Dickens's Great Expectations, this orphan is the protagonist.", "answer": "Who is Pip?", "dd": false },
+            { "value": 400, "clue": "Cervantes's knight who tilts at windmills has this name.", "answer": "Who is Don Quixote?", "dd": false },
+            { "value": 600, "clue": "In Dostoevsky's Crime and Punishment, this student murders a pawnbroker.", "answer": "Who is Raskolnikov?", "dd": false },
+            { "value": 800, "clue": "James Joyce's Ulysses takes place over a single day in June 1904 in this city.", "answer": "What is Dublin?", "dd": false },
+            { "value": 1000, "clue": "Gabriel García Márquez set this novel in the fictional town of Macondo.", "answer": "What is One Hundred Years of Solitude?", "dd": false }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "2",
+      "name": "Double Jeopardy",
+      "categories": [
+        {
+          "name": "LINGUISTICS",
+          "clues": [
+            { "value": 400, "clue": "This is the language with the most native speakers in the world.", "answer": "What is Mandarin Chinese?", "dd": false },
+            { "value": 800, "clue": "English, Hindi, and Russian all belong to this vast language family.", "answer": "What is Indo-European?", "dd": false },
+            { "value": 1200, "clue": "This MIT linguist proposed the theory of universal grammar.", "answer": "Who is Noam Chomsky?", "dd": false },
+            { "value": 1600, "clue": "Spoken in Spain and France, this language is an isolate unrelated to any other living language.", "answer": "What is Basque?", "dd": true },
+            { "value": 2000, "clue": "In 1952 Michael Ventris showed that the Linear B script recorded this language.", "answer": "What is Greek (Mycenaean Greek)?", "dd": false }
+          ]
+        },
+        {
+          "name": "BIOLOGY",
+          "clues": [
+            { "value": 400, "clue": "This organelle is called the \"powerhouse of the cell.\"", "answer": "What is the mitochondrion?", "dd": false },
+            { "value": 800, "clue": "This Augustinian friar founded genetics through experiments on pea plants.", "answer": "Who is Gregor Mendel?", "dd": false },
+            { "value": 1200, "clue": "Mushrooms and yeasts belong to this biological kingdom.", "answer": "What is Fungi?", "dd": false },
+            { "value": 1600, "clue": "In RNA, adenine pairs with this base, which replaces thymine.", "answer": "What is uracil?", "dd": false },
+            { "value": 2000, "clue": "The Krebs cycle takes place in this inner compartment of the mitochondrion.", "answer": "What is the matrix?", "dd": false }
+          ]
+        },
+        {
+          "name": "ART HISTORY",
+          "clues": [
+            { "value": 400, "clue": "This Dutch Post-Impressionist painted The Starry Night.", "answer": "Who is Vincent van Gogh?", "dd": false },
+            { "value": 800, "clue": "Picasso's 1937 painting Guernica depicts the bombing of a town during this country's civil war.", "answer": "What is Spain?", "dd": false },
+            { "value": 1200, "clue": "Botticelli's The Birth of this goddess shows her arriving on a shell.", "answer": "Who is Venus?", "dd": false },
+            { "value": 1600, "clue": "This movement took its name from Monet's Impression, Sunrise.", "answer": "What is Impressionism?", "dd": false },
+            { "value": 2000, "clue": "This early Netherlandish painter created The Arnolfini Portrait in 1434.", "answer": "Who is Jan van Eyck?", "dd": false }
+          ]
+        },
+        {
+          "name": "WORLD RELIGIONS",
+          "clues": [
+            { "value": 400, "clue": "Muslims believe this holy book was revealed to the Prophet Muhammad.", "answer": "What is the Quran?", "dd": false },
+            { "value": 800, "clue": "Hindus, Sikhs, and Jains celebrate this \"festival of lights.\"", "answer": "What is Diwali?", "dd": false },
+            { "value": 1200, "clue": "Born in 1469, Guru Nanak founded this religion in Punjab.", "answer": "What is Sikhism?", "dd": false },
+            { "value": 1600, "clue": "Japan's indigenous religion centers on spirits called kami.", "answer": "What is Shinto?", "dd": false },
+            { "value": 2000, "clue": "Zoroastrianism's supreme deity is this \"Wise Lord.\"", "answer": "Who is Ahura Mazda?", "dd": false }
+          ]
+        },
+        {
+          "name": "U.S. PRESIDENTS",
+          "clues": [
+            { "value": 400, "clue": "In 1974 he became the only U.S. president to resign.", "answer": "Who is Richard Nixon?", "dd": false },
+            { "value": 800, "clue": "He was elected president four times.", "answer": "Who is Franklin D. Roosevelt?", "dd": false },
+            { "value": 1200, "clue": "This president completed the Louisiana Purchase in 1803.", "answer": "Who is Thomas Jefferson?", "dd": false },
+            { "value": 1600, "clue": "This Pennsylvanian, the 15th president, is the only one never to marry.", "answer": "Who is James Buchanan?", "dd": false },
+            { "value": 2000, "clue": "He is the only president to serve two non-consecutive terms.", "answer": "Who is Grover Cleveland?", "dd": true }
+          ]
+        },
+        {
+          "name": "SPACE EXPLORATION",
+          "clues": [
+            { "value": 400, "clue": "In 1961 this Soviet cosmonaut became the first human in space.", "answer": "Who is Yuri Gagarin?", "dd": false },
+            { "value": 800, "clue": "The USSR launched this first artificial satellite in 1957.", "answer": "What is Sputnik 1?", "dd": false },
+            { "value": 1200, "clue": "He orbited the Moon alone in the Apollo 11 command module while Armstrong and Aldrin landed.", "answer": "Who is Michael Collins?", "dd": false },
+            { "value": 1600, "clue": "In 1963 this Soviet cosmonaut became the first woman in space.", "answer": "Who is Valentina Tereshkova?", "dd": false },
+            { "value": 2000, "clue": "He commanded Apollo 17 in 1972 and was the last person to walk on the Moon.", "answer": "Who is Gene Cernan?", "dd": false }
+          ]
+        }
+      ]
+    }
+  ]
+}

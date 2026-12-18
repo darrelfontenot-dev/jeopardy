@@ -1,0 +1,143 @@
+{
+  "id": "general-knowledge-1c",
+  "title": "General Knowledge 1C",
+  "final": {
+    "category": "ANCIENT WONDERS",
+    "clue": "Built around 2560 BC, this is the only one of the Seven Wonders of the Ancient World still largely standing.",
+    "answer": "What is the Great Pyramid of Giza?"
+  },
+  "rounds": [
+    {
+      "key": "1",
+      "name": "Jeopardy",
+      "categories": [
+        {
+          "name": "WORLD CAPITALS",
+          "clues": [
+            { "value": 200, "clue": "This city is the capital of France.", "answer": "What is Paris?", "dd": false },
+            { "value": 400, "clue": "This city on the Ottawa River is the capital of Canada.", "answer": "What is Ottawa?", "dd": false },
+            { "value": 600, "clue": "The Great Pyramids stand near this capital of Egypt.", "answer": "What is Cairo?", "dd": false },
+            { "value": 800, "clue": "This city, not Istanbul, is the capital of Turkey.", "answer": "What is Ankara?", "dd": false },
+            { "value": 1000, "clue": "Despite larger cities like Zurich and Geneva, this is Switzerland's capital.", "answer": "What is Bern?", "dd": false }
+          ]
+        },
+        {
+          "name": "CHEMISTRY",
+          "clues": [
+            { "value": 200, "clue": "The chemical symbol for gold is these two letters.", "answer": "What is Au?", "dd": false },
+            { "value": 400, "clue": "The chemical formula H2O stands for this.", "answer": "What is water?", "dd": false },
+            { "value": 600, "clue": "About 78% of Earth's atmosphere is this gas.", "answer": "What is nitrogen?", "dd": false },
+            { "value": 800, "clue": "With atomic number 6, this element is the basis of all organic chemistry.", "answer": "What is carbon?", "dd": false },
+            { "value": 1000, "clue": "This metal with the chemical symbol W has the highest melting point of any metal and is used in light bulb filaments.", "answer": "What is tungsten?", "dd": false }
+          ]
+        },
+        {
+          "name": "FAMOUS DUOS",
+          "clues": [
+            { "value": 200, "clue": "Batman's young sidekick has this name.", "answer": "Who is Robin?", "dd": false },
+            { "value": 400, "clue": "Meriwether Lewis led an expedition west with this partner.", "answer": "Who is William Clark?", "dd": false },
+            { "value": 600, "clue": "Paul Simon's folk-rock partner on \"The Sound of Silence\" was Art with this last name.", "answer": "Who is Garfunkel?", "dd": false },
+            { "value": 800, "clue": "Stan Laurel's comedy partner was this man, the heavier half of the duo.", "answer": "Who is Oliver Hardy?", "dd": true },
+            { "value": 1000, "clue": "W.S. Gilbert wrote the libretti and this composer wrote the music for comic operas like The Mikado.", "answer": "Who is Arthur Sullivan?", "dd": false }
+          ]
+        },
+        {
+          "name": "BOARD GAMES",
+          "clues": [
+            { "value": 200, "clue": "In this game you collect properties like Boardwalk and Park Place.", "answer": "What is Monopoly?", "dd": false },
+            { "value": 400, "clue": "Colonel Mustard, Miss Scarlett and Professor Plum are suspects in this mystery game.", "answer": "What is Clue?", "dd": false },
+            { "value": 600, "clue": "In chess, this piece moves only diagonally.", "answer": "What is the bishop?", "dd": false },
+            { "value": 800, "clue": "Architect Alfred Butts invented this word game with lettered tiles in the 1930s.", "answer": "What is Scrabble?", "dd": false },
+            { "value": 1000, "clue": "Klaus Teuber's 1995 German game has players build roads and settlements on an island of hexagonal tiles.", "answer": "What is Catan?", "dd": false }
+          ]
+        },
+        {
+          "name": "ARCHITECTURE",
+          "clues": [
+            { "value": 200, "clue": "Gustave Eiffel's company built this iron tower for the 1889 World's Fair in Paris.", "answer": "What is the Eiffel Tower?", "dd": false },
+            { "value": 400, "clue": "The famous leaning tower stands in this Italian city.", "answer": "What is Pisa?", "dd": false },
+            { "value": 600, "clue": "This American architect designed Fallingwater, a house built over a waterfall in Pennsylvania.", "answer": "Who is Frank Lloyd Wright?", "dd": false },
+            { "value": 800, "clue": "Pointed arches, ribbed vaults and flying buttresses are hallmarks of this medieval style.", "answer": "What is Gothic?", "dd": false },
+            { "value": 1000, "clue": "This Catalan architect designed Barcelona's unfinished Sagrada Família basilica.", "answer": "Who is Antoni Gaudí?", "dd": false }
+          ]
+        },
+        {
+          "name": "RELIGION",
+          "clues": [
+            { "value": 200, "clue": "This is the holy book of Islam.", "answer": "What is the Quran?", "dd": false },
+            { "value": 400, "clue": "This Jewish festival of lights lasts eight nights and is celebrated with a menorah.", "answer": "What is Hanukkah?", "dd": false },
+            { "value": 600, "clue": "Siddhartha Gautama founded this religion in ancient India.", "answer": "What is Buddhism?", "dd": false },
+            { "value": 800, "clue": "This festival of lights is celebrated by Hindus, Sikhs and Jains each autumn.", "answer": "What is Diwali?", "dd": false },
+            { "value": 1000, "clue": "The Sikh holy scripture, considered the eternal living Guru, has this name.", "answer": "What is the Guru Granth Sahib?", "dd": false }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "2",
+      "name": "Double Jeopardy",
+      "categories": [
+        {
+          "name": "THE OLYMPICS",
+          "clues": [
+            { "value": 400, "clue": "The first modern Summer Olympics were held in 1896 in this Greek capital.", "answer": "What is Athens?", "dd": false },
+            { "value": 800, "clue": "The Olympic flag has this many interlocking rings.", "answer": "What is five?", "dd": false },
+            { "value": 1200, "clue": "At the 1936 Games in this city, Jesse Owens won four gold medals.", "answer": "What is Berlin?", "dd": false },
+            { "value": 1600, "clue": "This American swimmer holds the record for most Olympic medals with 28, including 23 golds.", "answer": "Who is Michael Phelps?", "dd": true },
+            { "value": 2000, "clue": "In 1976 Romania's Nadia Comăneci scored the first perfect 10 in this Olympic sport.", "answer": "What is gymnastics?", "dd": false }
+          ]
+        },
+        {
+          "name": "CURRENCY",
+          "clues": [
+            { "value": 400, "clue": "Japan's currency is this.", "answer": "What is the yen?", "dd": false },
+            { "value": 800, "clue": "The official name of the United Kingdom's currency is the pound this.", "answer": "What is sterling?", "dd": false },
+            { "value": 1200, "clue": "South Africa's currency shares its name with a ridge of gold-bearing land near Johannesburg.", "answer": "What is the rand?", "dd": false },
+            { "value": 1600, "clue": "Switzerland uses this currency, abbreviated CHF.", "answer": "What is the franc?", "dd": false },
+            { "value": 2000, "clue": "Poland's currency, whose name means \"golden,\" is this.", "answer": "What is the zloty?", "dd": false }
+          ]
+        },
+        {
+          "name": "FAMOUS QUOTES",
+          "clues": [
+            { "value": 400, "clue": "\"To be, or not to be, that is the question\" is from this Shakespeare play.", "answer": "What is Hamlet?", "dd": false },
+            { "value": 800, "clue": "He said \"Ask not what your country can do for you\" in his 1961 inaugural address.", "answer": "Who is John F. Kennedy?", "dd": false },
+            { "value": 1200, "clue": "\"Veni, vidi, vici\" (\"I came, I saw, I conquered\") is attributed to this Roman leader.", "answer": "Who is Julius Caesar?", "dd": false },
+            { "value": 1600, "clue": "\"Let them eat cake\" is famously, though probably wrongly, attributed to this French queen.", "answer": "Who is Marie Antoinette?", "dd": false },
+            { "value": 2000, "clue": "T.S. Eliot's poem \"The Hollow Men\" ends \"This is the way the world ends, not with a bang but\" this.", "answer": "What is a whimper?", "dd": false }
+          ]
+        },
+        {
+          "name": "THE WILD WEST",
+          "clues": [
+            { "value": 400, "clue": "This young outlaw, born Henry McCarty, was killed by Sheriff Pat Garrett in 1881.", "answer": "Who is Billy the Kid?", "dd": false },
+            { "value": 800, "clue": "The 1881 Gunfight at the O.K. Corral took place in this Arizona town.", "answer": "What is Tombstone?", "dd": false },
+            { "value": 1200, "clue": "This dentist-turned-gambler was Wyatt Earp's friend and fought beside him at the O.K. Corral.", "answer": "Who is Doc Holliday?", "dd": false },
+            { "value": 1600, "clue": "In 1860 and 1861 riders on this service carried mail between Missouri and California in about ten days.", "answer": "What is the Pony Express?", "dd": false },
+            { "value": 2000, "clue": "In 1876 Sitting Bull and Crazy Horse's forces defeated Custer at this battle in Montana Territory.", "answer": "What is the Battle of the Little Bighorn?", "dd": false }
+          ]
+        },
+        {
+          "name": "WEATHER & NATURE",
+          "clues": [
+            { "value": 400, "clue": "A rainbow is traditionally said to have this many colors.", "answer": "What is seven?", "dd": false },
+            { "value": 800, "clue": "Hurricanes are rated from 1 to 5 on this wind scale named for two men.", "answer": "What is the Saffir-Simpson scale?", "dd": false },
+            { "value": 1200, "clue": "This California species is the tallest type of tree on Earth.", "answer": "What is the coast redwood?", "dd": false },
+            { "value": 1600, "clue": "This instrument measures atmospheric pressure to help forecast weather.", "answer": "What is a barometer?", "dd": false },
+            { "value": 2000, "clue": "Tornadoes are rated EF0 to EF5 on this scale named for meteorologist Ted Fujita.", "answer": "What is the Enhanced Fujita scale?", "dd": true }
+          ]
+        },
+        {
+          "name": "FAIRY TALES",
+          "clues": [
+            { "value": 400, "clue": "She lost a glass slipper while fleeing the prince's ball at midnight.", "answer": "Who is Cinderella?", "dd": false },
+            { "value": 800, "clue": "In \"The Three Little Pigs,\" this character huffs and puffs and blows houses down.", "answer": "Who is the Big Bad Wolf?", "dd": false },
+            { "value": 1200, "clue": "This Danish author wrote \"The Ugly Duckling\" and \"The Little Mermaid.\"", "answer": "Who is Hans Christian Andersen?", "dd": false },
+            { "value": 1600, "clue": "Jacob and Wilhelm, collectors of \"Hansel and Gretel\" and \"Snow White,\" were these brothers.", "answer": "Who are the Brothers Grimm?", "dd": false },
+            { "value": 2000, "clue": "In this Grimm tale, an imp spins straw into gold for a miller's daughter until she learns his name.", "answer": "Who is Rumpelstiltskin?", "dd": false }
+          ]
+        }
+      ]
+    }
+  ]
+}

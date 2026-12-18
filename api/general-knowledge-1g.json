@@ -1,0 +1,143 @@
+{
+  "id": "general-knowledge-1g",
+  "title": "General Knowledge 1G",
+  "final": {
+    "category": "INVENTIONS",
+    "clue": "In 1876 this Scottish-born inventor was granted the patent for the telephone.",
+    "answer": "Who is Alexander Graham Bell?"
+  },
+  "rounds": [
+    {
+      "key": "1",
+      "name": "Jeopardy",
+      "categories": [
+        {
+          "name": "EUROPE",
+          "clues": [
+            { "value": 200, "clue": "This city is the capital of France.", "answer": "What is Paris?", "dd": false },
+            { "value": 400, "clue": "This city is the capital of Spain.", "answer": "What is Madrid?", "dd": false },
+            { "value": 600, "clue": "Budapest, the capital of Hungary, is split by this river.", "answer": "What is the Danube?", "dd": false },
+            { "value": 800, "clue": "Lisbon is the capital of this Iberian country.", "answer": "What is Portugal?", "dd": false },
+            { "value": 1000, "clue": "This Russian mountain range is traditionally considered the boundary between Europe and Asia.", "answer": "What are the Urals?", "dd": false }
+          ]
+        },
+        {
+          "name": "ASIA",
+          "clues": [
+            { "value": 200, "clue": "At 29,000-plus feet, this is the tallest mountain in the world.", "answer": "What is Mount Everest?", "dd": false },
+            { "value": 400, "clue": "This city is the capital of South Korea.", "answer": "What is Seoul?", "dd": false },
+            { "value": 600, "clue": "Kathmandu is the capital of this Himalayan nation.", "answer": "What is Nepal?", "dd": false },
+            { "value": 800, "clue": "This Central Asian inland sea, shared by Kazakhstan and Uzbekistan, has shrunk dramatically since the 1960s.", "answer": "What is the Aral Sea?", "dd": false },
+            { "value": 1000, "clue": "This island nation off India's southern tip was known as Ceylon until 1972.", "answer": "What is Sri Lanka?", "dd": false }
+          ]
+        },
+        {
+          "name": "NURSERY RHYMES",
+          "clues": [
+            { "value": 200, "clue": "Humpty Dumpty sat on one of these.", "answer": "What is a wall?", "dd": false },
+            { "value": 400, "clue": "Jack and Jill went up this to fetch a pail of water.", "answer": "What is a hill?", "dd": false },
+            { "value": 600, "clue": "Little Miss Muffet sat on this, eating her curds and whey.", "answer": "What is a tuffet?", "dd": false },
+            { "value": 800, "clue": "Old King Cole called for his pipe, his bowl and this trio of musicians.", "answer": "Who are his fiddlers three?", "dd": true },
+            { "value": 1000, "clue": "In \"Sing a Song of Sixpence,\" four and twenty blackbirds were baked in this.", "answer": "What is a pie?", "dd": false }
+          ]
+        },
+        {
+          "name": "DANCE",
+          "clues": [
+            { "value": 200, "clue": "Tchaikovsky composed the music for the ballet Swan Lake and this one about a toy soldier-like holiday figure.", "answer": "What is The Nutcracker?", "dd": false },
+            { "value": 400, "clue": "This sultry partner dance originated in Argentina.", "answer": "What is the tango?", "dd": false },
+            { "value": 600, "clue": "Dancers of this Spanish style use castanets and stomping footwork.", "answer": "What is flamenco?", "dd": false },
+            { "value": 800, "clue": "This lively Brazilian dance is a highlight of Rio's Carnival.", "answer": "What is the samba?", "dd": false },
+            { "value": 1000, "clue": "In ballet, a plié is a movement in which the dancer does this with the knees.", "answer": "What is bend?", "dd": false }
+          ]
+        },
+        {
+          "name": "TREES & PLANTS",
+          "clues": [
+            { "value": 200, "clue": "Acorns are the nuts of this mighty tree.", "answer": "What is the oak?", "dd": false },
+            { "value": 400, "clue": "Pancake syrup is made from the sap of this tree, whose leaf is on Canada's flag.", "answer": "What is the maple?", "dd": false },
+            { "value": 600, "clue": "This pigment gives leaves their green color.", "answer": "What is chlorophyll?", "dd": false },
+            { "value": 800, "clue": "Wine bottle stoppers are made from the bark of this type of oak.", "answer": "What is the cork oak?", "dd": false },
+            { "value": 1000, "clue": "Some individual trees of this long-lived pine species, found in California's White Mountains, are over 4,000 years old.", "answer": "What is the bristlecone pine?", "dd": false }
+          ]
+        },
+        {
+          "name": "MONEY & BUSINESS",
+          "clues": [
+            { "value": 200, "clue": "This is the basic unit of currency in Japan.", "answer": "What is the yen?", "dd": false },
+            { "value": 400, "clue": "The currency of the United Kingdom is this.", "answer": "What is the pound sterling?", "dd": false },
+            { "value": 600, "clue": "He co-founded Microsoft in 1975 with Paul Allen.", "answer": "Who is Bill Gates?", "dd": false },
+            { "value": 800, "clue": "The New York Stock Exchange is located on this famous Lower Manhattan street.", "answer": "What is Wall Street?", "dd": false },
+            { "value": 1000, "clue": "Adam Smith's 1776 book on economics is titled this.", "answer": "What is The Wealth of Nations?", "dd": false }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "2",
+      "name": "Double Jeopardy",
+      "categories": [
+        {
+          "name": "ROMAN NUMERALS & ALPHABETS",
+          "clues": [
+            { "value": 400, "clue": "The Roman numeral XII equals this number.", "answer": "What is 12?", "dd": false },
+            { "value": 800, "clue": "This is the last letter of the Greek alphabet.", "answer": "What is omega?", "dd": false },
+            { "value": 1200, "clue": "The year 1990 in Roman numerals is this.", "answer": "What is MCMXC?", "dd": false },
+            { "value": 1600, "clue": "This is the first letter of the Hebrew alphabet, whose name is sometimes used for a cow or ox.", "answer": "What is aleph?", "dd": true },
+            { "value": 2000, "clue": "In Roman numerals, DCLXVI equals this number, the \"number of the beast.\"", "answer": "What is 666?", "dd": false }
+          ]
+        },
+        {
+          "name": "MEDICINE",
+          "clues": [
+            { "value": 400, "clue": "A cardiologist specializes in diseases of this organ.", "answer": "What is the heart?", "dd": false },
+            { "value": 800, "clue": "This English physician developed the first smallpox vaccine in 1796.", "answer": "Who is Edward Jenner?", "dd": false },
+            { "value": 1200, "clue": "People with diabetes have problems with this hormone produced by the pancreas.", "answer": "What is insulin?", "dd": false },
+            { "value": 1600, "clue": "This Scottish scientist discovered penicillin in 1928.", "answer": "Who is Alexander Fleming?", "dd": false },
+            { "value": 2000, "clue": "The stapes, the smallest bone in the human body, is found in this organ.", "answer": "What is the ear?", "dd": false }
+          ]
+        },
+        {
+          "name": "AFRICA",
+          "clues": [
+            { "value": 400, "clue": "This city is the capital of Egypt.", "answer": "What is Cairo?", "dd": false },
+            { "value": 800, "clue": "At about 19,341 feet, this Tanzanian peak is Africa's tallest mountain.", "answer": "What is Mount Kilimanjaro?", "dd": false },
+            { "value": 1200, "clue": "Lake Victoria is bordered by Uganda, Kenya and this country.", "answer": "What is Tanzania?", "dd": false },
+            { "value": 1600, "clue": "With over 200 million people, this West African country is Africa's most populous.", "answer": "What is Nigeria?", "dd": false },
+            { "value": 2000, "clue": "Ouagadougou is the capital of this landlocked West African country.", "answer": "What is Burkina Faso?", "dd": false }
+          ]
+        },
+        {
+          "name": "TOYS",
+          "clues": [
+            { "value": 400, "clue": "These interlocking plastic bricks were created by a company in Denmark.", "answer": "What is LEGO?", "dd": false },
+            { "value": 800, "clue": "This Hungarian architecture professor invented a famous colorful puzzle cube in 1974.", "answer": "Who is Ernő Rubik?", "dd": false },
+            { "value": 1200, "clue": "This company makes Barbie dolls and Hot Wheels cars.", "answer": "What is Mattel?", "dd": false },
+            { "value": 1600, "clue": "The teddy bear was named after this U.S. president, who refused to shoot a bear cub on a 1902 hunting trip.", "answer": "Who is Theodore Roosevelt?", "dd": false },
+            { "value": 2000, "clue": "Play-Doh was originally sold as this type of household product.", "answer": "What is wallpaper cleaner?", "dd": false }
+          ]
+        },
+        {
+          "name": "LANDMARKS",
+          "clues": [
+            { "value": 400, "clue": "The Eiffel Tower stands in this city.", "answer": "What is Paris?", "dd": false },
+            { "value": 800, "clue": "The Taj Mahal, a white marble tomb, is located in this country.", "answer": "What is India?", "dd": false },
+            { "value": 1200, "clue": "The Colosseum, an ancient amphitheater, is found in this Italian city.", "answer": "What is Rome?", "dd": false },
+            { "value": 1600, "clue": "Built over centuries to defend against invaders, the Great Wall stretches across this country.", "answer": "What is China?", "dd": false },
+            { "value": 2000, "clue": "This Catalan architect designed the unfinished Sagrada Família basilica in Barcelona.", "answer": "Who is Antoni Gaudí?", "dd": true }
+          ]
+        },
+        {
+          "name": "WORLD GEOGRAPHY",
+          "clues": [
+            { "value": 400, "clue": "This is the largest country in the world by area.", "answer": "What is Russia?", "dd": false },
+            { "value": 800, "clue": "Mount Fuji is the highest mountain in this country.", "answer": "What is Japan?", "dd": false },
+            { "value": 1200, "clue": "This city is the capital of Thailand.", "answer": "What is Bangkok?", "dd": false },
+            { "value": 1600, "clue": "This tiny principality lies in the Pyrenees between France and Spain.", "answer": "What is Andorra?", "dd": false },
+            { "value": 2000, "clue": "This tiny landlocked principality lies between Austria and Switzerland.", "answer": "What is Liechtenstein?", "dd": false }
+          ]
+        }
+      ]
+    }
+  ]
+}

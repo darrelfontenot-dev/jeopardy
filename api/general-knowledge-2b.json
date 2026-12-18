@@ -1,0 +1,143 @@
+{
+  "id": "general-knowledge-2b",
+  "title": "General Knowledge 2B",
+  "final": {
+    "category": "ANCIENT WONDERS",
+    "clue": "Of the Seven Wonders of the Ancient World, this is the only one still largely standing today.",
+    "answer": "What is the Great Pyramid of Giza?"
+  },
+  "rounds": [
+    {
+      "key": "1",
+      "name": "Jeopardy",
+      "categories": [
+        {
+          "name": "PHILOSOPHY",
+          "clues": [
+            { "value": 200, "clue": "\"Cogito, ergo sum\" (\"I think, therefore I am\") is the best-known line of this French philosopher.", "answer": "Who is René Descartes?", "dd": false },
+            { "value": 400, "clue": "In Leviathan, this English philosopher described life without government as \"nasty, brutish, and short.\"", "answer": "Who is Thomas Hobbes?", "dd": false },
+            { "value": 600, "clue": "This German philosopher of Königsberg wrote the Critique of Pure Reason.", "answer": "Who is Immanuel Kant?", "dd": false },
+            { "value": 800, "clue": "This student of Plato tutored Alexander the Great and founded the Lyceum.", "answer": "Who is Aristotle?", "dd": false },
+            { "value": 1000, "clue": "This Danish thinker, often called the father of existentialism, wrote Fear and Trembling.", "answer": "Who is Søren Kierkegaard?", "dd": false }
+          ]
+        },
+        {
+          "name": "OPERA & CLASSICAL MUSIC",
+          "clues": [
+            { "value": 200, "clue": "This Austrian composer wrote the operas The Magic Flute and Don Giovanni.", "answer": "Who is Mozart?", "dd": false },
+            { "value": 400, "clue": "Georges Bizet's opera about a fiery cigarette-factory worker in Seville bears this title.", "answer": "What is Carmen?", "dd": false },
+            { "value": 600, "clue": "Beethoven's Ninth Symphony ends with a choral setting of Schiller's \"Ode to\" this emotion.", "answer": "What is Joy?", "dd": false },
+            { "value": 800, "clue": "This is the final opera in Wagner's four-part Ring cycle, following Siegfried.", "answer": "What is Götterdämmerung (Twilight of the Gods)?", "dd": false },
+            { "value": 1000, "clue": "Puccini died before finishing this opera, which Franco Alfano completed and which premiered in 1926.", "answer": "What is Turandot?", "dd": false }
+          ]
+        },
+        {
+          "name": "MEDIEVAL HISTORY",
+          "clues": [
+            { "value": 200, "clue": "William the Conqueror won this 1066 battle against King Harold.", "answer": "What is the Battle of Hastings?", "dd": false },
+            { "value": 400, "clue": "In 1347 the Black Death reached Europe through ships docking at this Sicilian port.", "answer": "What is Messina?", "dd": false },
+            { "value": 600, "clue": "In 1077 this Holy Roman Emperor stood barefoot in the snow at Canossa to seek Pope Gregory VII's forgiveness.", "answer": "Who is Henry IV?", "dd": false },
+            { "value": 800, "clue": "In 1429 Joan of Arc led the French to lift the English siege of this city on the Loire.", "answer": "What is Orléans?", "dd": true },
+            { "value": 1000, "clue": "In 1071 the Seljuk Turks crushed the Byzantine army at this battle in eastern Anatolia.", "answer": "What is Manzikert?", "dd": false }
+          ]
+        },
+        {
+          "name": "GEOLOGY",
+          "clues": [
+            { "value": 200, "clue": "Granite and basalt belong to this class of rock formed from cooled magma or lava.", "answer": "What is igneous rock?", "dd": false },
+            { "value": 400, "clue": "This soft mineral, used in talcum powder, is number 1 on the Mohs hardness scale.", "answer": "What is talc?", "dd": false },
+            { "value": 600, "clue": "The boundary between Earth's crust and mantle is named for this Croatian seismologist.", "answer": "What is the Mohorovičić discontinuity (the Moho)?", "dd": false },
+            { "value": 800, "clue": "In 1912 this German meteorologist proposed the theory of continental drift.", "answer": "Who is Alfred Wegener?", "dd": false },
+            { "value": 1000, "clue": "This geologic period, the last of the Precambrian, immediately precedes the Cambrian.", "answer": "What is the Ediacaran?", "dd": false }
+          ]
+        },
+        {
+          "name": "ECONOMICS",
+          "clues": [
+            { "value": 200, "clue": "This Scottish economist wrote The Wealth of Nations in 1776.", "answer": "Who is Adam Smith?", "dd": false },
+            { "value": 400, "clue": "This term describes a general, sustained rise in prices and a fall in the purchasing power of money.", "answer": "What is inflation?", "dd": false },
+            { "value": 600, "clue": "His 1936 General Theory argued that governments should spend more during slumps.", "answer": "Who is John Maynard Keynes?", "dd": false },
+            { "value": 800, "clue": "This curve, sketched on a napkin in the 1970s, illustrates the relationship between tax rates and government revenue.", "answer": "What is the Laffer curve?", "dd": false },
+            { "value": 1000, "clue": "Named for an Italian statistician, this coefficient ranges from 0 to 1 and measures income inequality.", "answer": "What is the Gini coefficient?", "dd": false }
+          ]
+        },
+        {
+          "name": "POETRY",
+          "clues": [
+            { "value": 200, "clue": "This American author wrote \"The Raven,\" with its refrain \"Nevermore.\"", "answer": "Who is Edgar Allan Poe?", "dd": false },
+            { "value": 400, "clue": "\"I Wandered Lonely as a Cloud\" is about a host of golden daffodils, by this English Romantic.", "answer": "Who is William Wordsworth?", "dd": false },
+            { "value": 600, "clue": "John Milton's epic about the fall of Adam and Eve has this title.", "answer": "What is Paradise Lost?", "dd": false },
+            { "value": 800, "clue": "This Roman poet of the Aeneid guides Dante through Hell and Purgatory.", "answer": "Who is Virgil?", "dd": false },
+            { "value": 1000, "clue": "T.S. Eliot's 1922 poem opens, \"April is the cruellest month.\"", "answer": "What is The Waste Land?", "dd": false }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "2",
+      "name": "Double Jeopardy",
+      "categories": [
+        {
+          "name": "COLD WAR",
+          "clues": [
+            { "value": 400, "clue": "In 1962 the U.S. and USSR nearly went to nuclear war over Soviet missiles placed in this Caribbean country.", "answer": "What is Cuba?", "dd": false },
+            { "value": 800, "clue": "Formed in 1955, this Soviet-led military alliance was named for a Polish capital.", "answer": "What is the Warsaw Pact?", "dd": false },
+            { "value": 1200, "clue": "This Soviet leader introduced the policies of glasnost and perestroika.", "answer": "Who is Mikhail Gorbachev?", "dd": false },
+            { "value": 1600, "clue": "This American pilot's U-2 spy plane was shot down over the Soviet Union in 1960.", "answer": "Who is Francis Gary Powers?", "dd": true },
+            { "value": 2000, "clue": "Nixon and Brezhnev signed this 1972 treaty limiting missile-defense systems; the U.S. withdrew in 2002.", "answer": "What is the Anti-Ballistic Missile (ABM) Treaty?", "dd": false }
+          ]
+        },
+        {
+          "name": "CINEMA DIRECTORS",
+          "clues": [
+            { "value": 400, "clue": "This director's films include Jaws, E.T., and Schindler's List.", "answer": "Who is Steven Spielberg?", "dd": false },
+            { "value": 800, "clue": "This British-born master of suspense directed Psycho and Vertigo.", "answer": "Who is Alfred Hitchcock?", "dd": false },
+            { "value": 1200, "clue": "This Japanese director made Rashomon and Seven Samurai.", "answer": "Who is Akira Kurosawa?", "dd": false },
+            { "value": 1600, "clue": "This Swedish director made The Seventh Seal and Persona.", "answer": "Who is Ingmar Bergman?", "dd": false },
+            { "value": 2000, "clue": "This Soviet pioneer of montage directed Battleship Potemkin in 1925.", "answer": "Who is Sergei Eisenstein?", "dd": false }
+          ]
+        },
+        {
+          "name": "ETYMOLOGY",
+          "clues": [
+            { "value": 400, "clue": "The word \"salary\" comes from the Latin for money given to buy this seasoning.", "answer": "What is salt?", "dd": false },
+            { "value": 800, "clue": "\"Quarantine\" comes from the Italian for this many days.", "answer": "What is forty?", "dd": false },
+            { "value": 1200, "clue": "\"Sabotage\" is often linked to the French word for these wooden shoes.", "answer": "What are sabots?", "dd": false },
+            { "value": 1600, "clue": "\"Muscle\" derives from a Latin word meaning \"little\" one of these animals.", "answer": "What is a mouse?", "dd": false },
+            { "value": 2000, "clue": "\"Window\" comes from an Old Norse word, vindauga, meaning the \"wind's\" this body part.", "answer": "What is the eye?", "dd": false }
+          ]
+        },
+        {
+          "name": "ASTRONOMY",
+          "clues": [
+            { "value": 400, "clue": "Excluding the Sun, this is the closest known star to Earth.", "answer": "What is Proxima Centauri?", "dd": false },
+            { "value": 800, "clue": "Titan is the largest moon of this ringed planet.", "answer": "What is Saturn?", "dd": false },
+            { "value": 1200, "clue": "In 1610 this Italian astronomer discovered Jupiter's four largest moons.", "answer": "Who is Galileo?", "dd": false },
+            { "value": 1600, "clue": "The boundary around a black hole beyond which nothing can escape is called this.", "answer": "What is the event horizon?", "dd": false },
+            { "value": 2000, "clue": "The Chandrasekhar limit, about 1.4 solar masses, is the maximum mass of this type of stellar remnant.", "answer": "What is a white dwarf?", "dd": false }
+          ]
+        },
+        {
+          "name": "POLAR EXPLORATION",
+          "clues": [
+            { "value": 400, "clue": "This Norwegian led the first expedition to reach the South Pole, in 1911.", "answer": "Who is Roald Amundsen?", "dd": false },
+            { "value": 800, "clue": "This ocean encircles Antarctica.", "answer": "What is the Southern Ocean?", "dd": false },
+            { "value": 1200, "clue": "This British naval officer reached the South Pole in 1912 but died on the return journey.", "answer": "Who is Robert Falcon Scott?", "dd": false },
+            { "value": 1600, "clue": "Shackleton's ship Endurance was crushed by ice in this sea off Antarctica.", "answer": "What is the Weddell Sea?", "dd": false },
+            { "value": 2000, "clue": "Fridtjof Nansen deliberately let this ship freeze into the Arctic ice and drift from 1893 to 1896.", "answer": "What is the Fram?", "dd": true }
+          ]
+        },
+        {
+          "name": "NORSE MYTHOLOGY",
+          "clues": [
+            { "value": 400, "clue": "Thor wields this magical hammer.", "answer": "What is Mjölnir?", "dd": false },
+            { "value": 800, "clue": "Slain warriors chosen by Valkyries feast in this hall of Odin.", "answer": "What is Valhalla?", "dd": false },
+            { "value": 1200, "clue": "This one-eyed god is the chief of the Aesir.", "answer": "Who is Odin?", "dd": false },
+            { "value": 1600, "clue": "This enormous ash tree connects the nine worlds of Norse cosmology.", "answer": "What is Yggdrasil?", "dd": false },
+            { "value": 2000, "clue": "At Ragnarök, this giant wolf, son of Loki, kills Odin.", "answer": "Who is Fenrir?", "dd": false }
+          ]
+        }
+      ]
+    }
+  ]
+}

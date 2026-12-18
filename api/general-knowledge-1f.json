@@ -1,0 +1,143 @@
+{
+  "id": "general-knowledge-1f",
+  "title": "General Knowledge 1F",
+  "final": {
+    "category": "AFRICAN CAPITALS",
+    "clue": "Addis Ababa is the capital of this East African country.",
+    "answer": "What is Ethiopia?"
+  },
+  "rounds": [
+    {
+      "key": "1",
+      "name": "Jeopardy",
+      "categories": [
+        {
+          "name": "CANADA & MEXICO",
+          "clues": [
+            { "value": 200, "clue": "This city is the capital of Canada.", "answer": "What is Ottawa?", "dd": false },
+            { "value": 400, "clue": "This is the capital of Mexico.", "answer": "What is Mexico City?", "dd": false },
+            { "value": 600, "clue": "Victoria is the capital of this western Canadian province.", "answer": "What is British Columbia?", "dd": false },
+            { "value": 800, "clue": "The resort city of Cancún sits on this peninsula of southeastern Mexico.", "answer": "What is the Yucatán Peninsula?", "dd": false },
+            { "value": 1000, "clue": "Canada's largest lake lying entirely within its borders is this one in the Northwest Territories.", "answer": "What is Great Bear Lake?", "dd": false }
+          ]
+        },
+        {
+          "name": "REPTILES & INSECTS",
+          "clues": [
+            { "value": 200, "clue": "All adult insects have this many legs.", "answer": "What is six?", "dd": false },
+            { "value": 400, "clue": "The world's largest living lizard is this Indonesian species.", "answer": "What is the Komodo dragon?", "dd": false },
+            { "value": 600, "clue": "A caterpillar forms this protective casing, also called a pupa, before becoming a butterfly.", "answer": "What is a chrysalis?", "dd": false },
+            { "value": 800, "clue": "Fireflies produce their glow through this process, a form of chemical light production.", "answer": "What is bioluminescence?", "dd": false },
+            { "value": 1000, "clue": "The heaviest snake in the world, this South American constrictor lives in swamps and rivers.", "answer": "What is the green anaconda?", "dd": false }
+          ]
+        },
+        {
+          "name": "FOOTBALL",
+          "clues": [
+            { "value": 200, "clue": "A touchdown is worth this many points before the extra point.", "answer": "What is six?", "dd": false },
+            { "value": 400, "clue": "Each team has this many players on the field at once.", "answer": "What is eleven?", "dd": false },
+            { "value": 600, "clue": "The Super Bowl winner receives this trophy named for a legendary Green Bay coach.", "answer": "What is the Vince Lombardi Trophy?", "dd": false },
+            { "value": 800, "clue": "This quarterback won seven Super Bowl rings, six with New England and one with Tampa Bay.", "answer": "Who is Tom Brady?", "dd": true },
+            { "value": 1000, "clue": "In 1972 this team became the only one to go undefeated through the regular season and win the Super Bowl.", "answer": "Who are the Miami Dolphins?", "dd": false }
+          ]
+        },
+        {
+          "name": "BASEBALL",
+          "clues": [
+            { "value": 200, "clue": "A batter is out after this many strikes.", "answer": "What is three?", "dd": false },
+            { "value": 400, "clue": "Yankee Stadium is located in this New York City borough.", "answer": "What is the Bronx?", "dd": false },
+            { "value": 600, "clue": "Jackie Robinson's number 42 has been retired by every team in the majors; he broke the color barrier with this team in 1947.", "answer": "Who are the Brooklyn Dodgers?", "dd": false },
+            { "value": 800, "clue": "Cal Ripken Jr. broke Lou Gehrig's consecutive games record while playing for this team.", "answer": "Who are the Baltimore Orioles?", "dd": false },
+            { "value": 1000, "clue": "In the 1956 World Series, this Yankees pitcher threw the only perfect game in World Series history.", "answer": "Who is Don Larsen?", "dd": false }
+          ]
+        },
+        {
+          "name": "PAINTERS",
+          "clues": [
+            { "value": 200, "clue": "This Italian Renaissance genius painted the Mona Lisa.", "answer": "Who is Leonardo da Vinci?", "dd": false },
+            { "value": 400, "clue": "This Dutch artist painted The Starry Night.", "answer": "Who is Vincent van Gogh?", "dd": false },
+            { "value": 600, "clue": "This Spanish artist painted Guernica in 1937.", "answer": "Who is Pablo Picasso?", "dd": false },
+            { "value": 800, "clue": "This French Impressionist painted a famous series of Water Lilies at his garden in Giverny.", "answer": "Who is Claude Monet?", "dd": false },
+            { "value": 1000, "clue": "This Dutch Golden Age painter created Girl with a Pearl Earring.", "answer": "Who is Johannes Vermeer?", "dd": false }
+          ]
+        },
+        {
+          "name": "ELEMENTS",
+          "clues": [
+            { "value": 200, "clue": "The chemical symbol Au stands for this precious metal.", "answer": "What is gold?", "dd": false },
+            { "value": 400, "clue": "This is the lightest element, number 1 on the periodic table.", "answer": "What is hydrogen?", "dd": false },
+            { "value": 600, "clue": "The symbol Fe stands for this metal, the main component of steel.", "answer": "What is iron?", "dd": false },
+            { "value": 800, "clue": "This metal is liquid at room temperature and was once used in thermometers.", "answer": "What is mercury?", "dd": false },
+            { "value": 1000, "clue": "Element 84 was named polonium by Marie Curie in honor of this country, her homeland.", "answer": "What is Poland?", "dd": false }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "2",
+      "name": "Double Jeopardy",
+      "categories": [
+        {
+          "name": "HOLIDAYS",
+          "clues": [
+            { "value": 400, "clue": "Groundhog Day is celebrated in this month.", "answer": "What is February?", "dd": false },
+            { "value": 800, "clue": "The Hindu festival Diwali is known as the festival of these.", "answer": "What is lights?", "dd": false },
+            { "value": 1200, "clue": "Cinco de Mayo commemorates an 1862 victory at the Battle of this Mexican city.", "answer": "What is Puebla?", "dd": false },
+            { "value": 1600, "clue": "This is the Jewish New Year, whose name means \"head of the year.\"", "answer": "What is Rosh Hashanah?", "dd": true },
+            { "value": 2000, "clue": "People throw colored powder at each other during this Hindu spring festival.", "answer": "What is Holi?", "dd": false }
+          ]
+        },
+        {
+          "name": "SHAKESPEARE",
+          "clues": [
+            { "value": 400, "clue": "This title Prince of Denmark asks, \"To be, or not to be.\"", "answer": "Who is Hamlet?", "dd": false },
+            { "value": 800, "clue": "This play features the star-crossed lovers of the Montague and Capulet families.", "answer": "What is Romeo and Juliet?", "dd": false },
+            { "value": 1200, "clue": "Urged on by his wife, this Scottish thane murders King Duncan.", "answer": "Who is Macbeth?", "dd": false },
+            { "value": 1600, "clue": "In this tragedy, the villain Iago manipulates the title Moor of Venice.", "answer": "What is Othello?", "dd": false },
+            { "value": 2000, "clue": "This comedy, set in Illyria, features the twins Viola and Sebastian.", "answer": "What is Twelfth Night?", "dd": false }
+          ]
+        },
+        {
+          "name": "BASKETBALL",
+          "clues": [
+            { "value": 400, "clue": "An NBA rim is this many feet above the floor.", "answer": "What is ten?", "dd": false },
+            { "value": 800, "clue": "Michael Jordan won six NBA championships with this team.", "answer": "Who are the Chicago Bulls?", "dd": false },
+            { "value": 1200, "clue": "In 1891 this Canadian-born instructor invented basketball.", "answer": "Who is James Naismith?", "dd": false },
+            { "value": 1600, "clue": "In 1962 this Philadelphia Warriors center scored 100 points in a single game.", "answer": "Who is Wilt Chamberlain?", "dd": false },
+            { "value": 2000, "clue": "In 2023 this Lakers star passed Kareem Abdul-Jabbar as the NBA's all-time leading scorer.", "answer": "Who is LeBron James?", "dd": false }
+          ]
+        },
+        {
+          "name": "CARTOONS",
+          "clues": [
+            { "value": 400, "clue": "This yellow sea sponge lives in a pineapple in Bikini Bottom.", "answer": "Who is SpongeBob SquarePants?", "dd": false },
+            { "value": 800, "clue": "Fred Flintstone and Barney Rubble live in this prehistoric town.", "answer": "What is Bedrock?", "dd": false },
+            { "value": 1200, "clue": "In Peanuts, Snoopy is the pet beagle of this round-headed boy.", "answer": "Who is Charlie Brown?", "dd": false },
+            { "value": 1600, "clue": "This Looney Tunes character is the perpetual, unsuccessful pursuer of the Road Runner.", "answer": "Who is Wile E. Coyote?", "dd": false },
+            { "value": 2000, "clue": "Bullwinkle J. Moose's sidekick is this flying squirrel.", "answer": "Who is Rocky?", "dd": false }
+          ]
+        },
+        {
+          "name": "FOOD & DRINK",
+          "clues": [
+            { "value": 400, "clue": "The seaweed sheets wrapped around sushi rolls are called this.", "answer": "What is nori?", "dd": false },
+            { "value": 800, "clue": "This soft, white Italian cheese is the classic topping for a Margherita pizza.", "answer": "What is mozzarella?", "dd": false },
+            { "value": 1200, "clue": "Harvested from crocus flowers, this is the world's most expensive spice by weight.", "answer": "What is saffron?", "dd": false },
+            { "value": 1600, "clue": "This pungent green paste, served with sushi, is made from a Japanese horseradish.", "answer": "What is wasabi?", "dd": false },
+            { "value": 2000, "clue": "The dessert tiramisu's name means \"pick me up\" in this language.", "answer": "What is Italian?", "dd": true }
+          ]
+        },
+        {
+          "name": "U.S. STATES",
+          "clues": [
+            { "value": 400, "clue": "This is the largest U.S. state by area.", "answer": "What is Alaska?", "dd": false },
+            { "value": 800, "clue": "This city is the capital of California.", "answer": "What is Sacramento?", "dd": false },
+            { "value": 1200, "clue": "This New England state's name is a single syllable and its capital is Augusta.", "answer": "What is Maine?", "dd": false },
+            { "value": 1600, "clue": "Chicago sits on the shore of this Great Lake.", "answer": "What is Lake Michigan?", "dd": false },
+            { "value": 2000, "clue": "The faces of four presidents are carved into Mount Rushmore in this state.", "answer": "What is South Dakota?", "dd": false }
+          ]
+        }
+      ]
+    }
+  ]
+}

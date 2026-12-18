@@ -392,7 +392,7 @@
   /* Uploading to an existing set replaces it (built-in sets too: the upload then takes over until it is reset); "New Question Set" reveals a name box. */
   var NEW_SET = '__new__';
   var BUILTIN_IDS = ['christmas-kids', 'christmas-1', 'christmas-2', 'general-knowledge-kids', 'general-knowledge-1', 'general-knowledge-2',
-    'movies-tv-kids', 'movies-tv-1', 'movies-tv-2', 'music-kids', 'music-1', 'music-2',
+      'general-knowledge-1b', 'general-knowledge-1c', 'general-knowledge-1d', 'general-knowledge-1e', 'general-knowledge-1f', 'general-knowledge-1g', 'general-knowledge-2b', 'general-knowledge-2c',    'movies-tv-kids', 'movies-tv-1', 'movies-tv-2', 'music-kids', 'music-1', 'music-2',
     'science-nature-kids', 'science-nature-1', 'science-nature-2', 'world-history-kids', 'world-history-1', 'world-history-2'];
 
   function renderSetPicker() {
